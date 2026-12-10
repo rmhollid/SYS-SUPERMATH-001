@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "audit_required": {
+      "const": true
+    },
+    "authority_scope": {
+      "maxLength": 4096,
+      "minLength": 1,
+      "type": "string"
+    },
+    "checkpoint_policy": {
+      "enum": [
+        "NONE",
+        "PER_ITEM",
+        "PER_BATCH"
+      ]
+    },
+    "deterministic_replay_reference": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "failure_policy": {
+      "enum": [
+        "FAIL_CLOSED",
+        "QUARANTINE_ON_FAILURE",
+        "CONTINUE_OBSERVATIONAL_ONLY"
+      ]
+    },
+    "job_id": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "max_items": {
+      "maximum": 32,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_runtime_seconds": {
+      "maximum": 600,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "output_policy": {
+      "enum": [
+        "REPORT_ONLY",
+        "WRITE_ARTIFACT_WITH_AUTHORIZATION",
+        "NO_WRITE"
+      ]
+    },
+    "risk_class": {
+      "enum": [
+        "R0_OBSERVATIONAL",
+        "R1_REVERSIBLE_LOCAL",
+        "R2_STATE_MUTATING",
+        "R3_EXTERNAL_EFFECT",
+        "R4_AUTHORITY_OR_SAFETY_RELEVANT",
+        "R5_IRREVERSIBLE_OR_HIGH_IMPACT"
+      ]
+    },
+    "task_envelope": {
+      "maxProperties": 64,
+      "minProperties": 1,
+      "type": "object"
+    },
+    "validation_required": {
+      "const": true
+    },
+    "write_artifact_authorized": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "job_id",
+    "authority_scope",
+    "task_envelope",
+    "risk_class",
+    "max_items",
+    "max_runtime_seconds",
+    "failure_policy",
+    "checkpoint_policy",
+    "output_policy",
+    "deterministic_replay_reference",
+    "audit_required",
+    "validation_required"
+  ],
+  "title": "BatchJobGovernance",
+  "type": "object"
+}

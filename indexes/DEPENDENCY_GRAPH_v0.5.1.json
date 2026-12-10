@@ -1,0 +1,174 @@
+{
+  "edges": [
+    [
+      "STD-SUPERMATH-001",
+      "STD-CPOG-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-BRA-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-DECODE-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-MATH-GOV-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-MATH-SEMANTIC-CONTINUITY-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "AI-BATCH-GOVERNANCE-PROFILE"
+    ],
+    [
+      "PRG-SUPERMATH-CONSTRUCTION-001",
+      "STD-CPOG-001"
+    ],
+    [
+      "PRG-SUPERMATH-TOKENIZER-MATH-001",
+      "PRG-SUPERMATH-CONSTRUCTION-001"
+    ],
+    [
+      "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001",
+      "PRG-SUPERMATH-TOKENIZER-MATH-001"
+    ],
+    [
+      "PRG-SUPERMATH-AI-HOOK-001",
+      "AI-BATCH-GOVERNANCE-PROFILE"
+    ],
+    [
+      "PRG-SUPERMATH-BATCH-001",
+      "AI-BATCH-GOVERNANCE-PROFILE"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "PRG-SUPERMATH-ADAPTIVE-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "PRG-SUPERMATH-SCALED-001"
+    ]
+  ],
+  "external_sidecars": [
+    {
+      "archive_sha256": "6213876308a9a309a0fe9a5898f2b6d68f41af67d160c04fa88755a1ed24cf63",
+      "historical_evidence_version": "3.2.1",
+      "id": "SYS-CTI-001",
+      "implementation_version": "9.0.0",
+      "qualification_record": "reports/cti/CTI_v0.5.1_compatibility_observations.json",
+      "role": "qualified external repair candidate scoring evidence; no execution or mutation authority",
+      "standard_version": "12.0.0",
+      "version": "12.0.0"
+    },
+    {
+      "id": "STD-DVA-001",
+      "role": "deterministic verified package mutation",
+      "version": "0.2.11"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "STD-SUPERMATH-001",
+      "path": "spec/STD-SUPERMATH-001_v0.5.1.txt",
+      "role": "package authority",
+      "version": "0.5.1"
+    },
+    {
+      "id": "STD-CPOG-001",
+      "path": "spec/authorities/STD-CPOG-001_v0.1.9.txt",
+      "role": "construction authority",
+      "version": "0.1.9"
+    },
+    {
+      "id": "STD-BRA-001",
+      "path": "spec/authorities/STD-BRA-001_v2.9.1.txt",
+      "role": "bounded deterministic selection",
+      "version": "2.9.1"
+    },
+    {
+      "id": "STD-DECODE-001",
+      "path": "spec/authorities/STD-DECODE-001_v0.9.1.txt",
+      "role": "decode evidence boundary",
+      "version": "0.9.1"
+    },
+    {
+      "id": "STD-MATH-GOV-001",
+      "path": "spec/governance/STD-MATH-GOV-001_v0.1.1.txt",
+      "role": "mathematical governance",
+      "version": "0.1.1"
+    },
+    {
+      "id": "STD-MATH-SEMANTIC-CONTINUITY-001",
+      "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.1.txt",
+      "role": "recursive lineage",
+      "version": "0.1.1"
+    },
+    {
+      "id": "AI-BATCH-GOVERNANCE-PROFILE",
+      "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.4.txt",
+      "role": "strict hook and batch admission",
+      "version": "0.1.4"
+    },
+    {
+      "id": "PRG-SUPERMATH-CONSTRUCTION-001",
+      "path": "prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py",
+      "role": "construction runtime",
+      "version": "0.2.2"
+    },
+    {
+      "id": "PRG-SUPERMATH-TOKENIZER-MATH-001",
+      "path": "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py",
+      "role": "tokenizer blueprint compiler",
+      "version": "0.1.3"
+    },
+    {
+      "id": "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001",
+      "path": "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py",
+      "role": "bounded corpus evaluator",
+      "version": "0.1.3"
+    },
+    {
+      "id": "PRG-SUPERMATH-AI-HOOK-001",
+      "path": "prg/hooks/supermath_ai_hook_contract_v0.1.2.py",
+      "role": "strict proposal-only hook",
+      "version": "0.1.2"
+    },
+    {
+      "id": "PRG-SUPERMATH-BATCH-001",
+      "path": "prg/batch/supermath_batch_runner_v0.3.6.py",
+      "role": "deterministic batch runtime",
+      "version": "0.3.6"
+    },
+    {
+      "id": "PRG-SUPERMATH-SCHEMA-VALIDATOR-001",
+      "path": "prg/validation/supermath_schema_validator_v0.1.1.py",
+      "role": "operational schema validation",
+      "version": "0.1.1"
+    },
+    {
+      "id": "STD-VALIDATE-001",
+      "path": "tools/stsf_validator/validate.py",
+      "role": "bundled active STSF validation",
+      "version": "0.1.2"
+    },
+    {
+      "id": "PRG-SUPERMATH-ADAPTIVE-001",
+      "path": "prg/engines/supermath_adaptive_search_v0.1.0.py",
+      "role": "bounded adaptive search",
+      "version": "0.1.0"
+    },
+    {
+      "id": "PRG-SUPERMATH-SCALED-001",
+      "path": "prg/engines/supermath_scaled_search_v0.1.0.py",
+      "role": "scalable bounded numerical proposal search",
+      "version": "0.1.0"
+    }
+  ],
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.5.1",
+  "stsf_version": "7.8.23"
+}

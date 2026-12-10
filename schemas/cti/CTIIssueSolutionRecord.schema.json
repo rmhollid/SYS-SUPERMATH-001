@@ -1,0 +1,43 @@
+{
+  "$id": "CTIIssueSolutionRecord.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "applied_artifacts": {
+      "type": "array"
+    },
+    "cti_verdict": {
+      "type": "string"
+    },
+    "issue_id": {
+      "type": "string"
+    },
+    "issue_title": {
+      "type": "string"
+    },
+    "risk_class": {
+      "type": "string"
+    },
+    "solution_summary": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "APPLIED",
+        "SCAFFOLDED",
+        "BLOCKED",
+        "DEFERRED"
+      ]
+    }
+  },
+  "required": [
+    "issue_id",
+    "issue_title",
+    "risk_class",
+    "solution_summary",
+    "applied_artifacts",
+    "status",
+    "cti_verdict"
+  ],
+  "title": "CTIIssueSolutionRecord",
+  "type": "object"
+}

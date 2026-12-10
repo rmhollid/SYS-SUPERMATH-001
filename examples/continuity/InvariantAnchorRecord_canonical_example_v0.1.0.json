@@ -1,0 +1,102 @@
+{
+  "anchor_id": "ANCHOR-PRIME-CANDIDATE-IDENTITY-001",
+  "standard_id": "STD-MATH-SEMANTIC-CONTINUITY-001",
+  "standard_version": "0.1.0",
+  "record_version": "0.1.0",
+  "semantic_identity_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash_derivation_profile": {
+    "profile_id": "INTERPRETATION_INDEPENDENT_SEMANTIC_IDENTITY_HASH_V0_1_0",
+    "derivation_basis": [
+      "definition: prime candidate remains unresolved until deterministic verifier evidence",
+      "boundary: candidate score is not proof",
+      "governance: no forced semantic collapse"
+    ],
+    "excludes": [
+      "surface notation",
+      "AI narration wording",
+      "display formatting"
+    ],
+    "normalization_notes": "Hash is demonstrative; implementations compute from canonical semantic identity payload."
+  },
+  "anchor_label": "Prime candidate unresolved identity anchor",
+  "anchor_kind": "DEFINITION_IDENTITY",
+  "continuity_scope": "CROSS_ABSTRACTION_SEMANTIC_CONTINUITY",
+  "continuity_scope_record": {
+    "scope_id": "SCOPE-PRIME-CANDIDATE-BOUNDARY-001",
+    "covered_layers": [
+      "FORMAL_SYMBOLIC",
+      "AI_NARRATION",
+      "RUNTIME_RECORD",
+      "CLI_OUTPUT"
+    ],
+    "preserved_identity_statement": "A prime-like candidate is not a validated prime until deterministic verifier evidence exists.",
+    "out_of_scope": [
+      "external theorem certification",
+      "cryptographic security claim"
+    ]
+  },
+  "source_semantic_object_refs": [
+    "STD-PRIME-DECODE-ENGINE-001:BOUNDARY_STATE",
+    "STD-MATH-GOV-001:PROTECTED_MATHEMATICAL_ACTION"
+  ],
+  "recursive_lineage_graph": {
+    "graph_id": "LINEAGE-PRIME-CANDIDATE-001",
+    "ancestor_refs": [
+      "definition.prime_candidate"
+    ],
+    "descendant_refs": [
+      "runtime.decoded_unit",
+      "ai.summary.prime_like_candidate"
+    ],
+    "unresolved_descendant_refs": [],
+    "branch_policy": "PRESERVE_UNRESOLVED_DESCENDANT_LINEAGES_WITHOUT_FORCED_COLLAPSE"
+  },
+  "recursive_reinterpretation_pressure_accumulation": {
+    "source": "DEPENDENCE_ON_MUTABLE_CONTEXTUAL_INTERPRETATION_FOR_CONTINUITY_PRESERVATION",
+    "mechanism": "RECURSIVE_DEPENDENCY_ON_REINTERPRETATION_TO_MAINTAIN_SEMANTIC_COHERENCE_ACROSS_DESCENDANT_BRANCHES",
+    "status": "LOW",
+    "amplification_condition": "HIDDEN_HIGHER_ORDER_SEMANTIC_DEPENDENCY_EMERGENCE_BETWEEN_SUPPOSEDLY_INDEPENDENT_DESCENDANT_LINEAGES",
+    "stabilization_mechanism": "INTERPRETATION_INDEPENDENT_INVARIANT_REFERENCE_ANCHOR_REINFORCEMENT_ACROSS_DESCENDANT_LINEAGES",
+    "notes": "No branch currently requires mutable narration to preserve identity."
+  },
+  "invariant_reference_survivability_traces": [
+    {
+      "trace_id": "TRACE-PRIME-CANDIDATE-001",
+      "trace_status": "SURVIVED",
+      "branch_ref": "runtime.decoded_unit",
+      "evidence_ref": "EV-BOUNDARY-RULE-001",
+      "survivability_note": "Runtime record preserves unresolved boundary state."
+    }
+  ],
+  "semantic_collapse_prohibition_state": "ACTIVE",
+  "prohibited_condition": "FORCED_SEMANTIC_CONVERGENCE_OF_UNRESOLVED_DESCENDANT_LINEAGES",
+  "fracture_indicator": "NO_FRACTURE",
+  "survivability_metric": {
+    "metric_name": "continuity_preservation_under_recursive_reinterpretation_pressure",
+    "primary_metric": "CONTINUITY_PRESERVATION_UNDER_RECURSIVE_REINTERPRETATION_PRESSURE",
+    "metric_status": "PASS",
+    "rationale": "Identity survives notation and narration changes without relying on mutable context."
+  },
+  "reconstruction_support": {
+    "support_type": "INVARIANT_REFERENCE_SURVIVABILITY_TRACES",
+    "trace_policy": "RECOVER_SURVIVABILITY_TRACES_ACROSS_FRACTURED_DESCENDANT_BRANCHES",
+    "conflict_policy": "PRESERVE_CONFLICTING_DESCENDANT_RECONSTRUCTIONS_AS_UNRESOLVED_SEMANTIC_BRANCHES",
+    "successful_reconstruction_condition": "INTERPRETATION_INDEPENDENT_CONTINUITY_RECONVERGES_WITHOUT_FORCED_SEMANTIC_COLLAPSE",
+    "finalization_rule": "PRESERVE_FRACTURE_ANCESTRY_AND_RECONSTRUCTION_LINEAGE_PERMANENTLY_AS_ACTIVE_SEMANTIC_HISTORY"
+  },
+  "governance_state_binding": {
+    "current_semantic_state": "SEMANTIC_STATE_ANCHORED",
+    "semantic_collapse_allowed": false,
+    "protected_action_required_for_promotion": true
+  },
+  "validation_status": "VALID_WITH_WARNINGS",
+  "evidence_refs": [
+    "EV-BOUNDARY-RULE-001"
+  ],
+  "failure_records": [],
+  "audit": {
+    "audit_hash_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "cti_trace_id": "CTI-SEMCONT-ANCHOR-001",
+    "created_by_profile": "CTI_SEMANTIC_CONTINUITY_ANCHOR_MODEL_V0_1_0"
+  }
+}

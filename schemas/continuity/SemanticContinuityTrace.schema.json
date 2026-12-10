@@ -1,0 +1,52 @@
+{
+  "$id": "SemanticContinuityTrace.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "drift_status": {
+      "enum": [
+        "none",
+        "suspected",
+        "detected",
+        "unknown"
+      ]
+    },
+    "invariant_anchors": {
+      "type": "array"
+    },
+    "lineage_refs": {
+      "type": "array"
+    },
+    "source_record_ids": {
+      "type": "array"
+    },
+    "standard_id": {
+      "const": "STD-MATH-SEMANTIC-CONTINUITY-001"
+    },
+    "trace_id": {
+      "type": "string"
+    },
+    "transform_id": {
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "WARNING",
+        "PROOF_SAFE_HOLD"
+      ]
+    }
+  },
+  "required": [
+    "trace_id",
+    "standard_id",
+    "source_record_ids",
+    "transform_id",
+    "invariant_anchors",
+    "lineage_refs",
+    "drift_status",
+    "validation_status"
+  ],
+  "title": "SemanticContinuityTrace",
+  "type": "object"
+}

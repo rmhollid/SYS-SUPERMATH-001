@@ -1,0 +1,3 @@
+# CTI_APPLIED_SOLUTION_PLAN_v0.3.0
+
+All six SM-030 findings were selected for repair because each had positive safety, determinism, validation, or authority-boundary value. Repairs were applied in descending operational risk order: active-spec CI coverage, GUI fail-closed fallback, generator-flow schema hardening, real example hash, primitive negative-vector validation, and authoritative-current artifact declaration.

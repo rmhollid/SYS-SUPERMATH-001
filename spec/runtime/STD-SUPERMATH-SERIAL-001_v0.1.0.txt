@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_SERIAL_STD"
+CATEGORY: "STSF_SYSTEM_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-SERIAL-001"
+VERSION: "0.1.0"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-12-09"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Expose the eight fixed local mathematical router operations through a persistent sequential standard-input and standard-output session. This is a local byte-stream interface, not a physical serial driver, CMP adapter, remote service, batch extension, AI authority extension, or experiment executor.
+
+# 3. DEFINITIONS
+FRAME: One UTF-8 JSON object terminated by LF. SESSION: One invocation with ordered independent requests; only the fixed router module cache is retained. REQUEST_ID: Caller-selected correlation identifier, not an authorization credential or uniqueness claim. PROPOSAL_ONLY: No theorem, truth, certification, execution or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+Read a bounded frame, strictly decode JSON, validate the closed envelope, enforce numerical payload limits, dispatch a fixed mathematical operation, encode one correlated response, flush stdout, repeat until EOF or terminal framing or I/O failure.
+
+# 5. ARCHITECTURE
+prg/cli/supermath_serial_v0.1.0.py implements Session, serve, emit and main, using the fixed prg/routing/supermath_program_router_v0.1.0.py and strict decoder v0.1.0. CLI v0.5.7 serial runs the session in-process and is the only exception to the existing CLI subprocess mechanism. The eight operation bindings, all engines, batch runner and AI-hook authority remain unchanged.
+
+# 6. INTERFACE_DEFINITIONS
+CLI: python3 prg/cli/supermath_cli_v0.5.7.py serial. Direct: python3 prg/cli/supermath_serial_v0.1.0.py. stdin and stdout are binary UTF-8 JSON-lines streams. Requests must end in LF; JSON whitespace including CR before LF is accepted. Responses are compact sorted-key JSON with LF, flushed immediately. No prompt, banner, or unrelated output on stdout. Empty EOF exits 0; complete invalid frames emit FAIL and allow subsequent frames. Oversized or unterminated final frames emit one FAIL with null request_id and terminate with exit 2; I/O failure terminates with exit 2. Per-request status is authoritative, not a clean session exit code. The peer controls idle time and may close stdin; no wall-clock deadline or cancellation protocol is promised by the session.
+
+# 7. DATA_MODELS
+Closed request fields: format equals supermath-serial-request/v1, request_id matches ASCII alphanumeric first character followed by 0..127 alphanumeric, dot, underscore or hyphen characters, operation is one of construct, validate_problem, compile_tokenizer, validate_tokenizer, evaluate_tokenizer, validate_evaluation, adaptive_search, scaled_search, and payload is an object. Response fields: format supermath-serial-response/v1, serial_version 0.1.0, request_id string or null if unavailable, validation_status PASS or FAIL, result raw router object on PASS or null on FAIL, failure_code null on PASS or defined code on FAIL, execution_authorized false and mutation_authorized false. Request and response shapes are defined by schemas/interfaces/SupermathSerialRequest_v0.1.0.schema.json and SupermathSerialResponse_v0.1.0.schema.json. IDs may repeat; requests are independently processed in order. Caller owns experiment observations and persistence.
+
+# 8. ALGORITHMIC_FORMALISM
+Use bounded binary readline with limit 16777217 bytes. Reject length greater than 16777216 inclusive of LF before JSON decoding. Reject missing LF. Strictly decode UTF-8 and reject duplicates, invalid Unicode, nonfinite values and malformed JSON. Verify exact envelope and fixed operation. For numerical searches measure compact sorted-key UTF-8 payload, capped at 262144 and 8388608 bytes respectively, and require the engine limit to match the router. Dispatch through Router.dispatch and return its unchanged result. Encode the response before writing; if encoded bytes plus LF exceed 33554432, emit bounded ERR_SERIAL_RESULT_LIMIT instead. Flush each frame before reading another. No caller operation is executed outside the eight fixed mathematical functions.
+
+# 9. DEPENDENCIES
+STD-SUPERMATH-001 v0.5.7, STD-STSF-004 v7.8.23, common router v0.1.0, strict JSON decoder v0.1.0, Python 3.10+ standard library. No external service or dependency. CMP remains outside scope.
+
+# 10. CONSTRAINTS
+16 MiB input-frame and 32 MiB output-frame wire limits include LF. Output serialization can allocate before size checking; these are wire bounds, not total memory guarantees. Numerical engine limits remain unchanged. Other operations are subject to existing engine constraints and the serial frame limit. No user-chosen paths, modules, executable names, shell commands, network, external objective execution or mutation. No unsolicited output; no concurrent request dispatch.
+
+# 11. FAILURE_MODES
+ERR_SERIAL_JSON, ERR_SERIAL_ENVELOPE, ERR_SERIAL_OPERATION, ERR_SERIAL_BINDING, ERR_SERIAL_PAYLOAD_LIMIT, ERR_SERIAL_MATH, ERR_SERIAL_INTERNAL, ERR_SERIAL_RESULT, ERR_SERIAL_RESULT_LIMIT, ERR_SERIAL_FRAME_LIMIT, ERR_SERIAL_TRUNCATED. Failure records contain no raw exception strings or arbitrary caller paths. Semantic failures preserve the session; lost framing is terminal. Transport I/O failures cannot guarantee a response.
+
+# 12. SECURITY_CONSIDERATIONS
+Closed schema, strict decoder and fixed router constrain admission and dispatch. No authority is granted by request IDs, response status, engine proposals or connection state. AI-hook staging and batch admission rules remain distinct. No filesystem writes are performed by the interface; Python bytecode writing is disabled. Local process and pipe ownership are the host's responsibility.
+
+# 13. VALIDATION_CRITERIA
+Independent STSF validation, native CI, exact replay against all eight direct router operations, multi-frame order, live response before EOF, clean EOF, strict JSON rejection, authority and operation rejection, numerical byte budgets, bounded framing, result size failure, and independent DVA preservation verification.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep transport separate from mathematics and admission-only AI hooks. Preserve historical files and all existing CLI commands. Do not use CMP or physical serial transport without separate authority and validation.
+
+# 15. VERSIONING_POLICY
+Initial v0.1.0 local serial interface; parent Supermath v0.5.7. This is not a release or certification.

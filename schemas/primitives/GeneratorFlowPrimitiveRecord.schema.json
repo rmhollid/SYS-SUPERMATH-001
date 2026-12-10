@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "approximation_method": {
+      "type": "string"
+    },
+    "approximation_order": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "audit_hash_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "certification_boundary": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "exact_global_evolution_claim": {
+      "type": "boolean"
+    },
+    "generator_bound": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "generator_representation": {
+      "enum": [
+        "matrix",
+        "bounded_linear_operator",
+        "finite_dimensional_surrogate",
+        "symbolic"
+      ],
+      "type": "string"
+    },
+    "operator_bound_estimate": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "primitive_id": {
+      "const": "GENERATOR_FLOW_PRIMITIVE"
+    },
+    "replay_record_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "semantic_drift_metric": {
+      "type": "string"
+    },
+    "semantic_drift_value": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "state_dimension": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "step_bound": {
+      "exclusiveMinimum": 0,
+      "type": "number"
+    },
+    "step_value": {
+      "type": "number"
+    },
+    "validation_status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "PASS_WITH_WARNINGS"
+      ],
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "primitive_id",
+    "version",
+    "state_dimension",
+    "generator_representation",
+    "step_value",
+    "step_bound",
+    "approximation_method",
+    "approximation_order",
+    "generator_bound",
+    "operator_bound_estimate",
+    "semantic_drift_metric",
+    "semantic_drift_value",
+    "validation_status",
+    "replay_record_id",
+    "audit_hash_sha256"
+  ],
+  "title": "GeneratorFlowPrimitiveRecord",
+  "type": "object"
+}

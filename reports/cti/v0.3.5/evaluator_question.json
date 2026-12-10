@@ -1,0 +1,37 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.evaluator",
+      "reliability_score": 1.0,
+      "source_label": "PREVENTS_EMPTY_WINNERS_ENFORCES_RUNTIME_BOUND_MATCHES_LINEAR_MEMORY_CLAIM",
+      "value": "NONEMPTY_EVIDENCE_GATE_OPERATION_BUDGET_AND_BACKPOINTER_SEGMENTATION"
+    },
+    {
+      "confidence": 0.69,
+      "proposition_key": "supermath.repair.evaluator",
+      "reliability_score": 0.74,
+      "source_label": "DOES_NOT_FIX_QUADRATIC_SEGMENT_STORAGE",
+      "value": "LOWER_CORPUS_BYTE_LIMIT_ONLY"
+    },
+    {
+      "confidence": 0.44,
+      "proposition_key": "supermath.repair.evaluator",
+      "reliability_score": 0.52,
+      "source_label": "LOSES_EXISTING_ADDITIVE_CAPABILITY",
+      "value": "REMOVE_EVALUATOR"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which repair should make tokenizer evaluation evidence-valid and complexity-bounded?",
+  "target": {
+    "proposition_key": "supermath.repair.evaluator",
+    "value": "NONEMPTY_EVIDENCE_GATE_OPERATION_BUDGET_AND_BACKPOINTER_SEGMENTATION"
+  }
+}

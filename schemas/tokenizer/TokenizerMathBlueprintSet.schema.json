@@ -1,0 +1,134 @@
+{
+  "$id": "TokenizerMathBlueprintSet.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "blueprint_count": {
+      "const": 5
+    },
+    "blueprint_set_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "blueprints": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "algorithm_steps": {
+            "minItems": 1,
+            "type": "array"
+          },
+          "blueprint_hash_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "blueprint_id": {
+            "type": "string"
+          },
+          "candidate_hash_sha256": {
+            "type": "string"
+          },
+          "complexity_bounds": {
+            "type": "object"
+          },
+          "invariants": {
+            "minItems": 1,
+            "type": "array"
+          },
+          "mathematical_objects": {
+            "maxItems": 12,
+            "minItems": 12,
+            "type": "array"
+          },
+          "measurement_requirements": {
+            "minItems": 1,
+            "type": "array"
+          },
+          "profile": {
+            "type": "string"
+          },
+          "request_hash_sha256": {
+            "type": "string"
+          },
+          "settings": {
+            "type": "object"
+          },
+          "validation_boundary": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "request_hash_sha256",
+          "candidate_hash_sha256",
+          "profile",
+          "settings",
+          "mathematical_objects",
+          "invariants",
+          "algorithm_steps",
+          "complexity_bounds",
+          "measurement_requirements",
+          "validation_boundary",
+          "blueprint_id",
+          "blueprint_hash_sha256"
+        ],
+        "type": "object"
+      },
+      "maxItems": 5,
+      "minItems": 5,
+      "type": "array"
+    },
+    "claim_boundary": {
+      "type": "string"
+    },
+    "compiler_id": {
+      "const": "supermath_tokenizer_math_compiler"
+    },
+    "compiler_version": {
+      "const": "0.1.2"
+    },
+    "format": {
+      "const": "supermath-tokenizer-blueprint-set/v1"
+    },
+    "request_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "settings": {
+      "type": "object"
+    },
+    "source_candidate_set_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_problem_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_problem_id": {
+      "type": "string"
+    },
+    "status": {
+      "const": "PROPOSAL_ONLY"
+    }
+  },
+  "required": [
+    "format",
+    "compiler_id",
+    "compiler_version",
+    "request_id",
+    "request_hash_sha256",
+    "source_problem_id",
+    "source_problem_hash_sha256",
+    "source_candidate_set_hash_sha256",
+    "settings",
+    "blueprint_count",
+    "blueprints",
+    "claim_boundary",
+    "status",
+    "blueprint_set_hash_sha256"
+  ],
+  "type": "object"
+}

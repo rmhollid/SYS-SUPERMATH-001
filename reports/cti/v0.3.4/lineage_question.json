@@ -1,0 +1,37 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.lineage",
+      "reliability_score": 1.0,
+      "source_label": "DECLARED_FORMULA_IMPLEMENTED",
+      "value": "IMPLEMENT_PARENT_ANCHOR_LINEAGE_RECURSIVELY"
+    },
+    {
+      "confidence": 0.66,
+      "proposition_key": "supermath.repair.lineage",
+      "reliability_score": 0.7,
+      "source_label": "REDUCES_SEMANTIC_CONTINUITY",
+      "value": "REMOVE_PARENT_ANCHORS_FROM_STANDARD"
+    },
+    {
+      "confidence": 0.61,
+      "proposition_key": "supermath.repair.lineage",
+      "reliability_score": 0.72,
+      "source_label": "LINEAGE_NOT_IDENTITY_BOUND",
+      "value": "STORE_PARENT_ANCHORS_WITHOUT_HASH_BINDING"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which semantic anchor repair should be applied to Supermath?",
+  "target": {
+    "proposition_key": "supermath.repair.lineage",
+    "value": "IMPLEMENT_PARENT_ANCHOR_LINEAGE_RECURSIVELY"
+  }
+}

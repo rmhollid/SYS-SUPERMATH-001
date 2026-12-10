@@ -1,0 +1,72 @@
+{
+  "audit_hash_sha256": "f32377a88b417985170a2fdf0afbddf21da794cb4e5991910a075bfb64295dd6",
+  "issue_count": 5,
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.2.8",
+  "records": [
+    {
+      "certification_status": "NO_THEOREM_OR_PROOF_CERTIFICATION_CLAIMED",
+      "cti_final_score": 0.8875,
+      "cti_verdict": "ACCEPTED",
+      "implementation_status": "APPLIED_BOUNDED_REPAIR",
+      "issue_id": "SM-REVIEW-001",
+      "issue_title": "MANIFEST.sha256 name ambiguity",
+      "risk_class": "MAJOR",
+      "solution_summary": "Split manifest-object hash from file-hash list. Keep manifest/MANIFEST.sha256 as a single SHA-256 for MANIFEST.json and write per-file hashes to MANIFEST_FILE_HASHES_v0.2.7.sha256.",
+      "status": "APPLIED"
+    },
+    {
+      "certification_status": "NO_THEOREM_OR_PROOF_CERTIFICATION_CLAIMED",
+      "cti_final_score": 0.8985,
+      "cti_verdict": "ACCEPTED",
+      "implementation_status": "APPLIED_BOUNDED_REPAIR",
+      "issue_id": "SM-REVIEW-002",
+      "issue_title": "Package version and main standard version drift",
+      "risk_class": "MAJOR",
+      "solution_summary": "Add spec/STD-SUPERMATH-001_v0.2.7.txt with aligned version metadata and bounded repair-release language while preserving historical v0.2.0.",
+      "status": "APPLIED"
+    },
+    {
+      "certification_status": "NO_THEOREM_OR_PROOF_CERTIFICATION_CLAIMED",
+      "cti_final_score": 0.899,
+      "cti_verdict": "ACCEPTED",
+      "implementation_status": "APPLIED_BOUNDED_REPAIR",
+      "issue_id": "SM-REVIEW-003",
+      "issue_title": "CI false pass accepts zero-section stub standard",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Add CI runner v0.2.7. Remove stub exception, require active standards to exist with fifteen section markers, add active-stub path rejection, and bind output to current package version.",
+      "status": "APPLIED"
+    },
+    {
+      "certification_status": "NO_THEOREM_OR_PROOF_CERTIFICATION_CLAIMED",
+      "cti_final_score": 0.8775,
+      "cti_verdict": "ACCEPTED",
+      "implementation_status": "APPLIED_BOUNDED_REPAIR",
+      "issue_id": "SM-REVIEW-004",
+      "issue_title": "Active runtime and report files retain stub naming",
+      "risk_class": "MAJOR",
+      "solution_summary": "Move active stub-named files to archive/stubs/retired_v0.2.7 and add bounded non-stub runtime, batch, GUI, and CTI inspection artifacts that preserve non-certification boundaries.",
+      "status": "APPLIED"
+    },
+    {
+      "certification_status": "NO_THEOREM_OR_PROOF_CERTIFICATION_CLAIMED",
+      "cti_final_score": 0.863,
+      "cti_verdict": "ACCEPTED",
+      "implementation_status": "APPLIED_BOUNDED_REPAIR",
+      "issue_id": "SM-REVIEW-005",
+      "issue_title": "Certification limits need explicit current release binding",
+      "risk_class": "MAJOR",
+      "solution_summary": "Add v0.2.7 changelog, CTI scoring report, issue register, and inspection report stating bounded certification limits and no theorem/proof certification claim.",
+      "status": "APPLIED"
+    },
+    {
+      "certification_boundary": "Primitive inclusion validates record governance only; no exact global evolution is certified.",
+      "cti_score": 0.91,
+      "issue": "SuperMath lacks a governed primitive for local-to-global generator flow state evolution.",
+      "issue_id": "SM-028-GENERATOR-FLOW-PRIMITIVE",
+      "selected_solution": "Add GENERATOR_FLOW_PRIMITIVE as a bounded primitive with schema, example, validation profile, CTI scoring, CI check, and replay requirement.",
+      "status": "APPLIED"
+    }
+  ],
+  "register_version": "0.2.8"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "execution_authorized": false,
+    "mutation_authorized": false,
+    "repair_block": "contracts",
+    "result_path": "reports/cti/CTI_v0.3.7_contracts_result.json",
+    "run_status": "VALIDATED",
+    "score": 1.0,
+    "validation_status": true,
+    "winner": "STRICT_CONTRACT_ALIGNMENT"
+  },
+  {
+    "execution_authorized": false,
+    "mutation_authorized": false,
+    "repair_block": "evaluator",
+    "result_path": "reports/cti/CTI_v0.3.7_evaluator_result.json",
+    "run_status": "VALIDATED",
+    "score": 1.0,
+    "validation_status": true,
+    "winner": "TYPED_BOUNDARIES_AND_GLOBAL_FEASIBILITY_FILTER"
+  },
+  {
+    "execution_authorized": false,
+    "mutation_authorized": false,
+    "repair_block": "cli",
+    "result_path": "reports/cti/CTI_v0.3.7_cli_result.json",
+    "run_status": "VALIDATED",
+    "score": 1.0,
+    "validation_status": true,
+    "winner": "MUTUALLY_EXCLUSIVE_MODES_WITH_ENFORCED_TIMEOUT"
+  },
+  {
+    "execution_authorized": false,
+    "mutation_authorized": false,
+    "repair_block": "grammar",
+    "result_path": "reports/cti/CTI_v0.3.7_grammar_result.json",
+    "run_status": "VALIDATED",
+    "score": 1.0,
+    "validation_status": true,
+    "winner": "CANONICAL_AST_WITH_CAPACITY_REJECTION"
+  },
+  {
+    "execution_authorized": false,
+    "mutation_authorized": false,
+    "repair_block": "ci",
+    "result_path": "reports/cti/CTI_v0.3.7_ci_result.json",
+    "run_status": "VALIDATED",
+    "score": 1.0,
+    "validation_status": true,
+    "winner": "INDEPENDENT_NEGATIVE_DIFFERENTIAL_CI"
+  }
+]

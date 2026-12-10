@@ -1,0 +1,53 @@
+{
+  "claim_boundary": "Observed compatibility with five historical repair-evidence inputs, not blanket legacy compatibility or authority.",
+  "cti_archive_sha256": "6213876308a9a309a0fe9a5898f2b6d68f41af67d160c04fa88755a1ed24cf63",
+  "cti_implementation_version": "9.0.0",
+  "cti_package_version": "12.0.0",
+  "historical_replays": [
+    {
+      "input_path": "reports/cti/CTI_v0.3.7_contracts_question.json",
+      "input_sha256": "445dc5439785cf8d8647bd7478f544c047394d13ca845ded24485adb5812de39",
+      "repair_block": "contracts",
+      "result_sha256": "a8eb130014d07974295a4340c07b205955cab74b7d0364a89cb8c6eda29fb9ec",
+      "score": 0.9999999988000001,
+      "validation_sha256": "0f64320a9d2a788891cd738a9ac4af0a0c95aa2b504756956fdacd09c5068e9b",
+      "winner": "STRICT_CONTRACT_ALIGNMENT"
+    },
+    {
+      "input_path": "reports/cti/CTI_v0.3.7_evaluator_question.json",
+      "input_sha256": "382a56f60913415244649fa10c10b77c28fe2ebc8051f97ce47564391ad4c3c2",
+      "repair_block": "evaluator",
+      "result_sha256": "597ce30b44e35bf84d87eb0972957c1285775bee47c27cc6887bd3886d1c1bfc",
+      "score": 0.9999999988000001,
+      "validation_sha256": "0f64320a9d2a788891cd738a9ac4af0a0c95aa2b504756956fdacd09c5068e9b",
+      "winner": "TYPED_BOUNDARIES_AND_GLOBAL_FEASIBILITY_FILTER"
+    },
+    {
+      "input_path": "reports/cti/CTI_v0.3.7_cli_question.json",
+      "input_sha256": "bcd05a08bd554264b9ee2a0a0f97b4db78b23e9f6a2613fddcb3f952ba6b7008",
+      "repair_block": "cli",
+      "result_sha256": "80fc9f64a93f909dfaea9fe8b59c88988bdc4f93da08bdec35e65b854b94135a",
+      "score": 0.9999999988000001,
+      "validation_sha256": "0f64320a9d2a788891cd738a9ac4af0a0c95aa2b504756956fdacd09c5068e9b",
+      "winner": "MUTUALLY_EXCLUSIVE_MODES_WITH_ENFORCED_TIMEOUT"
+    },
+    {
+      "input_path": "reports/cti/CTI_v0.3.7_grammar_question.json",
+      "input_sha256": "ef46fffe9632cc14904b9a991883c983f52dacc618831f3e5597dfb37eaf3771",
+      "repair_block": "grammar",
+      "result_sha256": "4aff60357261b2fa85a1a810a8d96428a83f0f81e662d5c90625eb206c44fd17",
+      "score": 0.9999999988000001,
+      "validation_sha256": "0f64320a9d2a788891cd738a9ac4af0a0c95aa2b504756956fdacd09c5068e9b",
+      "winner": "CANONICAL_AST_WITH_CAPACITY_REJECTION"
+    },
+    {
+      "input_path": "reports/cti/CTI_v0.3.7_ci_question.json",
+      "input_sha256": "8d46158fd48816649f41e204c0c78ad92cddd1efedca8e65abba014c1709b8d7",
+      "repair_block": "ci",
+      "result_sha256": "1a3af29be3b7dbf528a9304af10427bbd21bf5863827e41211c66a4a3d728313",
+      "score": 0.9999999988000001,
+      "validation_sha256": "0f64320a9d2a788891cd738a9ac4af0a0c95aa2b504756956fdacd09c5068e9b",
+      "winner": "INDEPENDENT_NEGATIVE_DIFFERENTIAL_CI"
+    }
+  ]
+}

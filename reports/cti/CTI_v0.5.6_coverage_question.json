@@ -1,0 +1,23 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.search_coverage",
+      "reliability_score": 1.0,
+      "source_label": "OBSERVED_SEARCH_COVERAGE_SHA256_72edb796b3071c99ece34a9d3a3c786b959d8a16ad9c2f893cd54d8491df8215",
+      "value": "EXTEND_NUMERICAL_SEARCH_COVERAGE_KEEP_PROPOSAL_ONLY"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Select bounded numerical proposal coverage in batch and AI admission, preserving objective non-execution and proposal-only authority.",
+  "target": {
+    "proposition_key": "supermath.repair.search_coverage",
+    "value": "EXTEND_NUMERICAL_SEARCH_COVERAGE_KEEP_PROPOSAL_ONLY"
+  }
+}

@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_STANDARD"
+CATEGORY: "STSF_PROGRAM_STANDARD"
+IDENTIFIER: "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001"
+VERSION: "0.1.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Governs bounded comparative evaluation of the five tokenizer blueprints on an embedded ordered UTF-8 corpus.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+REQUEST -> CLOSED CONTRACT -> BOUNDED MEASUREMENTS -> FIVE VOCABULARIES -> SEGMENT -> EXACT DECODE -> COMPARISON REPORT.
+
+# 5. ARCHITECTURE
+The runtime is prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.1.py.
+
+# 6. INTERFACE_DEFINITIONS
+CLI accepts --request, --validate-only, --self-test, --root, and --out.
+
+# 7. DATA_MODELS
+TokenizerCorpusEvaluationRequest and TokenizerCorpusEvaluationReport are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+The evaluator uses the exact six-measure contract, profile-specific mathematics, feasibility exclusion, recursive anchors, O(M^2*K) Pareto layering for M at most 1024, and deterministic dynamic programming.
+
+# 9. DEPENDENCIES
+PRG-SUPERMATH-TOKENIZER-MATH-001 v0.1.1 and STD-DECODE-001 v0.9.1.
+
+# 10. CONSTRAINTS
+Exactly five profiles, exact hard constraints, embedded corpus, closed measures, and all-false governance are mandatory.
+
+# 11. FAILURE_MODES
+ERR_TOKENIZER_EVALUATION, ERR_MEASURE_CONTRACT, ERR_CANDIDATE_BOUND, ERR_PARETO, ERR_DECODE.
+
+# 12. SECURITY_CONSIDERATIONS
+The corpus is bounded and no path, network, generated code, or production action is admitted.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation, schema validation, negative vectors, self-test, and exact-decode replay pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Treat fixture ranking as functional evidence only.
+
+# 15. VERSIONING_POLICY
+Version 0.1.1 supersedes 0.1.0 by repairing scoring correspondence, schema agreement, lineage, and performance bounds.

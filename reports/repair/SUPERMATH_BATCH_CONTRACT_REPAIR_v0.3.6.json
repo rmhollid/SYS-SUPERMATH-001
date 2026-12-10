@@ -1,0 +1,15 @@
+{
+  "defect": "SupermathBatchJob schema required fields and version not consumed by the batch runner; standalone BatchJobGovernance schema was stricter and differently bounded than its validator.",
+  "mutation_mechanism": "STD-DVA-001_v0.2.7",
+  "package_version": "0.3.6",
+  "selected_solution": {
+    "block": "batch_contract_alignment",
+    "execution_authorized": false,
+    "mutation_authorized": false,
+    "run_status": "VALIDATED",
+    "score": 1.0,
+    "validation_status": true,
+    "winner": "ALIGN_SCHEMAS_TO_ACTUAL_SURFACES_WITHOUT_EXPANDING_BATCH_EXECUTION"
+  },
+  "status": "READY_FOR_DVA_APPLICATION"
+}

@@ -1,0 +1,2063 @@
+{
+  "audit_hash_sha256": "eeda4870d7409b8cf86a3adccf13af0eb22f5939d635b4271fe937de53ad9594",
+  "checks": [
+    {
+      "check_id": "CI-REQUIRED-ARTIFACTS",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-SCHEMAS-PARSE",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-STSF-15-SECTIONS",
+      "documents": [
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.1.6.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.2.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.2.7.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.2.8.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.3.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.3.1.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.3.2.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/governance/STD-MATH-GOV-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.0.txt",
+          "sections": 15
+        }
+      ],
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-NO-CACHE",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ENTRYPOINTS",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "actual_count": 233,
+      "check_id": "CI-ARTIFACT-INDEX",
+      "index_count": 233,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-PAYLOAD",
+      "exclusions": [
+        "manifest/MANIFEST.json",
+        "manifest/MANIFEST.sha256",
+        "manifest/MANIFEST_FILE_HASHES_v0.3.2.sha256",
+        "reports/ci/SUPERMATH_CI_REPORT_v0.3.2.json"
+      ],
+      "expected_count": 229,
+      "hash_mismatches": [],
+      "listed_count": 229,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-OBJECT",
+      "expected": "bbe5bd38e86bbc7cb7081906fc68e3e5e95de642e69ad09cbf614677c2c8e6e3",
+      "observed": "bbe5bd38e86bbc7cb7081906fc68e3e5e95de642e69ad09cbf614677c2c8e6e3",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-FILE-HASH-LIST",
+      "entry_count": 229,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-RUN:prg/engines/cpog_construction/supermath_construction_engine_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "6b3c81dd7ff2608581122b00d8f6a4a3f168065defab5fe0d7c1d891502dee5d",
+        "engine_id": "supermath_construction_engine",
+        "engine_version": "0.1.0",
+        "self_test_status": "PASS",
+        "tests": [
+          {
+            "passed": true,
+            "test": "deterministic_replay"
+          },
+          {
+            "passed": true,
+            "test": "theorem_claim_blocked"
+          },
+          {
+            "passed": true,
+            "test": "duplicate_measure_blocked"
+          },
+          {
+            "passed": true,
+            "test": "candidate_hashes_unique"
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.0.py --root /mnt/data/work_supermath_032/stage/STD-SUPERMATH-001_v0.3.0 --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "772ad4cca8b288ab866db1a5ccc6027a821357b25b19c3f180bb61a191d0900f",
+        "checks": [
+          {
+            "check_id": "TOK-MATH-DETERMINISTIC-REPLAY",
+            "status": "PASS"
+          },
+          {
+            "check_id": "TOK-MATH-FIVE-BLUEPRINTS",
+            "status": "PASS"
+          },
+          {
+            "check_id": "TOK-MATH-UNIQUE-HASHES",
+            "status": "PASS"
+          },
+          {
+            "check_id": "TOK-MATH-COMPLETE-OBJECT-SET",
+            "object_counts": [
+              12,
+              12,
+              12,
+              12,
+              12
+            ],
+            "status": "PASS"
+          },
+          {
+            "check_id": "TOK-MATH-EXACT-DECODE-PRESENT",
+            "status": "PASS"
+          },
+          {
+            "check_id": "TOK-MATH-INVALID-CAPACITY-REJECTED",
+            "status": "PASS"
+          },
+          {
+            "check_id": "TOK-MATH-TRAINING-EXECUTION-REJECTED",
+            "status": "PASS"
+          }
+        ],
+        "compiler_id": "supermath_tokenizer_math_compiler",
+        "compiler_version": "0.1.0",
+        "self_test_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/supermath_runtime_v0.3.2.py --root /mnt/data/work_supermath_032/stage/STD-SUPERMATH-001_v0.3.0 --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "5c94ba3b77f85a6f73fd5b2271c89ba447c5e15d41f2fe57f364d2d743d51814",
+        "claim_boundary": "The runtime generates deterministic mathematical proposals and tokenizer blueprints; it does not measure a corpus, train a tokenizer, or certify optimality.",
+        "construction_engine_self_test": {
+          "audit_hash_sha256": "6b3c81dd7ff2608581122b00d8f6a4a3f168065defab5fe0d7c1d891502dee5d",
+          "engine_id": "supermath_construction_engine",
+          "engine_version": "0.1.0",
+          "self_test_status": "PASS",
+          "tests": [
+            {
+              "passed": true,
+              "test": "deterministic_replay"
+            },
+            {
+              "passed": true,
+              "test": "theorem_claim_blocked"
+            },
+            {
+              "passed": true,
+              "test": "duplicate_measure_blocked"
+            },
+            {
+              "passed": true,
+              "test": "candidate_hashes_unique"
+            }
+          ]
+        },
+        "implemented_surfaces": [
+          "package_status",
+          "record_shape_check",
+          "validate_problem",
+          "construct_candidates",
+          "compile_tokenizer_math",
+          "construction_self_test",
+          "tokenizer_math_self_test"
+        ],
+        "missing_required_artifacts": [],
+        "required_artifact_count": 13,
+        "runtime_id": "supermath_runtime",
+        "runtime_version": "0.3.2",
+        "self_test_status": "PASS",
+        "standard_id": "STD-SUPERMATH-001",
+        "standard_version": "0.3.2",
+        "tokenizer_math_self_test": {
+          "audit_hash_sha256": "772ad4cca8b288ab866db1a5ccc6027a821357b25b19c3f180bb61a191d0900f",
+          "checks": [
+            {
+              "check_id": "TOK-MATH-DETERMINISTIC-REPLAY",
+              "status": "PASS"
+            },
+            {
+              "check_id": "TOK-MATH-FIVE-BLUEPRINTS",
+              "status": "PASS"
+            },
+            {
+              "check_id": "TOK-MATH-UNIQUE-HASHES",
+              "status": "PASS"
+            },
+            {
+              "check_id": "TOK-MATH-COMPLETE-OBJECT-SET",
+              "object_counts": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ],
+              "status": "PASS"
+            },
+            {
+              "check_id": "TOK-MATH-EXACT-DECODE-PRESENT",
+              "status": "PASS"
+            },
+            {
+              "check_id": "TOK-MATH-INVALID-CAPACITY-REJECTED",
+              "status": "PASS"
+            },
+            {
+              "check_id": "TOK-MATH-TRAINING-EXECUTION-REJECTED",
+              "status": "PASS"
+            }
+          ],
+          "compiler_id": "supermath_tokenizer_math_compiler",
+          "compiler_version": "0.1.0",
+          "self_test_status": "PASS"
+        },
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/batch/supermath_batch_runner_v0.3.2.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "c8c1785abea4776eb7a7f739c84de997c344aa6e79a3dcacd2d8b5377c499ae6",
+        "claim_boundary": "Only proposal construction, tokenizer blueprint compilation, and dry-run tasks execute.",
+        "failure_records": [],
+        "job_id": "SELFTEST-BATCH-032",
+        "proposal_execution_permitted": true,
+        "protected_action_execution": false,
+        "results": [
+          {
+            "operation": "dry_run",
+            "result": {
+              "status": "DRY_RUN_ONLY"
+            },
+            "task_id": "T1"
+          },
+          {
+            "operation": "compile_tokenizer",
+            "result": {
+              "blueprint_count": 5,
+              "blueprint_set_hash_sha256": "b8ca1b72055a4fd1e9e8b411a0759e5f5f1a35310b6e8306a1872d0af4ab9473",
+              "blueprints": [
+                {
+                  "algorithm_steps": [
+                    "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+                    "Enumerate bounded contiguous spans and collect declared measurements.",
+                    "Reject spans that fail any hard constraint.",
+                    "Order feasible spans using the source construction profile and deterministic tie-break.",
+                    "Construct the bounded vocabulary while retaining all byte tokens.",
+                    "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+                    "Encode by dynamic programming over vocabulary matches.",
+                    "Decode by exact concatenation of stored token byte payloads.",
+                    "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+                  ],
+                  "blueprint_hash_sha256": "12a115ea8c06bc2f0b382c05c746bbcdfafddb7aa13404bb2a708d06b94db382",
+                  "blueprint_id": "TOK-BP-01-E635C6E1DF9C",
+                  "candidate_hash_sha256": "0f74b95eb57f7a80843e24a12c91aaa806bd59c3d6190dbe17bcadd7619e3955",
+                  "complexity_bounds": {
+                    "decode": "O(n) in reconstructed byte length",
+                    "segmentation": "O(n*16) match probes with a bounded prefix index",
+                    "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+                    "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+                  },
+                  "invariants": [
+                    "Every byte value 0..255 has a permanent base token.",
+                    "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+                    "No promoted span can replace or remove a byte token.",
+                    "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+                    "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+                    "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+                  ],
+                  "mathematical_objects": [
+                    {
+                      "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                      "object_id": "BASE_ALPHABET",
+                      "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                      "symbol": "B0"
+                    },
+                    {
+                      "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                      "object_id": "CANDIDATE_SPAN_SET",
+                      "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                      "symbol": "S_L(C)"
+                    },
+                    {
+                      "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                      "object_id": "EVIDENCE_VECTOR",
+                      "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                      "symbol": "e(span)"
+                    },
+                    {
+                      "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                      "object_id": "FEASIBILITY_GATE",
+                      "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                      "symbol": "F(span)"
+                    },
+                    {
+                      "definition": "Q(span) = 0.133333333333*frequency(span) + 0.2*compression_gain(span) + 0.133333333333*boundary_stability(span) + 0.133333333333*semantic_continuity(span) - 0.333333333333*reconstruction_error(span) - 0.066666666667*ambiguity_cost(span)",
+                      "object_id": "PROMOTION_FUNCTION",
+                      "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                      "symbol": "Phi_p(span)"
+                    },
+                    {
+                      "definition": "descending Q(s); ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                      "object_id": "PROMOTION_ORDER",
+                      "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                      "symbol": "prec_p"
+                    },
+                    {
+                      "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                      "object_id": "VOCABULARY_CONSTRUCTION",
+                      "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                      "symbol": "V_p"
+                    },
+                    {
+                      "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                      "object_id": "SEMANTIC_ANCHOR",
+                      "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                      "symbol": "anchor(span)"
+                    },
+                    {
+                      "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                      "object_id": "TOKEN_ID_ASSIGNMENT",
+                      "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                      "symbol": "id_p(token)"
+                    },
+                    {
+                      "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                      "object_id": "SEGMENTATION_RECURRENCE",
+                      "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                      "symbol": "DP_p(i)"
+                    },
+                    {
+                      "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                      "object_id": "EXACT_DECODE",
+                      "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                      "symbol": "decode(ids)"
+                    },
+                    {
+                      "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                      "object_id": "VOCABULARY_EVOLUTION",
+                      "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                      "symbol": "V_{k+1}"
+                    }
+                  ],
+                  "measurement_requirements": [
+                    {
+                      "direction": "maximize",
+                      "measure_id": "frequency",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "compression_gain",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "boundary_stability",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "semantic_continuity",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "reconstruction_error",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "ambiguity_cost",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    }
+                  ],
+                  "profile": "weighted_sum",
+                  "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+                  "settings": {
+                    "base_alphabet": "utf8_bytes",
+                    "context_window_bytes": 64,
+                    "lineage_policy": "content_addressed",
+                    "max_span_bytes": 16,
+                    "normalization_policy": "raw_utf8_bytes",
+                    "reserved_token_count": 16,
+                    "segmentation_profile": "dynamic_programming",
+                    "tie_break_policy": "anchor_length_bytes",
+                    "update_policy": "append_retire",
+                    "vocabulary_limit": 32768
+                  },
+                  "validation_boundary": {
+                    "corpus_measurement": "NOT_PERFORMED",
+                    "numeric_evaluation": "NOT_PERFORMED",
+                    "optimality": "NOT_CLAIMED",
+                    "status": "PROPOSAL_ONLY",
+                    "structural_compilation": "PASS",
+                    "theorem_status": "NOT_CLAIMED",
+                    "tokenizer_training": "NOT_PERFORMED"
+                  }
+                },
+                {
+                  "algorithm_steps": [
+                    "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+                    "Enumerate bounded contiguous spans and collect declared measurements.",
+                    "Reject spans that fail any hard constraint.",
+                    "Order feasible spans using the source construction profile and deterministic tie-break.",
+                    "Construct the bounded vocabulary while retaining all byte tokens.",
+                    "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+                    "Encode by dynamic programming over vocabulary matches.",
+                    "Decode by exact concatenation of stored token byte payloads.",
+                    "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+                  ],
+                  "blueprint_hash_sha256": "fb8f9b76bd4d9bc677d24d241dc4d0b0617a91d3a96e73b66b1f6f694a3232d9",
+                  "blueprint_id": "TOK-BP-02-398D2AEBF46D",
+                  "candidate_hash_sha256": "aa2b810dcd159cc7ad95642ddc848ea9a041fe3080689010e2e3283b1c8fea2d",
+                  "complexity_bounds": {
+                    "decode": "O(n) in reconstructed byte length",
+                    "segmentation": "O(n*16) match probes with a bounded prefix index",
+                    "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+                    "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+                  },
+                  "invariants": [
+                    "Every byte value 0..255 has a permanent base token.",
+                    "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+                    "No promoted span can replace or remove a byte token.",
+                    "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+                    "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+                    "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+                  ],
+                  "mathematical_objects": [
+                    {
+                      "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                      "object_id": "BASE_ALPHABET",
+                      "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                      "symbol": "B0"
+                    },
+                    {
+                      "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                      "object_id": "CANDIDATE_SPAN_SET",
+                      "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                      "symbol": "S_L(C)"
+                    },
+                    {
+                      "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                      "object_id": "EVIDENCE_VECTOR",
+                      "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                      "symbol": "e(span)"
+                    },
+                    {
+                      "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                      "object_id": "FEASIBILITY_GATE",
+                      "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                      "symbol": "F(span)"
+                    },
+                    {
+                      "definition": "Q(span) = (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)]) * (0.133333333333*frequency(span) + 0.2*compression_gain(span) + 0.133333333333*boundary_stability(span) + 0.133333333333*semantic_continuity(span) - 0.333333333333*reconstruction_error(span) - 0.066666666667*ambiguity_cost(span))",
+                      "object_id": "PROMOTION_FUNCTION",
+                      "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                      "symbol": "Phi_p(span)"
+                    },
+                    {
+                      "definition": "descending Q(s); ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                      "object_id": "PROMOTION_ORDER",
+                      "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                      "symbol": "prec_p"
+                    },
+                    {
+                      "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                      "object_id": "VOCABULARY_CONSTRUCTION",
+                      "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                      "symbol": "V_p"
+                    },
+                    {
+                      "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                      "object_id": "SEMANTIC_ANCHOR",
+                      "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                      "symbol": "anchor(span)"
+                    },
+                    {
+                      "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                      "object_id": "TOKEN_ID_ASSIGNMENT",
+                      "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                      "symbol": "id_p(token)"
+                    },
+                    {
+                      "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                      "object_id": "SEGMENTATION_RECURRENCE",
+                      "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                      "symbol": "DP_p(i)"
+                    },
+                    {
+                      "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                      "object_id": "EXACT_DECODE",
+                      "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                      "symbol": "decode(ids)"
+                    },
+                    {
+                      "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                      "object_id": "VOCABULARY_EVOLUTION",
+                      "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                      "symbol": "V_{k+1}"
+                    }
+                  ],
+                  "measurement_requirements": [
+                    {
+                      "direction": "maximize",
+                      "measure_id": "frequency",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "compression_gain",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "boundary_stability",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "semantic_continuity",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "reconstruction_error",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "ambiguity_cost",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    }
+                  ],
+                  "profile": "gated_weighted_sum",
+                  "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+                  "settings": {
+                    "base_alphabet": "utf8_bytes",
+                    "context_window_bytes": 64,
+                    "lineage_policy": "content_addressed",
+                    "max_span_bytes": 16,
+                    "normalization_policy": "raw_utf8_bytes",
+                    "reserved_token_count": 16,
+                    "segmentation_profile": "dynamic_programming",
+                    "tie_break_policy": "anchor_length_bytes",
+                    "update_policy": "append_retire",
+                    "vocabulary_limit": 32768
+                  },
+                  "validation_boundary": {
+                    "corpus_measurement": "NOT_PERFORMED",
+                    "numeric_evaluation": "NOT_PERFORMED",
+                    "optimality": "NOT_CLAIMED",
+                    "status": "PROPOSAL_ONLY",
+                    "structural_compilation": "PASS",
+                    "theorem_status": "NOT_CLAIMED",
+                    "tokenizer_training": "NOT_PERFORMED"
+                  }
+                },
+                {
+                  "algorithm_steps": [
+                    "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+                    "Enumerate bounded contiguous spans and collect declared measurements.",
+                    "Reject spans that fail any hard constraint.",
+                    "Order feasible spans using the source construction profile and deterministic tie-break.",
+                    "Construct the bounded vocabulary while retaining all byte tokens.",
+                    "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+                    "Encode by dynamic programming over vocabulary matches.",
+                    "Decode by exact concatenation of stored token byte payloads.",
+                    "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+                  ],
+                  "blueprint_hash_sha256": "a6afe38ff12c9f0d59a5842cf640181d97167ae40e8b204b3741ff4f884e6b1e",
+                  "blueprint_id": "TOK-BP-03-881B47767DE3",
+                  "candidate_hash_sha256": "72011a2eb4e32535db2d443a16b96e26deaa9e6e4c40b0e27c12630c4bc1d394",
+                  "complexity_bounds": {
+                    "decode": "O(n) in reconstructed byte length",
+                    "segmentation": "O(n*16) match probes with a bounded prefix index",
+                    "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+                    "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+                  },
+                  "invariants": [
+                    "Every byte value 0..255 has a permanent base token.",
+                    "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+                    "No promoted span can replace or remove a byte token.",
+                    "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+                    "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+                    "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+                  ],
+                  "mathematical_objects": [
+                    {
+                      "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                      "object_id": "BASE_ALPHABET",
+                      "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                      "symbol": "B0"
+                    },
+                    {
+                      "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                      "object_id": "CANDIDATE_SPAN_SET",
+                      "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                      "symbol": "S_L(C)"
+                    },
+                    {
+                      "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                      "object_id": "EVIDENCE_VECTOR",
+                      "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                      "symbol": "e(span)"
+                    },
+                    {
+                      "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                      "object_id": "FEASIBILITY_GATE",
+                      "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                      "symbol": "F(span)"
+                    },
+                    {
+                      "definition": "L(span) = <min reconstruction_error(span), max frequency(span), max compression_gain(span), max boundary_stability(span), max semantic_continuity(span), min ambiguity_cost(span)>",
+                      "object_id": "PROMOTION_FUNCTION",
+                      "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                      "symbol": "Phi_p(span)"
+                    },
+                    {
+                      "definition": "candidate-declared lexicographic measure tuple; ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                      "object_id": "PROMOTION_ORDER",
+                      "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                      "symbol": "prec_p"
+                    },
+                    {
+                      "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                      "object_id": "VOCABULARY_CONSTRUCTION",
+                      "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                      "symbol": "V_p"
+                    },
+                    {
+                      "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                      "object_id": "SEMANTIC_ANCHOR",
+                      "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                      "symbol": "anchor(span)"
+                    },
+                    {
+                      "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                      "object_id": "TOKEN_ID_ASSIGNMENT",
+                      "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                      "symbol": "id_p(token)"
+                    },
+                    {
+                      "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                      "object_id": "SEGMENTATION_RECURRENCE",
+                      "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                      "symbol": "DP_p(i)"
+                    },
+                    {
+                      "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                      "object_id": "EXACT_DECODE",
+                      "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                      "symbol": "decode(ids)"
+                    },
+                    {
+                      "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                      "object_id": "VOCABULARY_EVOLUTION",
+                      "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                      "symbol": "V_{k+1}"
+                    }
+                  ],
+                  "measurement_requirements": [
+                    {
+                      "direction": "maximize",
+                      "measure_id": "frequency",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "compression_gain",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "boundary_stability",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "semantic_continuity",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "reconstruction_error",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "ambiguity_cost",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    }
+                  ],
+                  "profile": "lexicographic",
+                  "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+                  "settings": {
+                    "base_alphabet": "utf8_bytes",
+                    "context_window_bytes": 64,
+                    "lineage_policy": "content_addressed",
+                    "max_span_bytes": 16,
+                    "normalization_policy": "raw_utf8_bytes",
+                    "reserved_token_count": 16,
+                    "segmentation_profile": "dynamic_programming",
+                    "tie_break_policy": "anchor_length_bytes",
+                    "update_policy": "append_retire",
+                    "vocabulary_limit": 32768
+                  },
+                  "validation_boundary": {
+                    "corpus_measurement": "NOT_PERFORMED",
+                    "numeric_evaluation": "NOT_PERFORMED",
+                    "optimality": "NOT_CLAIMED",
+                    "status": "PROPOSAL_ONLY",
+                    "structural_compilation": "PASS",
+                    "theorem_status": "NOT_CLAIMED",
+                    "tokenizer_training": "NOT_PERFORMED"
+                  }
+                },
+                {
+                  "algorithm_steps": [
+                    "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+                    "Enumerate bounded contiguous spans and collect declared measurements.",
+                    "Reject spans that fail any hard constraint.",
+                    "Order feasible spans using the source construction profile and deterministic tie-break.",
+                    "Construct the bounded vocabulary while retaining all byte tokens.",
+                    "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+                    "Encode by dynamic programming over vocabulary matches.",
+                    "Decode by exact concatenation of stored token byte payloads.",
+                    "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+                  ],
+                  "blueprint_hash_sha256": "01e16b605ed69d60ffc2e292ed86f5372a074706f013256218c1eb48a4ead650",
+                  "blueprint_id": "TOK-BP-04-0E17A1BFC40F",
+                  "candidate_hash_sha256": "b5f37da229f687998c40620509c324bac04cfa25a76c403b6cd966b1e4165702",
+                  "complexity_bounds": {
+                    "decode": "O(n) in reconstructed byte length",
+                    "segmentation": "O(n*16) match probes with a bounded prefix index",
+                    "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+                    "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+                  },
+                  "invariants": [
+                    "Every byte value 0..255 has a permanent base token.",
+                    "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+                    "No promoted span can replace or remove a byte token.",
+                    "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+                    "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+                    "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+                  ],
+                  "mathematical_objects": [
+                    {
+                      "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                      "object_id": "BASE_ALPHABET",
+                      "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                      "symbol": "B0"
+                    },
+                    {
+                      "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                      "object_id": "CANDIDATE_SPAN_SET",
+                      "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                      "symbol": "S_L(C)"
+                    },
+                    {
+                      "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                      "object_id": "EVIDENCE_VECTOR",
+                      "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                      "symbol": "e(span)"
+                    },
+                    {
+                      "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                      "object_id": "FEASIBILITY_GATE",
+                      "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                      "symbol": "F(span)"
+                    },
+                    {
+                      "definition": "P(span) = <+frequency(span), +compression_gain(span), +boundary_stability(span), +semantic_continuity(span), -reconstruction_error(span), -ambiguity_cost(span)>",
+                      "object_id": "PROMOTION_FUNCTION",
+                      "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                      "symbol": "Phi_p(span)"
+                    },
+                    {
+                      "definition": "ascending Pareto frontier layer, then declared measure-priority tuple; ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                      "object_id": "PROMOTION_ORDER",
+                      "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                      "symbol": "prec_p"
+                    },
+                    {
+                      "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                      "object_id": "VOCABULARY_CONSTRUCTION",
+                      "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                      "symbol": "V_p"
+                    },
+                    {
+                      "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                      "object_id": "SEMANTIC_ANCHOR",
+                      "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                      "symbol": "anchor(span)"
+                    },
+                    {
+                      "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                      "object_id": "TOKEN_ID_ASSIGNMENT",
+                      "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                      "symbol": "id_p(token)"
+                    },
+                    {
+                      "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                      "object_id": "SEGMENTATION_RECURRENCE",
+                      "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                      "symbol": "DP_p(i)"
+                    },
+                    {
+                      "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                      "object_id": "EXACT_DECODE",
+                      "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                      "symbol": "decode(ids)"
+                    },
+                    {
+                      "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                      "object_id": "VOCABULARY_EVOLUTION",
+                      "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                      "symbol": "V_{k+1}"
+                    }
+                  ],
+                  "measurement_requirements": [
+                    {
+                      "direction": "maximize",
+                      "measure_id": "frequency",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "compression_gain",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "boundary_stability",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "semantic_continuity",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "reconstruction_error",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "ambiguity_cost",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    }
+                  ],
+                  "profile": "pareto",
+                  "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+                  "settings": {
+                    "base_alphabet": "utf8_bytes",
+                    "context_window_bytes": 64,
+                    "lineage_policy": "content_addressed",
+                    "max_span_bytes": 16,
+                    "normalization_policy": "raw_utf8_bytes",
+                    "reserved_token_count": 16,
+                    "segmentation_profile": "dynamic_programming",
+                    "tie_break_policy": "anchor_length_bytes",
+                    "update_policy": "append_retire",
+                    "vocabulary_limit": 32768
+                  },
+                  "validation_boundary": {
+                    "corpus_measurement": "NOT_PERFORMED",
+                    "numeric_evaluation": "NOT_PERFORMED",
+                    "optimality": "NOT_CLAIMED",
+                    "status": "PROPOSAL_ONLY",
+                    "structural_compilation": "PASS",
+                    "theorem_status": "NOT_CLAIMED",
+                    "tokenizer_training": "NOT_PERFORMED"
+                  }
+                },
+                {
+                  "algorithm_steps": [
+                    "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+                    "Enumerate bounded contiguous spans and collect declared measurements.",
+                    "Reject spans that fail any hard constraint.",
+                    "Order feasible spans using the source construction profile and deterministic tie-break.",
+                    "Construct the bounded vocabulary while retaining all byte tokens.",
+                    "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+                    "Encode by dynamic programming over vocabulary matches.",
+                    "Decode by exact concatenation of stored token byte payloads.",
+                    "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+                  ],
+                  "blueprint_hash_sha256": "a2b7cdec11d9b434bc2296743155032b85f56cb6bca9f1f3c5abf680f00cfa01",
+                  "blueprint_id": "TOK-BP-05-D3FA6EE7E311",
+                  "candidate_hash_sha256": "693c0c7f7f5f81b2f56faf8be873d319d23f7532e537c0d23ce4f5afcf532d03",
+                  "complexity_bounds": {
+                    "decode": "O(n) in reconstructed byte length",
+                    "segmentation": "O(n*16) match probes with a bounded prefix index",
+                    "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+                    "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+                  },
+                  "invariants": [
+                    "Every byte value 0..255 has a permanent base token.",
+                    "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+                    "No promoted span can replace or remove a byte token.",
+                    "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+                    "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+                    "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+                  ],
+                  "mathematical_objects": [
+                    {
+                      "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                      "object_id": "BASE_ALPHABET",
+                      "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                      "symbol": "B0"
+                    },
+                    {
+                      "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                      "object_id": "CANDIDATE_SPAN_SET",
+                      "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                      "symbol": "S_L(C)"
+                    },
+                    {
+                      "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                      "object_id": "EVIDENCE_VECTOR",
+                      "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                      "symbol": "e(span)"
+                    },
+                    {
+                      "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                      "object_id": "FEASIBILITY_GATE",
+                      "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                      "symbol": "F(span)"
+                    },
+                    {
+                      "definition": "R(span) = min(+frequency(span), +compression_gain(span), +boundary_stability(span), +semantic_continuity(span), -reconstruction_error(span), -ambiguity_cost(span)) - (1*violation_training_cost(span))",
+                      "object_id": "PROMOTION_FUNCTION",
+                      "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                      "symbol": "Phi_p(span)"
+                    },
+                    {
+                      "definition": "descending R(s); ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                      "object_id": "PROMOTION_ORDER",
+                      "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                      "symbol": "prec_p"
+                    },
+                    {
+                      "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                      "object_id": "VOCABULARY_CONSTRUCTION",
+                      "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                      "symbol": "V_p"
+                    },
+                    {
+                      "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                      "object_id": "SEMANTIC_ANCHOR",
+                      "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                      "symbol": "anchor(span)"
+                    },
+                    {
+                      "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                      "object_id": "TOKEN_ID_ASSIGNMENT",
+                      "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                      "symbol": "id_p(token)"
+                    },
+                    {
+                      "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                      "object_id": "SEGMENTATION_RECURRENCE",
+                      "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                      "symbol": "DP_p(i)"
+                    },
+                    {
+                      "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                      "object_id": "EXACT_DECODE",
+                      "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                      "symbol": "decode(ids)"
+                    },
+                    {
+                      "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                      "object_id": "VOCABULARY_EVOLUTION",
+                      "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                      "symbol": "V_{k+1}"
+                    }
+                  ],
+                  "measurement_requirements": [
+                    {
+                      "direction": "maximize",
+                      "measure_id": "frequency",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "compression_gain",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "boundary_stability",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "maximize",
+                      "measure_id": "semantic_continuity",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "reconstruction_error",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    },
+                    {
+                      "direction": "minimize",
+                      "measure_id": "ambiguity_cost",
+                      "normalization": "unit_interval",
+                      "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+                    }
+                  ],
+                  "profile": "robust_floor",
+                  "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+                  "settings": {
+                    "base_alphabet": "utf8_bytes",
+                    "context_window_bytes": 64,
+                    "lineage_policy": "content_addressed",
+                    "max_span_bytes": 16,
+                    "normalization_policy": "raw_utf8_bytes",
+                    "reserved_token_count": 16,
+                    "segmentation_profile": "dynamic_programming",
+                    "tie_break_policy": "anchor_length_bytes",
+                    "update_policy": "append_retire",
+                    "vocabulary_limit": 32768
+                  },
+                  "validation_boundary": {
+                    "corpus_measurement": "NOT_PERFORMED",
+                    "numeric_evaluation": "NOT_PERFORMED",
+                    "optimality": "NOT_CLAIMED",
+                    "status": "PROPOSAL_ONLY",
+                    "structural_compilation": "PASS",
+                    "theorem_status": "NOT_CLAIMED",
+                    "tokenizer_training": "NOT_PERFORMED"
+                  }
+                }
+              ],
+              "claim_boundary": "The compiler emits deterministic tokenizer mathematics. It does not measure a corpus, train a tokenizer, select a winning blueprint, or certify optimality.",
+              "compiler_id": "supermath_tokenizer_math_compiler",
+              "compiler_version": "0.1.0",
+              "format": "supermath-tokenizer-blueprint-set/v1",
+              "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+              "request_id": "STSF-TOKENIZER-BLUEPRINT-001",
+              "settings": {
+                "base_alphabet": "utf8_bytes",
+                "context_window_bytes": 64,
+                "lineage_policy": "content_addressed",
+                "max_span_bytes": 16,
+                "normalization_policy": "raw_utf8_bytes",
+                "reserved_token_count": 16,
+                "segmentation_profile": "dynamic_programming",
+                "tie_break_policy": "anchor_length_bytes",
+                "update_policy": "append_retire",
+                "vocabulary_limit": 32768
+              },
+              "source_candidate_set_hash_sha256": "a17d02baf65c0ddff05c2d2070664c9a4f45e544f72154dbec7eb2aa16d04868",
+              "source_problem_hash_sha256": "dc740774543fc899295150cfcbf6944c26897e4212c8f298899ae7dc7fb4b140",
+              "source_problem_id": "STSF-TOKENIZER-MATH-001",
+              "status": "PROPOSAL_ONLY"
+            },
+            "task_id": "T2"
+          }
+        ],
+        "runner_id": "supermath_batch_runner",
+        "runner_version": "0.3.2",
+        "self_test_status": "PASS",
+        "task_count": 2,
+        "training_execution": false,
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/cli/supermath_cli_v0.3.0.py compile-tokenizer --request /mnt/data/work_supermath_032/stage/STD-SUPERMATH-001_v0.3.0/fixtures/tokenizer/tokenizer_math_request_v0.1.0.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "blueprint_count": 5,
+        "blueprint_set_hash_sha256": "b8ca1b72055a4fd1e9e8b411a0759e5f5f1a35310b6e8306a1872d0af4ab9473",
+        "blueprints": [
+          {
+            "algorithm_steps": [
+              "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+              "Enumerate bounded contiguous spans and collect declared measurements.",
+              "Reject spans that fail any hard constraint.",
+              "Order feasible spans using the source construction profile and deterministic tie-break.",
+              "Construct the bounded vocabulary while retaining all byte tokens.",
+              "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+              "Encode by dynamic programming over vocabulary matches.",
+              "Decode by exact concatenation of stored token byte payloads.",
+              "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+            ],
+            "blueprint_hash_sha256": "12a115ea8c06bc2f0b382c05c746bbcdfafddb7aa13404bb2a708d06b94db382",
+            "blueprint_id": "TOK-BP-01-E635C6E1DF9C",
+            "candidate_hash_sha256": "0f74b95eb57f7a80843e24a12c91aaa806bd59c3d6190dbe17bcadd7619e3955",
+            "complexity_bounds": {
+              "decode": "O(n) in reconstructed byte length",
+              "segmentation": "O(n*16) match probes with a bounded prefix index",
+              "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+              "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+            },
+            "invariants": [
+              "Every byte value 0..255 has a permanent base token.",
+              "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+              "No promoted span can replace or remove a byte token.",
+              "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+              "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+              "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+            ],
+            "mathematical_objects": [
+              {
+                "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                "object_id": "BASE_ALPHABET",
+                "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                "symbol": "B0"
+              },
+              {
+                "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                "object_id": "CANDIDATE_SPAN_SET",
+                "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                "symbol": "S_L(C)"
+              },
+              {
+                "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                "object_id": "EVIDENCE_VECTOR",
+                "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                "symbol": "e(span)"
+              },
+              {
+                "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                "object_id": "FEASIBILITY_GATE",
+                "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                "symbol": "F(span)"
+              },
+              {
+                "definition": "Q(span) = 0.133333333333*frequency(span) + 0.2*compression_gain(span) + 0.133333333333*boundary_stability(span) + 0.133333333333*semantic_continuity(span) - 0.333333333333*reconstruction_error(span) - 0.066666666667*ambiguity_cost(span)",
+                "object_id": "PROMOTION_FUNCTION",
+                "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                "symbol": "Phi_p(span)"
+              },
+              {
+                "definition": "descending Q(s); ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                "object_id": "PROMOTION_ORDER",
+                "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                "symbol": "prec_p"
+              },
+              {
+                "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                "object_id": "VOCABULARY_CONSTRUCTION",
+                "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                "symbol": "V_p"
+              },
+              {
+                "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                "object_id": "SEMANTIC_ANCHOR",
+                "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                "symbol": "anchor(span)"
+              },
+              {
+                "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                "object_id": "TOKEN_ID_ASSIGNMENT",
+                "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                "symbol": "id_p(token)"
+              },
+              {
+                "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                "object_id": "SEGMENTATION_RECURRENCE",
+                "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                "symbol": "DP_p(i)"
+              },
+              {
+                "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                "object_id": "EXACT_DECODE",
+                "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                "symbol": "decode(ids)"
+              },
+              {
+                "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                "object_id": "VOCABULARY_EVOLUTION",
+                "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                "symbol": "V_{k+1}"
+              }
+            ],
+            "measurement_requirements": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              }
+            ],
+            "profile": "weighted_sum",
+            "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+            "settings": {
+              "base_alphabet": "utf8_bytes",
+              "context_window_bytes": 64,
+              "lineage_policy": "content_addressed",
+              "max_span_bytes": 16,
+              "normalization_policy": "raw_utf8_bytes",
+              "reserved_token_count": 16,
+              "segmentation_profile": "dynamic_programming",
+              "tie_break_policy": "anchor_length_bytes",
+              "update_policy": "append_retire",
+              "vocabulary_limit": 32768
+            },
+            "validation_boundary": {
+              "corpus_measurement": "NOT_PERFORMED",
+              "numeric_evaluation": "NOT_PERFORMED",
+              "optimality": "NOT_CLAIMED",
+              "status": "PROPOSAL_ONLY",
+              "structural_compilation": "PASS",
+              "theorem_status": "NOT_CLAIMED",
+              "tokenizer_training": "NOT_PERFORMED"
+            }
+          },
+          {
+            "algorithm_steps": [
+              "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+              "Enumerate bounded contiguous spans and collect declared measurements.",
+              "Reject spans that fail any hard constraint.",
+              "Order feasible spans using the source construction profile and deterministic tie-break.",
+              "Construct the bounded vocabulary while retaining all byte tokens.",
+              "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+              "Encode by dynamic programming over vocabulary matches.",
+              "Decode by exact concatenation of stored token byte payloads.",
+              "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+            ],
+            "blueprint_hash_sha256": "fb8f9b76bd4d9bc677d24d241dc4d0b0617a91d3a96e73b66b1f6f694a3232d9",
+            "blueprint_id": "TOK-BP-02-398D2AEBF46D",
+            "candidate_hash_sha256": "aa2b810dcd159cc7ad95642ddc848ea9a041fe3080689010e2e3283b1c8fea2d",
+            "complexity_bounds": {
+              "decode": "O(n) in reconstructed byte length",
+              "segmentation": "O(n*16) match probes with a bounded prefix index",
+              "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+              "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+            },
+            "invariants": [
+              "Every byte value 0..255 has a permanent base token.",
+              "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+              "No promoted span can replace or remove a byte token.",
+              "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+              "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+              "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+            ],
+            "mathematical_objects": [
+              {
+                "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                "object_id": "BASE_ALPHABET",
+                "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                "symbol": "B0"
+              },
+              {
+                "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                "object_id": "CANDIDATE_SPAN_SET",
+                "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                "symbol": "S_L(C)"
+              },
+              {
+                "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                "object_id": "EVIDENCE_VECTOR",
+                "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                "symbol": "e(span)"
+              },
+              {
+                "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                "object_id": "FEASIBILITY_GATE",
+                "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                "symbol": "F(span)"
+              },
+              {
+                "definition": "Q(span) = (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)]) * (0.133333333333*frequency(span) + 0.2*compression_gain(span) + 0.133333333333*boundary_stability(span) + 0.133333333333*semantic_continuity(span) - 0.333333333333*reconstruction_error(span) - 0.066666666667*ambiguity_cost(span))",
+                "object_id": "PROMOTION_FUNCTION",
+                "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                "symbol": "Phi_p(span)"
+              },
+              {
+                "definition": "descending Q(s); ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                "object_id": "PROMOTION_ORDER",
+                "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                "symbol": "prec_p"
+              },
+              {
+                "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                "object_id": "VOCABULARY_CONSTRUCTION",
+                "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                "symbol": "V_p"
+              },
+              {
+                "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                "object_id": "SEMANTIC_ANCHOR",
+                "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                "symbol": "anchor(span)"
+              },
+              {
+                "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                "object_id": "TOKEN_ID_ASSIGNMENT",
+                "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                "symbol": "id_p(token)"
+              },
+              {
+                "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                "object_id": "SEGMENTATION_RECURRENCE",
+                "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                "symbol": "DP_p(i)"
+              },
+              {
+                "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                "object_id": "EXACT_DECODE",
+                "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                "symbol": "decode(ids)"
+              },
+              {
+                "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                "object_id": "VOCABULARY_EVOLUTION",
+                "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                "symbol": "V_{k+1}"
+              }
+            ],
+            "measurement_requirements": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              }
+            ],
+            "profile": "gated_weighted_sum",
+            "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+            "settings": {
+              "base_alphabet": "utf8_bytes",
+              "context_window_bytes": 64,
+              "lineage_policy": "content_addressed",
+              "max_span_bytes": 16,
+              "normalization_policy": "raw_utf8_bytes",
+              "reserved_token_count": 16,
+              "segmentation_profile": "dynamic_programming",
+              "tie_break_policy": "anchor_length_bytes",
+              "update_policy": "append_retire",
+              "vocabulary_limit": 32768
+            },
+            "validation_boundary": {
+              "corpus_measurement": "NOT_PERFORMED",
+              "numeric_evaluation": "NOT_PERFORMED",
+              "optimality": "NOT_CLAIMED",
+              "status": "PROPOSAL_ONLY",
+              "structural_compilation": "PASS",
+              "theorem_status": "NOT_CLAIMED",
+              "tokenizer_training": "NOT_PERFORMED"
+            }
+          },
+          {
+            "algorithm_steps": [
+              "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+              "Enumerate bounded contiguous spans and collect declared measurements.",
+              "Reject spans that fail any hard constraint.",
+              "Order feasible spans using the source construction profile and deterministic tie-break.",
+              "Construct the bounded vocabulary while retaining all byte tokens.",
+              "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+              "Encode by dynamic programming over vocabulary matches.",
+              "Decode by exact concatenation of stored token byte payloads.",
+              "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+            ],
+            "blueprint_hash_sha256": "a6afe38ff12c9f0d59a5842cf640181d97167ae40e8b204b3741ff4f884e6b1e",
+            "blueprint_id": "TOK-BP-03-881B47767DE3",
+            "candidate_hash_sha256": "72011a2eb4e32535db2d443a16b96e26deaa9e6e4c40b0e27c12630c4bc1d394",
+            "complexity_bounds": {
+              "decode": "O(n) in reconstructed byte length",
+              "segmentation": "O(n*16) match probes with a bounded prefix index",
+              "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+              "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+            },
+            "invariants": [
+              "Every byte value 0..255 has a permanent base token.",
+              "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+              "No promoted span can replace or remove a byte token.",
+              "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+              "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+              "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+            ],
+            "mathematical_objects": [
+              {
+                "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                "object_id": "BASE_ALPHABET",
+                "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                "symbol": "B0"
+              },
+              {
+                "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                "object_id": "CANDIDATE_SPAN_SET",
+                "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                "symbol": "S_L(C)"
+              },
+              {
+                "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                "object_id": "EVIDENCE_VECTOR",
+                "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                "symbol": "e(span)"
+              },
+              {
+                "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                "object_id": "FEASIBILITY_GATE",
+                "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                "symbol": "F(span)"
+              },
+              {
+                "definition": "L(span) = <min reconstruction_error(span), max frequency(span), max compression_gain(span), max boundary_stability(span), max semantic_continuity(span), min ambiguity_cost(span)>",
+                "object_id": "PROMOTION_FUNCTION",
+                "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                "symbol": "Phi_p(span)"
+              },
+              {
+                "definition": "candidate-declared lexicographic measure tuple; ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                "object_id": "PROMOTION_ORDER",
+                "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                "symbol": "prec_p"
+              },
+              {
+                "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                "object_id": "VOCABULARY_CONSTRUCTION",
+                "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                "symbol": "V_p"
+              },
+              {
+                "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                "object_id": "SEMANTIC_ANCHOR",
+                "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                "symbol": "anchor(span)"
+              },
+              {
+                "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                "object_id": "TOKEN_ID_ASSIGNMENT",
+                "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                "symbol": "id_p(token)"
+              },
+              {
+                "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                "object_id": "SEGMENTATION_RECURRENCE",
+                "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                "symbol": "DP_p(i)"
+              },
+              {
+                "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                "object_id": "EXACT_DECODE",
+                "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                "symbol": "decode(ids)"
+              },
+              {
+                "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                "object_id": "VOCABULARY_EVOLUTION",
+                "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                "symbol": "V_{k+1}"
+              }
+            ],
+            "measurement_requirements": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              }
+            ],
+            "profile": "lexicographic",
+            "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+            "settings": {
+              "base_alphabet": "utf8_bytes",
+              "context_window_bytes": 64,
+              "lineage_policy": "content_addressed",
+              "max_span_bytes": 16,
+              "normalization_policy": "raw_utf8_bytes",
+              "reserved_token_count": 16,
+              "segmentation_profile": "dynamic_programming",
+              "tie_break_policy": "anchor_length_bytes",
+              "update_policy": "append_retire",
+              "vocabulary_limit": 32768
+            },
+            "validation_boundary": {
+              "corpus_measurement": "NOT_PERFORMED",
+              "numeric_evaluation": "NOT_PERFORMED",
+              "optimality": "NOT_CLAIMED",
+              "status": "PROPOSAL_ONLY",
+              "structural_compilation": "PASS",
+              "theorem_status": "NOT_CLAIMED",
+              "tokenizer_training": "NOT_PERFORMED"
+            }
+          },
+          {
+            "algorithm_steps": [
+              "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+              "Enumerate bounded contiguous spans and collect declared measurements.",
+              "Reject spans that fail any hard constraint.",
+              "Order feasible spans using the source construction profile and deterministic tie-break.",
+              "Construct the bounded vocabulary while retaining all byte tokens.",
+              "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+              "Encode by dynamic programming over vocabulary matches.",
+              "Decode by exact concatenation of stored token byte payloads.",
+              "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+            ],
+            "blueprint_hash_sha256": "01e16b605ed69d60ffc2e292ed86f5372a074706f013256218c1eb48a4ead650",
+            "blueprint_id": "TOK-BP-04-0E17A1BFC40F",
+            "candidate_hash_sha256": "b5f37da229f687998c40620509c324bac04cfa25a76c403b6cd966b1e4165702",
+            "complexity_bounds": {
+              "decode": "O(n) in reconstructed byte length",
+              "segmentation": "O(n*16) match probes with a bounded prefix index",
+              "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+              "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+            },
+            "invariants": [
+              "Every byte value 0..255 has a permanent base token.",
+              "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+              "No promoted span can replace or remove a byte token.",
+              "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+              "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+              "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+            ],
+            "mathematical_objects": [
+              {
+                "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                "object_id": "BASE_ALPHABET",
+                "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                "symbol": "B0"
+              },
+              {
+                "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                "object_id": "CANDIDATE_SPAN_SET",
+                "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                "symbol": "S_L(C)"
+              },
+              {
+                "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                "object_id": "EVIDENCE_VECTOR",
+                "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                "symbol": "e(span)"
+              },
+              {
+                "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                "object_id": "FEASIBILITY_GATE",
+                "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                "symbol": "F(span)"
+              },
+              {
+                "definition": "P(span) = <+frequency(span), +compression_gain(span), +boundary_stability(span), +semantic_continuity(span), -reconstruction_error(span), -ambiguity_cost(span)>",
+                "object_id": "PROMOTION_FUNCTION",
+                "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                "symbol": "Phi_p(span)"
+              },
+              {
+                "definition": "ascending Pareto frontier layer, then declared measure-priority tuple; ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                "object_id": "PROMOTION_ORDER",
+                "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                "symbol": "prec_p"
+              },
+              {
+                "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                "object_id": "VOCABULARY_CONSTRUCTION",
+                "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                "symbol": "V_p"
+              },
+              {
+                "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                "object_id": "SEMANTIC_ANCHOR",
+                "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                "symbol": "anchor(span)"
+              },
+              {
+                "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                "object_id": "TOKEN_ID_ASSIGNMENT",
+                "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                "symbol": "id_p(token)"
+              },
+              {
+                "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                "object_id": "SEGMENTATION_RECURRENCE",
+                "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                "symbol": "DP_p(i)"
+              },
+              {
+                "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                "object_id": "EXACT_DECODE",
+                "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                "symbol": "decode(ids)"
+              },
+              {
+                "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                "object_id": "VOCABULARY_EVOLUTION",
+                "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                "symbol": "V_{k+1}"
+              }
+            ],
+            "measurement_requirements": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              }
+            ],
+            "profile": "pareto",
+            "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+            "settings": {
+              "base_alphabet": "utf8_bytes",
+              "context_window_bytes": 64,
+              "lineage_policy": "content_addressed",
+              "max_span_bytes": 16,
+              "normalization_policy": "raw_utf8_bytes",
+              "reserved_token_count": 16,
+              "segmentation_profile": "dynamic_programming",
+              "tie_break_policy": "anchor_length_bytes",
+              "update_policy": "append_retire",
+              "vocabulary_limit": 32768
+            },
+            "validation_boundary": {
+              "corpus_measurement": "NOT_PERFORMED",
+              "numeric_evaluation": "NOT_PERFORMED",
+              "optimality": "NOT_CLAIMED",
+              "status": "PROPOSAL_ONLY",
+              "structural_compilation": "PASS",
+              "theorem_status": "NOT_CLAIMED",
+              "tokenizer_training": "NOT_PERFORMED"
+            }
+          },
+          {
+            "algorithm_steps": [
+              "Convert source text to raw UTF-8 bytes without pre-tokenization normalization.",
+              "Enumerate bounded contiguous spans and collect declared measurements.",
+              "Reject spans that fail any hard constraint.",
+              "Order feasible spans using the source construction profile and deterministic tie-break.",
+              "Construct the bounded vocabulary while retaining all byte tokens.",
+              "Assign content-addressed semantic anchors and deterministic runtime IDs.",
+              "Encode by dynamic programming over vocabulary matches.",
+              "Decode by exact concatenation of stored token byte payloads.",
+              "Record vocabulary additions, retention, retirement, parent anchors, and non-reused IDs."
+            ],
+            "blueprint_hash_sha256": "a2b7cdec11d9b434bc2296743155032b85f56cb6bca9f1f3c5abf680f00cfa01",
+            "blueprint_id": "TOK-BP-05-D3FA6EE7E311",
+            "candidate_hash_sha256": "693c0c7f7f5f81b2f56faf8be873d319d23f7532e537c0d23ce4f5afcf532d03",
+            "complexity_bounds": {
+              "decode": "O(n) in reconstructed byte length",
+              "segmentation": "O(n*16) match probes with a bounded prefix index",
+              "span_enumeration": "O(n*16) candidate observations for corpus byte length n before deduplication",
+              "vocabulary_ordering": "O(M log M) for M distinct feasible spans under a total-order profile"
+            },
+            "invariants": [
+              "Every byte value 0..255 has a permanent base token.",
+              "decode(encode(bytes)) returns the identical byte sequence when the emitted vocabulary record is retained.",
+              "No promoted span can replace or remove a byte token.",
+              "Identical request, problem, measurements, and corpus order produce identical anchors, ordering, and blueprints.",
+              "Runtime token IDs are operational labels; semantic anchors carry lineage identity.",
+              "Generated mathematics remains PROPOSAL_ONLY until corpus measurements and validation evidence exist."
+            ],
+            "mathematical_objects": [
+              {
+                "definition": "B0 = {byte(v) | v in {0,...,255}}",
+                "object_id": "BASE_ALPHABET",
+                "operational_meaning": "Every input is represented by raw UTF-8 bytes before any promoted token is considered.",
+                "symbol": "B0"
+              },
+              {
+                "definition": "S_L(C) = {C[i:j] | 0 <= i < j <= |C| and 2 <= j-i <= 16}",
+                "object_id": "CANDIDATE_SPAN_SET",
+                "operational_meaning": "Enumerate contiguous byte spans up to the declared maximum length; single bytes remain in B0.",
+                "symbol": "S_L(C)"
+              },
+              {
+                "definition": "e(span) = <frequency(span), compression_gain(span), boundary_stability(span), semantic_continuity(span), reconstruction_error(span), ambiguity_cost(span)>",
+                "object_id": "EVIDENCE_VECTOR",
+                "operational_meaning": "Bind each candidate span to externally measured normalized evidence without claiming the measurements in advance.",
+                "symbol": "e(span)"
+              },
+              {
+                "definition": "F(span) = I[2 <= |span| <= 16] * (I[exact_decode(span)] * I[finite_vocabulary(span)] * I[deterministic_replay(span)])",
+                "object_id": "FEASIBILITY_GATE",
+                "operational_meaning": "Only spans satisfying all hard constraints can enter promotion order.",
+                "symbol": "F(span)"
+              },
+              {
+                "definition": "R(span) = min(+frequency(span), +compression_gain(span), +boundary_stability(span), +semantic_continuity(span), -reconstruction_error(span), -ambiguity_cost(span)) - (1*violation_training_cost(span))",
+                "object_id": "PROMOTION_FUNCTION",
+                "operational_meaning": "Use the source Supermath candidate profile as the span-promotion relation.",
+                "symbol": "Phi_p(span)"
+              },
+              {
+                "definition": "descending R(s); ascending anchor_sha256(s), then ascending byte_length(s), then ascending bytes_hex(s)",
+                "object_id": "PROMOTION_ORDER",
+                "operational_meaning": "Convert the profile relation into a deterministic total order after measurements are supplied.",
+                "symbol": "prec_p"
+              },
+              {
+                "definition": "V_p = R_reserved union B0 union First_32496(sort({span in S_L(C) | F(span)=1}, prec_p))",
+                "object_id": "VOCABULARY_CONSTRUCTION",
+                "operational_meaning": "Reserve 16 IDs, retain all 256 byte tokens, and promote at most 32496 spans.",
+                "symbol": "V_p"
+              },
+              {
+                "definition": "anchor(span) = SHA256('STSF_TOKEN_V1' || byte_length(span) || bytes(span) || normalization_policy || sorted(parent_anchors))",
+                "object_id": "SEMANTIC_ANCHOR",
+                "operational_meaning": "Preserve stable token lineage independently of runtime token ID assignment.",
+                "symbol": "anchor(span)"
+              },
+              {
+                "definition": "reserved IDs first; byte IDs follow in byte-value order; promoted IDs follow prec_p; retired IDs are never reused",
+                "object_id": "TOKEN_ID_ASSIGNMENT",
+                "operational_meaning": "Assign compact runtime IDs deterministically while semantic anchors remain stable.",
+                "symbol": "id_p(token)"
+              },
+              {
+                "definition": "DP_p(0)=(0,0,[]); DP_p(i)=lexmin_{t in V_p, t suffix-matches C[0:i]}(DP_p(i-|t|)+(1,rank_p(t),[anchor(t)]))",
+                "object_id": "SEGMENTATION_RECURRENCE",
+                "operational_meaning": "Find a deterministic valid segmentation by minimizing token count, then promotion rank, then anchor sequence.",
+                "symbol": "DP_p(i)"
+              },
+              {
+                "definition": "decode([id_1,...,id_n]) = bytes(token(id_1)) || ... || bytes(token(id_n))",
+                "object_id": "EXACT_DECODE",
+                "operational_meaning": "Concatenate stored token byte payloads exactly; UTF-8 interpretation occurs only after byte reconstruction.",
+                "symbol": "decode(ids)"
+              },
+              {
+                "definition": "V_{k+1}=R_reserved union B0 union Keep_k union Add_k; retired anchors remain in lineage registry and numeric IDs are not reused",
+                "object_id": "VOCABULARY_EVOLUTION",
+                "operational_meaning": "Permit bounded vocabulary updates without silently changing token identity or historical decode records.",
+                "symbol": "V_{k+1}"
+              }
+            ],
+            "measurement_requirements": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "normalization": "unit_interval",
+                "status": "EXTERNAL_MEASUREMENT_REQUIRED"
+              }
+            ],
+            "profile": "robust_floor",
+            "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+            "settings": {
+              "base_alphabet": "utf8_bytes",
+              "context_window_bytes": 64,
+              "lineage_policy": "content_addressed",
+              "max_span_bytes": 16,
+              "normalization_policy": "raw_utf8_bytes",
+              "reserved_token_count": 16,
+              "segmentation_profile": "dynamic_programming",
+              "tie_break_policy": "anchor_length_bytes",
+              "update_policy": "append_retire",
+              "vocabulary_limit": 32768
+            },
+            "validation_boundary": {
+              "corpus_measurement": "NOT_PERFORMED",
+              "numeric_evaluation": "NOT_PERFORMED",
+              "optimality": "NOT_CLAIMED",
+              "status": "PROPOSAL_ONLY",
+              "structural_compilation": "PASS",
+              "theorem_status": "NOT_CLAIMED",
+              "tokenizer_training": "NOT_PERFORMED"
+            }
+          }
+        ],
+        "claim_boundary": "The compiler emits deterministic tokenizer mathematics. It does not measure a corpus, train a tokenizer, select a winning blueprint, or certify optimality.",
+        "compiler_id": "supermath_tokenizer_math_compiler",
+        "compiler_version": "0.1.0",
+        "format": "supermath-tokenizer-blueprint-set/v1",
+        "request_hash_sha256": "dc72b5b1a10c5b30f1e2bce3af45dc918d90154bca6784ef874dd4e9630b0e00",
+        "request_id": "STSF-TOKENIZER-BLUEPRINT-001",
+        "runtime_audit_hash_sha256": "deddbeb75970968f7e67c45cb0fb3100fa15cfe5a141138a7621c184e50fc06c",
+        "settings": {
+          "base_alphabet": "utf8_bytes",
+          "context_window_bytes": 64,
+          "lineage_policy": "content_addressed",
+          "max_span_bytes": 16,
+          "normalization_policy": "raw_utf8_bytes",
+          "reserved_token_count": 16,
+          "segmentation_profile": "dynamic_programming",
+          "tie_break_policy": "anchor_length_bytes",
+          "update_policy": "append_retire",
+          "vocabulary_limit": 32768
+        },
+        "source_candidate_set_hash_sha256": "a17d02baf65c0ddff05c2d2070664c9a4f45e544f72154dbec7eb2aa16d04868",
+        "source_problem_hash_sha256": "dc740774543fc899295150cfcbf6944c26897e4212c8f298899ae7dc7fb4b140",
+        "source_problem_id": "STSF-TOKENIZER-MATH-001",
+        "status": "PROPOSAL_ONLY"
+      }
+    },
+    {
+      "candidate_count": 5,
+      "check_id": "CI-GENERIC-TOKENIZER-REPLAY",
+      "status": "PASS"
+    },
+    {
+      "blueprint_count": 5,
+      "check_id": "CI-TOKENIZER-BLUEPRINT-REPLAY",
+      "object_counts": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "status": "PASS"
+    }
+  ],
+  "ci_status": "PASS",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.2",
+  "runner_id": "supermath_ci_runner",
+  "runner_version": "0.3.2"
+}

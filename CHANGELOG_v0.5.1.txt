@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.1
+DATE: 2026-12-09
+STATUS: REVIEW
+CHANGE external CTI repair-evidence dependency to package/standard v12.0.0, implementation v9.0.0. KEEP historical evidence, mathematical engines, all prior versioned files, and CLI commands. Version-aligned routing, CI, indexes and manifests. No other repair included.

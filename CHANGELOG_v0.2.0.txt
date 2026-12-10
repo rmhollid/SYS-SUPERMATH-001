@@ -1,0 +1,10 @@
+STD-SUPERMATH-001 v0.2.0
+- Applied CTI issue solution register for 125 issues.
+- Added full STD-PRIME-BOUNDARY-001 draft replacing stub usage while preserving old stub.
+- Added STD-MATHLANG-001.
+- Added STD-MATH-SEMANTIC-CONTINUITY-001.
+- Added construction, semantic envelope, semantic continuity, and CTI issue schemas.
+- Added root/language/continuity runtime scaffolds.
+- Added dependency/version/artifact/schema/runtime/report/validation indexes.
+- Added CI runner v0.2.0 with schema and issue-register checks.
+- Preserved existing v0.1.9 artifacts.

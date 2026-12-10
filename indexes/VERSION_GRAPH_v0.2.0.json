@@ -1,0 +1,7 @@
+{
+  "change_class": "minor",
+  "current_version": "0.2.0",
+  "package_id": "STD-SUPERMATH-001",
+  "predecessor": "0.1.9",
+  "reason": "CTI issue solutions and new standard integrations"
+}

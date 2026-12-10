@@ -1,0 +1,16 @@
+STD-SUPERMATH-001_v0.1.4 scaffold update
+
+Added runtime validator stub:
+- prg/governance/math_gov_protected_action_validator_v0.1.0.py
+
+Purpose:
+- validates protected mathematical action requests
+- blocks self-certification
+- blocks unverified proof promotion
+- requires evidence, replay reference, authority scope, and audit reference
+- emits JSON decision records
+- includes built-in self-test mode
+
+Version increment:
+- package v0.1.3 -> v0.1.4
+- prior versions preserved unchanged

@@ -1,0 +1,66 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_PACKAGE_STANDARD"
+CATEGORY: "PACKAGE_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-001"
+VERSION: "0.3.0"
+STATUS: "DRAFT_REPAIRED"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-23"
+COMPATIBILITY: "STSF==7.8.17"
+
+# 2. PURPOSE_SCOPE
+Defines the Supermath package as a governed mathematical framework containing Prime Boundary, Prime Decode, Math Governance, MathLang, Semantic Continuity, CLI/GUI/AI/batch surfaces, schemas, runtimes, and validation reports. Version 0.3.0 is a bounded package-integrity repair release over v0.2.8. It preserves GENERATOR_FLOW_PRIMITIVE while repairing stale runtime entrypoint bindings, removing compiled cache artifacts from the package, reconciling artifact index and manifest counts, and adding CI checks that prevent those defects from silently passing.
+
+# 3. DEFINITIONS
+Supermath Package: The distributable artifact STD-SUPERMATH-001.
+Root Standard: STD-PRIME-BOUNDARY-001.
+Operational Surface: CLI, GUI, AI hook, or batch runner.
+Generator Flow Primitive: A governed mathematical primitive that estimates next-state evolution from a state vector, bounded generator, and bounded step using an exponential flow operator.
+Generator: A local update rule represented as a bounded matrix, linear operator, or validated finite-dimensional operator surrogate.
+Flow Operator: The operator exp(G Delta t) used to map local generator behavior into a bounded next-state estimate.
+Semantic Drift: A measured difference between pre-flow and post-flow semantic state projections under a declared metric.
+
+# 4. SYSTEM_OVERVIEW
+Supermath packages standards, schemas, runtime scaffolds, governance rules, fixtures, validation profiles, and reports.
+
+# 5. ARCHITECTURE
+Package layers: spec, schemas, prg, fixtures, validation, reports, sources, indexes, manifest. Primitive records live under spec/primitives, schemas/primitives, validation/primitives, and examples/primitives.
+
+# 6. INTERFACE_DEFINITIONS
+Primary interfaces are exposed through CLI, AI hook, bounded batch runner, read-only GUI status surface, root runtime status surface, CI runner, and governed primitive records.
+
+# 7. DATA_MODELS
+Package manifest, manifest object hash, file-hash list, dependency graph, artifact index, schema index, runtime entrypoint map, behavior-vector index, report index, validation index, CTI issue scoring record, package-integrity repair record, generator-flow primitive record, generator-flow replay record.
+
+# 8. ALGORITHMIC_FORMALISM
+Package validation loads manifest, checks required artifacts, validates schema JSON shape, rejects active zero-section standards, rejects active stub-named paths, rejects compiled cache artifacts, verifies current-version runtime entrypoint bindings, reconciles artifact index and manifest counts, validates generator-flow primitive artifacts, runs behavior vectors, runs self-tests, emits CI report, and binds the report to an audit hash. GENERATOR_FLOW_PRIMITIVE models local-to-global state evolution as s_next approximately equals exp(G Delta t)s, with approximation order, boundedness validation, semantic drift measurement, and replay emission required before use.
+
+# 9. DEPENDENCIES
+Root dependency graph is provided in indexes/DEPENDENCY_GRAPH_v0.2.0.json.
+
+# 10. CONSTRAINTS
+No component may claim certification without validation. Existing artifacts must not be destructively modified during solution passes.
+
+# 11. FAILURE_MODES
+Missing artifact, schema parse failure, CI failure, hash mismatch, stale runtime binding, active stub artifact, compiled cache artifact, artifact-count mismatch, zero-section active standard, unvalidated claim, governance-token absence.
+
+# 12. SECURITY_CONSIDERATIONS
+Default local execution, fail-closed governance, audit hashes, no silent promotion, no ungoverned batch execution.
+
+# 13. VALIDATION_CRITERIA
+CI must pass, active standards must expose all fifteen canonical STSF section markers, active stub-named paths must be absent, compiled cache artifacts must be absent, current runtime entrypoints must not point to stale package-owned versions, artifact index count must match manifest count, generator-flow primitive files must exist and validate, reports must be emitted, and package acceptance must not infer theorem/proof/global-solver certification from file presence alone.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Add future engines and primitives through schema + runtime or record definition + behavior vectors or examples + CI + CTI issue record.
+
+# 15. VERSIONING_POLICY
+v0.2.0 was a minor package expansion applying CTI issue solutions without breaking previous v0.1.9 files.
+
+v0.2.7 is a bounded repair release over v0.2.6. It preserves v0.2.6 historical artifacts, adds current-version package metadata, retires active stub filenames into archive scope, replaces misleading manifest checksum naming with separate manifest-object and file-list checksum artifacts, and strengthens CI so active zero-section standards cannot pass.
+
+
+v0.2.8 adds GENERATOR_FLOW_PRIMITIVE as a governed SuperMath primitive. It does not certify exact global evolution unless exact exponential evaluation, boundedness, approximation order, semantic drift metric, and replay record validation are declared and passed.
+
+
+v0.3.0 repairs v0.2.8 package-integrity defects: stale runtime entrypoint bindings to v0.2.7 scripts, compiled cache artifacts in the distributed tree, artifact index versus manifest count mismatch, and missing CI gates for those conditions. No theorem, proof, exact-flow, physical, cryptographic, or global-solver certification is added.

@@ -1,0 +1,33 @@
+{
+  "entrypoints": [
+    {
+      "args": [
+        "--root",
+        "."
+      ],
+      "id": "ci",
+      "path": "prg/ci/supermath_ci_runner_v0.2.0.py"
+    },
+    {
+      "args": [
+        "--self-test"
+      ],
+      "id": "prime_boundary_core",
+      "path": "prg/root/prime_boundary_core_v0.1.0.py"
+    },
+    {
+      "args": [
+        "--self-test"
+      ],
+      "id": "mathlang_qualifier",
+      "path": "prg/language/mathlang_qualifier_v0.1.0.py"
+    },
+    {
+      "args": [
+        "--self-test"
+      ],
+      "id": "semantic_continuity_validator",
+      "path": "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.3
+DATE: 2026-12-09
+STATUS: REVIEW
+CHANGE strict JSON admission for active operational entrypoints; reject duplicate keys, malformed UTF-8, nonfinite numbers and invalid Unicode. KEEP mathematical algorithm files, existing numerical bounds, prior versioned files and evidence.

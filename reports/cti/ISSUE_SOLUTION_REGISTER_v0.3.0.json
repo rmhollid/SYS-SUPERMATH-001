@@ -1,0 +1,55 @@
+{
+  "audit_hash_sha256": "f60d0bf5fb4bb1c3438866daa6a93b5e74871f84f4ce63e19271ca7d400e7e19",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.0",
+  "records": [
+    {
+      "cti_score": 0.997,
+      "issue": "CI can pass without validating all active spec documents",
+      "issue_id": "SM-030-001",
+      "selected_repair": "Enumerate all active spec txt docs and require 15 sections or explicit classification; convert AI batch profile to 15-section document.",
+      "severity": "HIGH",
+      "status": "APPLIED"
+    },
+    {
+      "cti_score": 0.982,
+      "issue": "GUI default path fails in headless/runtime environments",
+      "issue_id": "SM-030-002",
+      "selected_repair": "Add DISPLAY detection and governed JSON GUI_UNAVAILABLE fallback without traceback.",
+      "severity": "HIGH",
+      "status": "APPLIED"
+    },
+    {
+      "cti_score": 0.975,
+      "issue": "Generator-flow schema is too permissive",
+      "issue_id": "SM-030-003",
+      "selected_repair": "Require operator_bound_estimate, close additionalProperties, and use controlled exactness/certification fields.",
+      "severity": "MEDIUM",
+      "status": "APPLIED"
+    },
+    {
+      "cti_score": 0.941,
+      "issue": "Example audit hash is placeholder-shaped",
+      "issue_id": "SM-030-004",
+      "selected_repair": "Replace zero placeholder with deterministic hash over example record minus audit field.",
+      "severity": "MEDIUM",
+      "status": "APPLIED"
+    },
+    {
+      "cti_score": 0.989,
+      "issue": "Validation profile requirements are not enforced by machine tests",
+      "issue_id": "SM-030-005",
+      "selected_repair": "Add primitive validator and negative behavior vectors for overstep, missing replay, missing approximation order, exactness overclaim, and placeholder hash.",
+      "severity": "MEDIUM",
+      "status": "APPLIED"
+    },
+    {
+      "cti_score": 0.842,
+      "issue": "Old active indexes/reports may confuse authority",
+      "issue_id": "SM-030-006",
+      "selected_repair": "Declare current authoritative artifacts in MANIFEST.json and add CI authority pointer check.",
+      "severity": "LOW",
+      "status": "APPLIED"
+    }
+  ]
+}

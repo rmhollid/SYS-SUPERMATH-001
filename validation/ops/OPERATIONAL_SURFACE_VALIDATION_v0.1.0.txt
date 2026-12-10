@@ -1,0 +1,8 @@
+# OPERATIONAL_SURFACE_VALIDATION_v0.1.0
+
+VAL-SUPERMATH-OPS-001: CLI surface SHALL emit JSON status.
+VAL-SUPERMATH-OPS-002: GUI surface SHALL remain staged/read-only until governed execution is approved.
+VAL-SUPERMATH-OPS-003: AI hooks SHALL have PROPOSAL_ONLY authority and SHALL NOT claim commit authority.
+VAL-SUPERMATH-OPS-004: Batch jobs SHALL support dry-run validation before execution.
+VAL-SUPERMATH-OPS-005: Protected mathematical actions SHALL require STD-MATH-GOV-001 governance validation.
+VAL-SUPERMATH-OPS-006: No operational surface SHALL allow activation/proof claims without verifier/governor evidence.

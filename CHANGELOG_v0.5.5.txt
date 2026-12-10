@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.5
+DATE: 2026-12-09
+STATUS: REVIEW
+CHANGE shared fixed mathematical engine dispatch for runtime and admitted batch work. KEEP mathematical algorithms, byte budgets, operation allowlists, proposal-only AI hook, direct adapters, CLI syntax and history.

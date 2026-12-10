@@ -1,0 +1,19 @@
+# CI_VALIDATION_PROFILE_v0.1.0
+PACKAGE: STD-SUPERMATH-001
+PACKAGE_VERSION: 0.1.8
+RUNNER: prg/ci/supermath_ci_runner_v0.1.0.py
+
+PURPOSE:
+Define the first unified CI validation surface for the Supermath package.
+
+REQUIRED_CHECKS:
+1. Required governance artifacts exist.
+2. math_gov_protected_action_validator self-test passes.
+3. Protected mathematical action behavior vectors pass.
+4. AI/batch governance validator self-test passes.
+
+FAILURE_POLICY:
+Fail closed. A missing artifact, failed self-test, behavior-vector mismatch, malformed JSON result, timeout, or runtime exception SHALL produce CI status FAIL.
+
+CLAIM_BOUNDARY:
+CI PASS means package-local governance checks passed. It does not certify mathematical truth, theorem validity, production security, or external deployment readiness.

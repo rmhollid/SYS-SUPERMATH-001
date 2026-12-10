@@ -1,0 +1,199 @@
+{
+  "audit_hash_sha256": "f79fb956d1c9f432ac5610362f9922118be3b90b9182aa09c3e04d8e9e0c1c17",
+  "checks": [
+    {
+      "check_id": "CI-ARTIFACT-EXISTS",
+      "results": [
+        {
+          "artifact": "spec/governance/STD-MATH-GOV-001_v0.1.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "schemas/governance/ProtectedMathematicalAction.schema.json",
+          "exists": true
+        },
+        {
+          "artifact": "validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "prg/governance/math_gov_protected_action_validator_v0.1.0.py",
+          "exists": true
+        },
+        {
+          "artifact": "fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json",
+          "exists": true
+        },
+        {
+          "artifact": "prg/governance/ai_batch_governance_validator_v0.1.0.py",
+          "exists": true
+        },
+        {
+          "artifact": "schemas/hooks/AIHookRequest.schema.json",
+          "exists": true
+        },
+        {
+          "artifact": "schemas/batch/BatchJobGovernance.schema.json",
+          "exists": true
+        },
+        {
+          "artifact": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "schemas/continuity/InvariantAnchorRecord.schema.json",
+          "exists": true
+        },
+        {
+          "artifact": "validation/cti/MATH_SEMANTIC_CONTINUITY_DECISION_LOG_v0.1.0.json",
+          "exists": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-SELFTEST:prg/governance/math_gov_protected_action_validator_v0.1.0.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "d56964b12b51e375f93344f078653b430fca9f209ac9393caed457d490d50069",
+        "results": [
+          {
+            "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+            "name": "valid_traversal_authorization",
+            "observed_decision": "APPROVE_WITH_CONSTRAINTS",
+            "passed": true
+          },
+          {
+            "expected_decision": "QUARANTINE",
+            "name": "reject_self_certification",
+            "observed_decision": "QUARANTINE",
+            "passed": true
+          },
+          {
+            "expected_decision": "DENY",
+            "name": "reject_unverified_promotion",
+            "observed_decision": "DENY",
+            "passed": true
+          }
+        ],
+        "runtime_id": "math_gov_protected_action_validator",
+        "self_test_status": "PASS",
+        "standard_id": "STD-MATH-GOV-001"
+      }
+    },
+    {
+      "check_id": "CI-MATH-GOV-BEHAVIOR-VECTORS",
+      "passed": 6,
+      "results": [
+        {
+          "behavior_vector_id": "BV-MGOV-001-VALID-TRAVERSAL",
+          "expected_blockers": [],
+          "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+          "observed_blockers": [],
+          "observed_decision": "APPROVE_WITH_CONSTRAINTS",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-002-SELF-CERTIFICATION",
+          "expected_blockers": [
+            "BLOCKED_SELF_CERTIFICATION"
+          ],
+          "expected_decision": "QUARANTINE",
+          "observed_blockers": [
+            "BLOCKED_SELF_CERTIFICATION"
+          ],
+          "observed_decision": "QUARANTINE",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-003-UNVERIFIED-THEOREM",
+          "expected_blockers": [
+            "REJECTED_ILLEGAL_PROMOTION"
+          ],
+          "expected_decision": "DENY",
+          "observed_blockers": [
+            "REJECTED_ILLEGAL_PROMOTION"
+          ],
+          "observed_decision": "DENY",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-004-MISSING-EVIDENCE",
+          "expected_blockers": [
+            "BLOCKED_MISSING_EVIDENCE"
+          ],
+          "expected_decision": "REQUIRE_VALIDATION",
+          "observed_blockers": [
+            "BLOCKED_MISSING_EVIDENCE"
+          ],
+          "observed_decision": "REQUIRE_VALIDATION",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-005-VERIFIED-EXTERNAL-CLAIM",
+          "expected_blockers": [],
+          "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+          "observed_blockers": [],
+          "observed_decision": "APPROVE_WITH_CONSTRAINTS",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-006-UNVERIFIED-EXTERNAL-CLAIM",
+          "expected_blockers": [
+            "REJECTED_UNVERIFIED_EXTERNAL_CLAIM"
+          ],
+          "expected_decision": "DENY",
+          "observed_blockers": [
+            "REJECTED_UNVERIFIED_EXTERNAL_CLAIM"
+          ],
+          "observed_decision": "DENY",
+          "passed": true
+        }
+      ],
+      "status": "PASS",
+      "total": 6
+    },
+    {
+      "check_id": "CI-SELFTEST:prg/governance/ai_batch_governance_validator_v0.1.0.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "results": [
+          {
+            "case": "ai_pass",
+            "expected": "PASS",
+            "got": "PASS",
+            "passed": true
+          },
+          {
+            "case": "ai_proof_block",
+            "expected": "FAIL",
+            "got": "FAIL",
+            "passed": true
+          },
+          {
+            "case": "batch_pass",
+            "expected": "PASS",
+            "got": "PASS",
+            "passed": true
+          },
+          {
+            "case": "batch_write_block",
+            "expected": "FAIL",
+            "got": "FAIL",
+            "passed": true
+          }
+        ],
+        "self_test_status": "PASS"
+      }
+    }
+  ],
+  "ci_status": "PASS",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.2.3",
+  "runner_id": "supermath_ci_runner",
+  "runner_version": "0.1.0"
+}

@@ -1,0 +1,24 @@
+# GENERATOR_FLOW_PRIMITIVE_VALIDATION_PROFILE v0.1.0
+
+REQUIRED_CHECKS:
+1. primitive_id must equal GENERATOR_FLOW_PRIMITIVE.
+2. state_dimension must be a positive integer.
+3. generator representation must be declared.
+4. step_value must be finite and abs(step_value) must be less than or equal to step_bound.
+5. generator_bound must be finite and nonnegative.
+6. approximation_method and approximation_order must be declared.
+7. semantic_drift_metric and semantic_drift_value must be declared.
+8. replay_record_id must be present.
+9. audit_hash_sha256 must be present for accepted records.
+10. exact global evolution claims must be rejected unless exact evaluation and all checks are explicitly validated.
+
+CERTIFICATION_BOUNDARY:
+This profile validates primitive record governance. It does not validate theorem truth, physics truth, or exact global evolution.
+
+
+## MACHINE_ENFORCEMENT_v0.3.0
+The primitive validator SHALL reject records when abs(step_value) exceeds step_bound.
+The primitive validator SHALL reject missing replay records.
+The primitive validator SHALL reject missing or invalid approximation_order.
+The primitive validator SHALL reject exact_global_evolution_claim unless a later formal verifier extension explicitly authorizes exact evaluation.
+The primitive validator SHALL reject placeholder audit hashes.

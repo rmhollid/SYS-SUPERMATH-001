@@ -1,0 +1,9 @@
+{
+  "behavior_vectors": [
+    {
+      "path": "fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json",
+      "sha256": "0180f24d2913a07ad2fd55b5fb29f658e8116e519b97fae183c37619ed74f32b",
+      "size_bytes": 4308
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+STD-SUPERMATH-001 ISSUE AUDIT
+TARGET_VERSION: 0.3.3
+AUDIT_VERSION: 0.1.0
+DATE: 2026-07-12
+STATUS: ISSUES_FOUND
+MUTATION_PERFORMED: NO
+CTI_EXECUTED: NO
+CTI_STATUS: VERIFIED_SIDECAR_LOADED_AS_REFERENCE_ONLY
+
+1. AUDIT SCOPE
+
+This audit independently examined the uploaded STD-SUPERMATH-001_v0.3.3 archive and SHA-256 sidecar. It checked archive safety, package integrity, DVA preservation, active STSF validation, runtime behavior, schema contracts, mathematical consistency, deterministic replay, dependency records, and bounded performance behavior.
+
+2. VERIFIED HEALTHY SURFACES
+
+2.1 Outer package
+- SHA-256 PASS: 4622f1d41756bd6cd35bcdb23d7bb11261c55a3fbe9fd9d25d5fdd66639dfc09.
+- Archive safety PASS.
+- No path traversal.
+- No unsafe links.
+- No duplicate archive entries.
+- No device or FIFO entries.
+
+2.2 Internal integrity
+- 256 regular files present.
+- MANIFEST.json declares 252 governed payload files and four explicit exclusions.
+- All 252 declared payload hashes match.
+- MANIFEST.sha256 matches MANIFEST.json.
+- MANIFEST_FILE_HASHES_v0.3.3.sha256 matches all 252 governed payloads.
+- All 114 JSON files parse.
+- All 42 Python files compile.
+
+2.3 Preservation
+- v0.3.2 to v0.3.3 tree comparison matches the DVA audit exactly.
+- 25 declared paths changed.
+- Zero undeclared changed paths.
+- Zero deleted baseline paths.
+- DVA preservation record is consistent with the archives examined.
+
+2.4 Runtime baseline
+- Generic construction replay works.
+- Five canonical candidate profiles are produced deterministically.
+- Tokenizer blueprint compilation works.
+- Corpus evaluation fixture works.
+- Exact byte reconstruction passes on the fixture.
+- Fresh-extraction package CI reports PASS on all 19 package-defined checks.
+
+3. FINDINGS
+
+F-001 — CRITICAL — REQUIRED AUTHORITY SET IS NOT CURRENT-STSF VALID
+
+The main v0.3.3 standard is compliant with STSF 7.8.23, as are the three newly added runtime standards. However, standards identified by the main package as required local authorities are invalid or legacy under the active STD-VALIDATE-001 v0.1.2 / STSF 7.8.23 validator.
+
+Observed results:
+- STD-CPOG-001_v0.1.8: INVALID, NON_COMPLIANT, LEGACY; 1 critical and 6 major defects.
+- STD-BRA-001_v2.9.0_updated: INVALID, NON_COMPLIANT, MISMATCHED_VERSION; 10 critical defects.
+- STD-DECODE-001_v0.9.0: INVALID, NON_COMPLIANT, MISMATCHED_VERSION; 10 critical defects.
+- STD-MATH-GOV-001_v0.1.0: INVALID, NON_COMPLIANT, LEGACY; 7 critical and 3 major defects.
+- STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0: INVALID, NON_COMPLIANT, LEGACY; 1 critical and 3 major defects.
+- STD-PRIME-BOUNDARY-001_v0.1.0: INVALID, NON_COMPLIANT, LEGACY; 2 critical and 3 major defects.
+- GENERATOR_FLOW_PRIMITIVE_v0.1.0: INVALID, NON_COMPLIANT, MISMATCHED_VERSION; 5 critical defects.
+- AI_BATCH_GOVERNANCE_PROFILE_v0.1.0: INVALID, NON_COMPLIANT, MISMATCHED_VERSION; 8 critical defects.
+- STD-MATHLANG-001_v0.1.0: structurally valid but LEGACY and NON_COMPLIANT.
+
+Impact:
+The package-level claim of current governed dependency readiness is not supported even though the new top-level standards validate.
+
+F-002 — CRITICAL — PACKAGE CI DOES NOT RUN THE ACTIVE STSF VALIDATOR
+
+The v0.3.3 CI check named CI-STSF-15-SECTIONS only counts the presence of fifteen numbered headings. It does not invoke STD-VALIDATE-001 and therefore reports PASS for standards that the active validator rejects.
+
+Impact:
+Package CI can produce a false-positive governance result. Structural heading count is being treated as standards validation.
+
+F-003 — MAJOR — THE CONSTRUCTION ENGINE IS TEMPLATE INSTANTIATION, NOT GENERAL MATHEMATICAL CONSTRUCTION
+
+The engine accepts arbitrary primitive and measure names, but candidate generation is limited to five hard-coded templates:
+- weighted_sum
+- gated_weighted_sum
+- lexicographic
+- pareto
+- robust_floor
+
+It does not derive new operators, relations, equations, state transitions, decompositions, or profile families from the problem goal or domain. The goal and domain are carried into records but do not influence the generated mathematical structure.
+
+Impact:
+It can help formulate a tokenizer objective from declared measures, which satisfies the immediate basic request, but it cannot yet perform broad Supermath-style mathematical invention or blocker-specific derivation.
+
+F-004 — CRITICAL — GATED WEIGHTED-SUM FORMULA CAN PREFER INFEASIBLE CANDIDATES
+
+The generated gated objective is:
+Q(x) = gate(x) * base_score(x)
+with infeasible candidates assigned gate zero and the result maximized.
+
+Because minimize measures contribute negative terms and normalization is not constrained to guarantee a nonnegative base score, a feasible candidate can have a negative score while an infeasible candidate receives zero. Maximization then prefers the infeasible candidate.
+
+Impact:
+The gate is mathematically unsafe. Feasibility must be enforced as exclusion or as negative infinity, not multiplication by zero without a nonnegative-score invariant.
+
+F-005 — CRITICAL — ROBUST-FLOOR MATHEMATICS AND EVALUATOR IMPLEMENTATION DISAGREE
+
+Construction formula:
+R(x) = min(+maximize_measure(x), -minimize_measure(x), ...) - declared_soft_penalties
+
+Evaluator implementation:
+- converts minimize measures to 1 - value;
+- subtracts a hard-coded 0.05 * training_cost_proxy;
+- does not apply the declared soft-constraint penalty weight.
+
+The fixture declares training_cost penalty_weight = 1, but the evaluator uses 0.05.
+
+Impact:
+The evaluator is not evaluating the emitted robust-floor proposal. Candidate ranking evidence is therefore not traceable to the declared mathematics.
+
+F-006 — MAJOR — GATED AND UNGATED WEIGHTED PROFILES ARE EVALUATED IDENTICALLY
+
+The evaluator routes both weighted_sum and gated_weighted_sum through the same weighted_score function. It does not evaluate the declared per-span hard-constraint indicators. The fixture therefore produces duplicate weighted and gated behavior.
+
+Impact:
+One of the five claimed alternatives is not operationally distinct during evaluation.
+
+F-007 — CRITICAL — SEMANTIC-ANCHOR LINEAGE FORMULA IS NOT IMPLEMENTED
+
+The tokenizer blueprint defines:
+anchor(span) = SHA256(label || length || bytes || normalization_policy || sorted(parent_anchors))
+
+The evaluator implements:
+SHA256(label || length || bytes || normalization_policy)
+
+Parent anchors are omitted.
+
+Impact:
+The runtime creates stable content identifiers but does not implement the declared parent-lineage identity. Semantic-continuity lineage is therefore incomplete.
+
+F-008 — MAJOR — FAIL-CLOSED GOVERNANCE INPUT VALIDATION IS INCONSISTENT
+
+Observed construction-engine acceptance:
+- protected_action: true is accepted.
+- protected_action: "false" is converted to true and accepted.
+- theorem_claim: 0 is accepted as false.
+
+Observed compiler/evaluator acceptance:
+- governance values 0, empty string, and null are accepted and converted to false.
+
+Impact:
+Runtime validation does not enforce the JSON Boolean contracts declared by the schemas. The construction path also fails to reject a directly enabled protected_action.
+
+F-009 — MAJOR — MEASURE PRIORITY VALIDATION SILENTLY CHANGES INPUT
+
+The construction engine applies int(value) to priority without first requiring an integer.
+
+Observed:
+- priority 1.9 is accepted and normalized to 1.
+- priority true is accepted and normalized to 1.
+
+Impact:
+Caller intent can be silently altered, and runtime behavior disagrees with the schema requirement that priority be an integer.
+
+F-010 — CRITICAL — EVALUATOR CAN EMIT PASS OUTPUT INVALID UNDER ITS OWN SCHEMA
+
+The construction and compiler layers allow one through five candidate profiles. The evaluator also accepts a one-profile request and emits validation_status PASS with profile_count 1.
+
+The TokenizerCorpusEvaluationReport schema requires:
+- profile_count exactly 5;
+- profile_evaluations exactly 5 items.
+
+The one-profile PASS report fails both schema requirements.
+
+Impact:
+Runtime success does not imply schema-valid output.
+
+F-011 — MAJOR — EVALUATOR ACCEPTS UPSTREAM MEASURE SETS IT CANNOT EVALUATE
+
+The construction engine and tokenizer compiler accept arbitrary declared measure identifiers. The evaluator contains only six hard-coded measurement keys:
+- frequency
+- compression_gain
+- boundary_stability
+- semantic_continuity
+- reconstruction_error
+- ambiguity_cost
+
+A tokenizer request with an additional valid custom measure passes upstream validation but fails during evaluation with KeyError.
+
+Impact:
+The evaluator contract is not closed at request validation time and is not generic over the construction engine’s accepted problem model.
+
+F-012 — MAJOR — JSON SCHEMA SURFACES ARE NOT OPERATIONALLY VALIDATED
+
+The CI only checks that schema files parse and that their top-level type is object or array. It does not validate fixtures or generated records against the schemas.
+
+Additional defects:
+- TokenizerMathRequest uses a relative $ref while its $id is a URN, leaving the reference unresolved in ordinary Draft 2020-12 validation without a custom registry.
+- TokenizerCorpusEvaluationRequest declares tokenizer_request only as type object, so it does not bind the tokenizer request schema.
+- MathematicalCandidateSet leaves candidate items structurally unspecified and does not enforce candidate_count equals array length.
+- Several output schemas accept largely unconstrained nested records.
+
+Impact:
+The schemas cannot currently serve as strong independent evidence validators.
+
+F-013 — MAJOR — PARETO IMPLEMENTATION EXCEEDS ITS DECLARED COMPLEXITY BOUND
+
+The compiler states vocabulary ordering is O(M log M). The evaluator’s Pareto-layer implementation repeatedly compares remaining candidates and is cubic in the worst case.
+
+Measured synthetic dominance-chain timing:
+- 50 candidates: 0.014 seconds
+- 100 candidates: 0.108 seconds
+- 150 candidates: 0.352 seconds
+- 200 candidates: 0.850 seconds
+- 300 candidates: 2.905 seconds
+
+The accepted max_candidate_spans bound is 4096.
+
+Impact:
+The declared O(M log M) bound is false for the Pareto profile. Admitted worst-case input can cause extreme runtime cost.
+
+F-014 — MAJOR — VERSIONED ARCHIVE ROOT IS STALE
+
+The outer archive is STD-SUPERMATH-001_v0.3.3.tar.gz, but it extracts into:
+STD-SUPERMATH-001_v0.3.0/
+
+Versions 0.3.1, 0.3.2, and 0.3.3 all use the same v0.3.0 internal root.
+
+Impact:
+- extraction collisions between versions;
+- accidental file merging or overwrite;
+- misleading package identity;
+- tooling cannot infer the actual version from the root directory.
+
+DVA preservation does not require keeping an incorrect root name when a root rename is explicitly declared as the versioned mutation.
+
+F-015 — MAJOR — DEPENDENCY GRAPH IS STALE
+
+The only dependency graph is indexes/DEPENDENCY_GRAPH_v0.2.0.json. It identifies:
+- package_version 0.2.0;
+- root standard STD-PRIME-BOUNDARY-001;
+- STD-CTI-002;
+- STSF_7.8.17.
+
+It does not represent the v0.3.3 construction, tokenizer compiler, evaluator, CTI-001 sidecar, or STSF 7.8.23 architecture.
+
+Impact:
+Dependency-aware tools can receive obsolete authority and architecture information.
+
+F-016 — MAJOR — PACKAGE STATUS PASS IS ONLY A FILE-EXISTENCE CHECK
+
+The root runtime package_status function checks that fourteen selected paths exist. It does not verify:
+- file hashes;
+- schemas;
+- active STSF compliance;
+- dependency validity;
+- runtime self-tests;
+- current CI;
+- archive version/root identity.
+
+It therefore returns validation_status PASS while the package contains the issues listed in this report.
+
+Impact:
+The term validation_status is stronger than the check performed.
+
+F-017 — MINOR — PACKAGED CI EVIDENCE IS PATH-BOUND AND NOT FULLY DETERMINISTIC
+
+The packaged CI report contains absolute staging paths under /mnt/data/work_supermath_033/stage. A fresh extraction produces a different CI audit hash.
+
+A second nondeterminism was observed because the CI collects specification paths using unsorted filesystem traversal. Two runtime-standard entries reversed order between the packaged and fresh reports.
+
+Impact:
+The CI result status replays, but the complete CI evidence object and audit hash do not reproduce identically across extraction locations.
+
+F-018 — MINOR — CI COVERAGE DOES NOT EXECUTE ALL DECLARED ENTRYPOINTS
+
+The runtime entrypoint map declares thirteen entrypoints. Current CI executes the new construction, tokenizer, evaluator, root, batch, and CLI paths, but does not execute the current self-tests for:
+- generator_flow_primitive
+- math_governance
+- mathlang
+- prime_boundary
+- semantic_continuity
+- gui_status
+
+Independent execution during this audit showed those six self-tests currently pass.
+
+Impact:
+No present runtime failure was found there, but package CI would not detect future breakage in those declared surfaces.
+
+4. OVERALL ASSESSMENT
+
+The package remains usable for the immediate requested function: it can receive a declared tokenizer mathematics problem and emit five deterministic proposal records. That functionality is present and preserved.
+
+It is not issue-free and should not yet be treated as a fully governed general Supermath runtime. The highest repair order is:
+
+1. Make the active authority set STSF 7.8.23 valid and make CI invoke STD-VALIDATE-001.
+2. Correct gated and robust-floor mathematics and ensure evaluator formulas exactly match emitted formulas.
+3. Enforce strict Boolean and integer validation, including protected_action rejection.
+4. Implement parent-anchor lineage or change the declared anchor formula to match reality.
+5. Close evaluator request/profile/measure contracts and validate every generated record against its schema.
+6. Replace or bound the Pareto algorithm consistently with declared complexity.
+7. repair the internal archive root and current dependency graph.
+8. Make package status and CI evidence deterministic and semantically accurate.
+
+5. AUTHORITY BOUNDARY
+
+This report is an inspection result only. No package files were changed. No repair was applied. No CTI scoring, CTI opinion, CTI certification, production promotion, or theorem certification was performed.

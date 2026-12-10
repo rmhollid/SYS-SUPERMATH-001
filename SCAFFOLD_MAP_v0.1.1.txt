@@ -1,0 +1,21 @@
+STD-SUPERMATH-001_v0.1.1 expansion scaffold
+
+Canonical package role:
+- Product/package shell for STD-PRIME-BOUNDARY-001 and companion engines.
+
+Canonical root target:
+- spec/root/STD-PRIME-BOUNDARY-001_v0.1.0_stub.txt
+
+Expansion surfaces:
+- prg/core: shared runtime helpers
+- prg/engines/prime_decode: existing Prime Decode runtime binding
+- prg/engines/prime_boundary: boundary topology runtime surface
+- prg/engines/staircase: multilayer composite staircase transforms
+- prg/engines/bra_traversal: deterministic bounded traversal adapters
+- prg/engines/cpog_construction: construction-record validation adapters
+- prg/engines/bitcoin_chain_scaffold: future public-chain ingest scaffold
+- validation/behavior_vectors: executable test vectors
+- validation/cti: CTI inspection outputs
+- validation/stsf: STSF conformance outputs
+- reports: generated inspection, benchmark, and validation reports
+- fixtures: reproducible inputs and expected outputs

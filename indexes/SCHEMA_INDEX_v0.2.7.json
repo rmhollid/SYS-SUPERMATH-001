@@ -1,0 +1,21 @@
+{
+  "audit_hash_sha256": "8dd4e86e6489933b81757f4ee80d25b024df459a91e7c82a1c487404d2ee9677",
+  "index_id": "SCHEMA_INDEX",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.2.7",
+  "schemas": [
+    "schemas/PrimeBoundaryRecord.schema.json",
+    "schemas/StaircaseProfileRecord.schema.json",
+    "schemas/batch/BatchJobGovernance.schema.json",
+    "schemas/continuity/InvariantAnchorRecord.schema.json",
+    "schemas/continuity/SemanticContinuityTrace.schema.json",
+    "schemas/continuity/SemanticGovernanceTransitionTable.schema.json",
+    "schemas/cti/CTIIssueSolutionRecord.schema.json",
+    "schemas/governance/ProtectedMathematicalAction.schema.json",
+    "schemas/hooks/AIHookRequest.schema.json",
+    "schemas/interfaces/SupermathBatchJob.schema.json",
+    "schemas/interfaces/SupermathOperationalSurface.schema.json",
+    "schemas/language/MathSemanticEnvelope.schema.json",
+    "schemas/root/PrimeBoundaryConstructionRecord.schema.json"
+  ]
+}

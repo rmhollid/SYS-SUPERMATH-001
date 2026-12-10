@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "GENERATOR_FLOW_PRIMITIVE_STANDARD"
+CATEGORY: "STSF_MATHEMATICAL_PRIMITIVE_STANDARD"
+IDENTIFIER: "GENERATOR-FLOW-PRIMITIVE"
+VERSION: "0.1.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines a bounded finite-dimensional generator-flow proposal primitive and its approximation evidence.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+STATE + GENERATOR + STEP_BOUND -> BOUNDED_APPROXIMATION -> ERROR_RECORD -> PROPOSAL.
+
+# 5. ARCHITECTURE
+The primitive validator checks declared dimensions, operator bounds, approximation order, and claim boundaries.
+
+# 6. INTERFACE_DEFINITIONS
+Input is a closed GeneratorFlowPrimitiveRecord; output is a validation record.
+
+# 7. DATA_MODELS
+State dimension, generator representation, operator bound, step value, approximation order, drift metric, and audit hash are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+The local approximation is a bounded truncated series or declared finite-dimensional surrogate; exact global evolution is never inferred.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23 and STD-MATH-GOV-001 v0.1.1.
+
+# 10. CONSTRAINTS
+Finite dimensions and step/operator bounds are mandatory.
+
+# 11. FAILURE_MODES
+ERR_FLOW_BOUND, ERR_FLOW_DIMENSION, ERR_FLOW_CLAIM, ERR_FLOW_REPLAY.
+
+# 12. SECURITY_CONSIDERATIONS
+No generated code, network source, or unbounded operator is admitted.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and primitive behavior vectors pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Expose approximation order and residual boundary explicitly.
+
+# 15. VERSIONING_POLICY
+Version 0.1.1 supersedes 0.1.0 with current STSF binding and strict claim separation.

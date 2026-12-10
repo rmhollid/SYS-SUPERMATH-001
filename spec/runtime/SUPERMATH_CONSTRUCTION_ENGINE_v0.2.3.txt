@@ -1,0 +1,57 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_CONSTRUCTION_ENGINE_STANDARD"
+CATEGORY: "STSF_PROGRAM_STANDARD"
+IDENTIFIER: "PRG-SUPERMATH-CONSTRUCTION-001"
+VERSION: "0.2.3"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-12-09"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Governs strict mathematical-problem admission, canonical candidate profiles, bounded operator-grammar synthesis, numeric safety, proposal records, and deterministic replay.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, execution, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+PROBLEM -> STRICT ADMISSION -> UNIT-INTERVAL NORMALIZATION -> PROFILE AND GRAMMAR SYNTHESIS -> DERIVATION -> PROPOSAL SET -> REPLAY.
+
+# 5. ARCHITECTURE
+The runtime is prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py.
+
+# 6. INTERFACE_DEFINITIONS
+CLI accepts --problem, --validate-only, --self-test, and --out.
+
+# 7. DATA_MODELS
+MathematicalProblemRecord and MathematicalCandidateSet are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+All measures use declared unit-interval normalization. Admitted numeric magnitudes are bounded from 1e-12 through 1e12 where positive parameters are required. Canonical profiles and bounded operator grammar generate no more than thirty-two proposals.
+
+# 9. DEPENDENCIES
+STD-CPOG-001 v0.1.9 and STD-MATH-GOV-001 v0.1.1.
+
+# 10. CONSTRAINTS
+Closed fields, exact JSON types, bounded counts, bounded decimal admission, proposal-only status, and deterministic canonical hashing are mandatory.
+
+# 11. FAILURE_MODES
+ERR_CONSTRUCTION_INPUT, ERR_CONSTRUCTION_BOUND, ERR_CONSTRUCTION_NUMERIC, ERR_CONSTRUCTION_OPERATOR, ERR_CONSTRUCTION_REPLAY.
+
+# 12. SECURITY_CONSIDERATIONS
+No caller expression is executed and no protected action is accepted.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation, schema validation, negative vectors, self-test, numeric-bound tests, and replay pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Preserve canonical profiles while extending only through versioned operator allowlists and closed normalization contracts.
+
+# 15. VERSIONING_POLICY
+Version 0.2.3 supersedes the document stored at SUPERMATH_CONSTRUCTION_ENGINE_v0.2.2.txt (embedded version 0.2.1). Corrects document identity and active references only; preserves the historical record and runtime behavior.
+
+
+REPAIR_BINDING_v0.3.7
+This revision binds strict schema cardinality, cross-surface governance alignment, numeric normalized records, global hard-feasibility admission, typed corpus boundaries, mutually exclusive public modes, explicit subprocess timeout, operation-discriminated batch schemas, canonical grammar capacity rejection, and independent negative differential CI.

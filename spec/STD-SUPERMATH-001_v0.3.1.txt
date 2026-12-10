@@ -1,0 +1,56 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_PACKAGE_STANDARD"
+CATEGORY: "STSF_PROGRAM_PACKAGE_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-001"
+VERSION: "0.3.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-11"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE", "STSF_SELF_CONTAINED_SOURCE_SYSTEM_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines Supermath as a governed mathematical framework and operational proposal-construction runtime. Version 0.3.1 completes the first bounded construction engine: an explicit problem record can be transformed into multiple deterministic symbolic candidate formulations with constraints, derivation steps, replay hashes, and proposal-only governance.
+
+# 3. DEFINITIONS
+MATHEMATICAL_PROBLEM_RECORD: A closed record declaring goal, primitives, measures, constraints, assumptions, profiles, and governance boundaries.
+MATHEMATICAL_CANDIDATE_SET: A deterministic collection of symbolic formulations derived from one validated problem record.
+PROPOSAL_ONLY: A state that permits inspection and downstream testing but does not certify truth, optimality, theorem status, or domain fitness.
+CONSTRUCTION_PROFILE: A declared composition strategy: weighted sum, gated weighted sum, lexicographic, Pareto, or robust floor.
+
+# 4. SYSTEM_OVERVIEW
+The governed flow is PROBLEM_RECORD -> CLOSED_VALIDATION -> PRIMITIVE_BINDING -> MEASURE_NORMALIZATION -> MULTI_PROFILE_COMPOSITION -> CONSTRAINT_BINDING -> CANDIDATE_HASHING -> REPLAY_RECORD -> EXTERNAL_EVALUATION.
+
+# 5. ARCHITECTURE
+The package retains its existing prime-boundary, semantic-continuity, governance, language, generator-flow, batch, GUI, and validation surfaces. The new construction authority is spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.1.0.txt with runtime prg/engines/cpog_construction/supermath_construction_engine_v0.1.0.py. The root runtime and CLI expose that engine without embedding arbitrary expression execution.
+
+# 6. INTERFACE_DEFINITIONS
+The runtime SHALL expose package status, record shape validation, problem validation, candidate construction, deterministic self-test, batch proposal construction, and CLI construction. A construction request accepts one MathematicalProblemRecord and returns one MathematicalCandidateSet.
+
+# 7. DATA_MODELS
+Normative records are MathematicalProblemRecord, MathematicalCandidateSet, candidate derivation step, measure term, hard constraint, soft constraint, replay record, validation boundary, and audit hash. JSON schemas are under schemas/construction.
+
+# 8. ALGORITHMIC_FORMALISM
+For normalized measures m_i and positive declared weights w_i, weighted candidates use q_i=w_i/sum_j(w_j) and sign sigma_i=+1 for maximize or -1 for minimize. Q(x)=sum_i sigma_i q_i m_i(x). Additional profiles gate Q by hard constraints, order measures lexicographically, preserve Pareto vectors, or maximize a robust minimum with soft penalties. Every profile is symbolic and deterministic; no arbitrary source expression is evaluated.
+
+# 9. DEPENDENCIES
+Required local authorities are STD-STSF-004_v7.8.23, STD-CPOG-001, STD-BRA-001, STD-DECODE-001, STD-MATH-GOV-001, and STD-MATH-SEMANTIC-CONTINUITY-001. CTI may inspect resulting candidates only when an external verified CTI runtime is actually executed.
+
+# 10. CONSTRAINTS
+The engine MUST reject theorem_claim=true, external_execution=true, duplicate identifiers, unknown fields, unsupported profiles, non-finite weights, and unbounded candidate counts. It MUST NOT execute arbitrary expressions, perform network operations, promote a candidate, or claim proof.
+
+# 11. FAILURE_MODES
+ERR_CONSTRUCTION_INPUT, invalid closed schema, duplicate primitive, duplicate measure, duplicate constraint, unsupported profile, invalid weight, missing objective, prohibited theorem claim, prohibited external execution, missing package artifact, manifest mismatch, deterministic replay mismatch.
+
+# 12. SECURITY_CONSIDERATIONS
+Inputs are treated as data, never Python or shell source. Runtime is standard-library-only, local, bounded to five profiles, and deterministic. Generated formulas are inert strings. Protected mathematical promotion remains outside this runtime.
+
+# 13. VALIDATION_CRITERIA
+All current standards expose fifteen STSF sections; construction schemas parse; engine self-test passes; tokenizer fixture produces five stable distinct candidates; theorem claims and duplicate measures fail closed; runtime and batch self-tests pass; manifest payload hashes verify; current entrypoints exist; fresh-extraction CI passes.
+
+# 14. IMPLEMENTATION_GUIDELINES
+New profiles require a versioned standard update, closed schema update when needed, deterministic implementation, behavior vectors, self-test evidence, CI binding, and manifest regeneration. Domain-specific evaluators SHALL remain separate from symbolic construction.
+
+# 15. VERSIONING_POLICY
+Every mutation increments the package version. v0.3.1 supersedes v0.3.0 as the first release with an operational deterministic multi-candidate construction engine. Historical artifacts remain immutable. The package archive filename increments to v0.3.1; DVA preserves the baseline archive root record by design.

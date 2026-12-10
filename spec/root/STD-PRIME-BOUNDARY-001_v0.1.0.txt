@@ -1,0 +1,118 @@
+# 1. DOCUMENT_METADATA
+NAME: "PRIME_BOUNDARY_SUPERMATH_ROOT_STANDARD"
+CATEGORY: "RESEARCH_MATH_STANDARD"
+IDENTIFIER: "STD-PRIME-BOUNDARY-001"
+VERSION: "0.1.0"
+STATUS: "DRAFT"
+AUTHOR: "Robert Michael Holliday + ChatGPT"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-15"
+COMPATIBILITY: "STSF==7.8.17"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE", "STSF_CODEBASE_PROFILE"]
+CANONICAL_REPOSITORY_LAYOUT: ["/spec", "/schemas", "/prg", "/fixtures", "/validation", "/reports", "/indexes"]
+CANONICAL_CURRENT_STATE_ARTIFACTS: ["spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt"]
+ROOT_DOCUMENT_ROLE: "SUPERMATH_ROOT"
+PACKAGE_BINDING: "STD-SUPERMATH-001"
+
+# 2. PURPOSE_SCOPE
+STD-PRIME-BOUNDARY-001 defines the root mathematical boundary-emergence standard for the Supermath package. It governs prime/composite boundary modeling, staircase transforms, candidate promotion, deterministic verification, mathematical claim states, CPOG-style emergence construction records, BRA traversal integration, CTI inspection, and anti-apophenia classification.
+
+This standard does not claim a closed-form prime oracle, does not bypass deterministic verification, does not treat heuristic scores as proof, and does not convert observed structure into validated mathematics without authorized verifier evidence.
+
+# 3. DEFINITIONS
+Prime Boundary: The governed separation between validated prime, validated composite, unresolved candidate, structural candidate, and rejected pattern states.
+PrimeBoundaryRecord: A machine-operable record describing one value or structure within a bounded domain window.
+PrimeBoundaryConstructionRecord: A CPOG-aligned construction record for generated prime-boundary behavior.
+Staircase Transform: A declared multi-layer transform that projects integer-domain evidence through residue, wheel, gap, density, boundary, decode, rejection, and validation layers.
+Verifier Proof Boundary: The non-bypassable boundary between interesting structure and validated mathematics.
+Mathematical Protected Action: Any promotion, mutation, traversal authorization, proof admission, or external claim affecting authoritative mathematical state.
+Proof Safe Hold: A fail-closed unresolved state triggered by contradiction, missing verifier evidence, replay failure, lineage fracture, or semantic drift.
+Pattern Quarantine: Isolation of a structure that may be statistically misleading, semantically unstable, or unverified.
+
+# 4. SYSTEM_OVERVIEW
+The system uses the following ordered flow:
+
+INTEGER DOMAIN -> TRAVERSAL -> DECODE -> STAIRCASE -> BOUNDARY STATE -> GOVERNOR -> VERIFIER -> CTI REPORT -> ACCEPTED/REJECTED/SAFE_HOLD
+
+The root rule is: no layer may self-certify proof authority. All promotions require a governed verifier profile and an audit record.
+
+# 5. ARCHITECTURE
+Required layers:
+1. Input and domain-window layer.
+2. BRA-compatible traversal layer.
+3. Prime decode feature layer.
+4. Multi-layer composite staircase layer.
+5. CPOG construction layer.
+6. Mathematical governor layer.
+7. Verifier/proof-boundary layer.
+8. Semantic qualification layer.
+9. Recursive continuity layer.
+10. CTI audit/report layer.
+
+# 6. INTERFACE_DEFINITIONS
+IFACE_CREATE_PRIME_BOUNDARY_RECORD(value, domain_window, traversal_context) -> PrimeBoundaryRecord.
+IFACE_RUN_STAIRCASE(record, staircase_profile) -> PrimeBoundaryRecord.
+IFACE_CONSTRUCT_BOUNDARY_BEHAVIOR(records, construction_profile) -> PrimeBoundaryConstructionRecord.
+IFACE_REQUEST_MATH_PROMOTION(protected_action) -> MathGovernanceDecision.
+IFACE_VERIFY_PRIMALITY(value, verifier_profile) -> ValidationRecord.
+IFACE_VALIDATE_BOUNDARY_RECORD(record) -> ValidationResult.
+IFACE_EMIT_CTI_REPORT(run_context) -> CTIReport.
+
+# 7. DATA_MODELS
+Required data models:
+- PrimeBoundaryRecord
+- PrimeBoundaryConstructionRecord
+- StaircaseProfileRecord
+- ProtectedMathematicalAction
+- MathSemanticEnvelope
+- SemanticContinuityTrace
+- CTIIssueSolutionRecord
+
+PrimeBoundaryRecord SHALL include value, domain_window, primitive_records, mediator_records, residue_signature, staircase_transform, boundary_state, candidate_score, validation_record, claim_classification, failure_records, and audit.
+
+PrimeBoundaryConstructionRecord SHALL include primitive records, mediator records, deterministic composition rule, legality records, order-selection record, generated behavior record, validation record, claim-separation record, and failure records.
+
+# 8. ALGORITHMIC_FORMALISM
+Algorithm PB-001:
+1. Normalize the input domain.
+2. Select traversal mode.
+3. Decode each value into bounded evidence records.
+4. Apply declared staircase layers.
+5. Preserve unresolved states.
+6. Submit any promotion to mathematical governance.
+7. Reject self-certifying promotions.
+8. Run authorized verifier profile.
+9. Classify as validated, rejected, quarantined, or proof-safe-hold.
+10. Emit CTI and audit records.
+
+# 9. DEPENDENCIES
+Depends on STD-PRIME-DECODE-ENGINE-001, STD-MATH-GOV-001, STD-BRA-001, STD-CPOG-001, STD-HLANG-001, STD-VOIDMATH-001, STD-GOV-002, STD-BOUNDARY-001, STD-DECODE-001, STD-CTI-002, and STD-STSF-004.
+
+# 10. CONSTRAINTS
+A score is never proof. A transform is never proof. A visual pattern is never proof. A staircase layer is never proof. An AI output is never proof by itself. Deterministic verifier evidence is required for validated computation. External theorem acceptance requires external proof authority and traceable evidence.
+
+# 11. FAILURE_MODES
+ERR_PRIME_BOUNDARY_RECORD_INVALID
+ERR_PRIME_BOUNDARY_CONSTRUCTION_INVALID
+ERR_STAIRCASE_ILLEGAL_STATE_PROMOTION
+ERR_VERIFIER_EVIDENCE_MISSING
+ERR_SELF_CERTIFYING_STRUCTURE
+ERR_PATTERN_QUARANTINED
+ERR_PROOF_SAFE_HOLD
+ERR_SEMANTIC_DRIFT
+ERR_LINEAGE_FRACTURE
+ERR_CTI_CONTRADICTION
+ERR_REPLAY_FAILURE
+ERR_SCHEMA_VALIDATION_FAILED
+
+# 12. SECURITY_CONSIDERATIONS
+The system SHALL reject unauthorized proof promotion, hidden state mutation, unbounded batch execution, prompt-injected AI hooks, audit suppression, self-certification, and external proof ingestion without provenance. Runtimes SHALL default to local deterministic execution unless an explicit governed external interface is added.
+
+# 13. VALIDATION_CRITERIA
+A conforming package SHALL include root standard, schemas, governance validator, behavior vectors, CI runner, CTI issue-solution register, manifest, dependency graph, hash manifest, and validation report. Prime promotion SHALL fail without verifier evidence. Batch and AI hooks SHALL fail closed when governance data is incomplete.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Implement static schemas first, then validators, then CLI/GUI/batch integrations. Each new engine SHALL provide schema, behavior vectors, self-test, CI binding, and CTI inspection record before being treated as operational.
+
+# 15. VERSIONING_POLICY
+Version 0.1.0 is the first full root draft replacing the earlier stub. Patch versions may repair wording and schemas. Minor versions may add engine profiles. Major versions are required for incompatible claim-state or verifier-boundary changes.

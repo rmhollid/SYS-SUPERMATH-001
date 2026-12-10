@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.3.8
+DATE: 2026-12-08
+STATUS: REVIEW
+REPAIR active authority version, operator paths, manifest coherence. Recover from exact v0.3.7 review bytes; historical closure not claimed.

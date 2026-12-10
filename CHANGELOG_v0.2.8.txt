@@ -1,0 +1,21 @@
+CHANGELOG v0.2.8
+
+CHANGE TYPE: bounded primitive expansion
+
+ADDED:
+- spec/STD-SUPERMATH-001_v0.2.8.txt
+- spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.0.txt
+- schemas/primitives/GeneratorFlowPrimitiveRecord.schema.json
+- examples/primitives/GeneratorFlowPrimitiveRecord_example_v0.1.0.json
+- validation/primitives/GENERATOR_FLOW_PRIMITIVE_VALIDATION_PROFILE_v0.1.0.txt
+- reports/cti/CTI_GENERATOR_FLOW_PRIMITIVE_SCORING_v0.2.8.json
+- reports/cti/CTI_GENERATOR_FLOW_PRIMITIVE_SCORING_v0.2.8.txt
+- prg/ci/supermath_ci_runner_v0.2.8.py
+
+CHANGED:
+- Current package metadata advanced from v0.2.7 to v0.2.8.
+- CI required artifacts now include generator-flow primitive, schema, example, validation profile, and CTI scoring report.
+- Manifest and indexes regenerated for the v0.2.8 package tree.
+
+CERTIFICATION_BOUNDARY:
+GENERATOR_FLOW_PRIMITIVE is included as a governed primitive. This release does not certify exact global evolution, theorem truth, physical truth, or downstream action authorization.

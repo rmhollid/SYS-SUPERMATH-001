@@ -1,0 +1,386 @@
+{
+  "active_document_bindings": {
+    "AI-BATCH-GOVERNANCE-PROFILE": {
+      "document_path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.8.txt",
+      "document_version": "0.1.8",
+      "runtime_paths": [
+        "prg/governance/ai_batch_governance_validator_v0.1.4.py",
+        "prg/hooks/supermath_ai_hook_contract_v0.1.4.py",
+        "prg/batch/supermath_batch_runner_v0.3.9.py"
+      ],
+      "runtime_sha256": {
+        "prg/batch/supermath_batch_runner_v0.3.9.py": "17512e34a5a6f5ba8c4def4187acfd361a0bbaf9aec62cdf5f39292e00e17795",
+        "prg/governance/ai_batch_governance_validator_v0.1.4.py": "37c5f8992e09d8a51d3a2b8d1f65b40db6e42a7693ba46633cdc0ec528c2cacd",
+        "prg/hooks/supermath_ai_hook_contract_v0.1.4.py": "044bb761b58e779f48cf815c5866962ef832ffdd33a92eb72f728207361f5d63"
+      },
+      "superseded_path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.7.txt",
+      "superseded_sha256": "fcd1eefc5a0d4fed2bbb3c78247f21bc66098ddf3d6c92c591abf94087edbe74"
+    },
+    "PRG-SUPERMATH-CONSTRUCTION-001": {
+      "document_path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.2.3.txt",
+      "document_version": "0.2.3",
+      "runtime_paths": [
+        "prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py"
+      ],
+      "runtime_sha256": {
+        "prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py": "ea03ce47d4a3eefb21a287f117b6522464fe38193af589d4e57c8100b25e9c15"
+      },
+      "superseded_path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.2.2.txt",
+      "superseded_sha256": "f0b8835b61a8fef7deaf08492424fe5ad18074f8bc95a8a5bc5be7d318c16033"
+    },
+    "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001": {
+      "document_path": "spec/runtime/SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_v0.1.4.txt",
+      "document_version": "0.1.4",
+      "runtime_paths": [
+        "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py"
+      ],
+      "runtime_sha256": {
+        "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py": "b8754ec64f555e376097a4fb28c101a5866692fad8014e938bf8a03331a4084c"
+      },
+      "superseded_path": "spec/runtime/SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_v0.1.3.txt",
+      "superseded_sha256": "fa11c29a72657357ca574dfccdc8c8e6342870f5b4339c4fa3cf99684baf3067"
+    },
+    "PRG-SUPERMATH-TOKENIZER-MATH-001": {
+      "document_path": "spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.4.txt",
+      "document_version": "0.1.4",
+      "runtime_paths": [
+        "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py"
+      ],
+      "runtime_sha256": {
+        "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py": "221838961759c0996816e7803a20f16a98ebe73a0c9c385593ad30614b7793a3"
+      },
+      "superseded_path": "spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.3.txt",
+      "superseded_sha256": "bf93f51c6d348d61db1cb5882d677cc4aaa595556c76ff08df185e7b93e9cf79"
+    }
+  },
+  "cli_status_coherence": {
+    "baseline_observation_path": "reports/cti/CTI_v0.5.8_cli_status_observations.json",
+    "cli_path": "prg/cli/supermath_cli_v0.5.8.py",
+    "cli_sha256": "d468888e44c1b831590526728d579093cfdd31eba74477b41ddad04c20f170e9",
+    "regression_path": "prg/validation/supermath_cli_status_regression_v0.1.0.py",
+    "regression_sha256": "644e8d94813b54596c4afebf0fd9de6fac0c0aec87c5b7616693cec7aff39e04",
+    "runtime_path": "prg/supermath_runtime_v0.5.8.py",
+    "runtime_sha256": "27cd1b47885eb6280ae652968e3286166faac4b3a40be7b361d86af4af1c5ba0",
+    "success_format": "supermath-tokenizer-request/v1"
+  },
+  "edges": [
+    [
+      "STD-SUPERMATH-001",
+      "STD-CPOG-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-BRA-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-DECODE-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-MATH-GOV-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-MATH-SEMANTIC-CONTINUITY-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "AI-BATCH-GOVERNANCE-PROFILE"
+    ],
+    [
+      "PRG-SUPERMATH-CONSTRUCTION-001",
+      "STD-CPOG-001"
+    ],
+    [
+      "PRG-SUPERMATH-TOKENIZER-MATH-001",
+      "PRG-SUPERMATH-CONSTRUCTION-001"
+    ],
+    [
+      "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001",
+      "PRG-SUPERMATH-TOKENIZER-MATH-001"
+    ],
+    [
+      "PRG-SUPERMATH-AI-HOOK-001",
+      "AI-BATCH-GOVERNANCE-PROFILE"
+    ],
+    [
+      "PRG-SUPERMATH-BATCH-001",
+      "AI-BATCH-GOVERNANCE-PROFILE"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "PRG-SUPERMATH-ADAPTIVE-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "PRG-SUPERMATH-SCALED-001"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "SUPERMATH-PROGRAM-ROUTER"
+    ],
+    [
+      "PRG-SUPERMATH-BATCH-001",
+      "SUPERMATH-PROGRAM-ROUTER"
+    ],
+    [
+      "STD-SUPERMATH-001",
+      "STD-SUPERMATH-SERIAL-001"
+    ],
+    [
+      "PRG-SUPERMATH-SERIAL-001",
+      "STD-SUPERMATH-SERIAL-001"
+    ],
+    [
+      "SPL-SUPERMATH-SERIAL-001",
+      "PRG-SUPERMATH-SERIAL-001"
+    ],
+    [
+      "SUPERMATH-SERIAL-RUNTIME",
+      "PRG-SUPERMATH-SERIAL-001"
+    ],
+    [
+      "SUPERMATH-SERIAL-RUNTIME",
+      "SUPERMATH-PROGRAM-ROUTER"
+    ]
+  ],
+  "external_sidecars": [
+    {
+      "archive_sha256": "6213876308a9a309a0fe9a5898f2b6d68f41af67d160c04fa88755a1ed24cf63",
+      "historical_evidence_version": "3.2.1",
+      "id": "SYS-CTI-001",
+      "implementation_version": "9.0.0",
+      "qualification_record": "reports/cti/CTI_v0.5.1_compatibility_observations.json",
+      "role": "qualified external repair candidate scoring evidence; no execution or mutation authority",
+      "standard_version": "12.0.0",
+      "version": "12.0.0"
+    },
+    {
+      "id": "STD-DVA-001",
+      "role": "deterministic verified package mutation",
+      "version": "0.2.11"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "STD-SUPERMATH-001",
+      "path": "spec/STD-SUPERMATH-001_v0.5.8.txt",
+      "role": "package authority",
+      "version": "0.5.8"
+    },
+    {
+      "id": "STD-CPOG-001",
+      "path": "spec/authorities/STD-CPOG-001_v0.1.9.txt",
+      "role": "construction authority",
+      "version": "0.1.9"
+    },
+    {
+      "id": "STD-BRA-001",
+      "path": "spec/authorities/STD-BRA-001_v2.9.1.txt",
+      "role": "bounded deterministic selection",
+      "version": "2.9.1"
+    },
+    {
+      "id": "STD-DECODE-001",
+      "path": "spec/authorities/STD-DECODE-001_v0.9.1.txt",
+      "role": "decode evidence boundary",
+      "version": "0.9.1"
+    },
+    {
+      "id": "STD-MATH-GOV-001",
+      "path": "spec/governance/STD-MATH-GOV-001_v0.1.1.txt",
+      "role": "mathematical governance",
+      "version": "0.1.1"
+    },
+    {
+      "id": "STD-MATH-SEMANTIC-CONTINUITY-001",
+      "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.1.txt",
+      "role": "recursive lineage",
+      "version": "0.1.1"
+    },
+    {
+      "id": "AI-BATCH-GOVERNANCE-PROFILE",
+      "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.8.txt",
+      "role": "strict hook and batch admission",
+      "version": "0.1.8"
+    },
+    {
+      "id": "PRG-SUPERMATH-CONSTRUCTION-001",
+      "path": "prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py",
+      "role": "construction runtime",
+      "version": "0.2.2"
+    },
+    {
+      "id": "PRG-SUPERMATH-TOKENIZER-MATH-001",
+      "path": "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py",
+      "role": "tokenizer blueprint compiler",
+      "version": "0.1.3"
+    },
+    {
+      "id": "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001",
+      "path": "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py",
+      "role": "bounded corpus evaluator",
+      "version": "0.1.3"
+    },
+    {
+      "id": "PRG-SUPERMATH-AI-HOOK-001",
+      "path": "prg/hooks/supermath_ai_hook_contract_v0.1.4.py",
+      "role": "strict proposal-only hook",
+      "version": "0.1.4"
+    },
+    {
+      "id": "PRG-SUPERMATH-BATCH-001",
+      "path": "prg/batch/supermath_batch_runner_v0.3.9.py",
+      "role": "deterministic batch runtime",
+      "version": "0.3.9"
+    },
+    {
+      "id": "PRG-SUPERMATH-SCHEMA-VALIDATOR-001",
+      "path": "prg/validation/supermath_schema_validator_v0.1.2.py",
+      "role": "operational schema validation",
+      "version": "0.1.2"
+    },
+    {
+      "id": "STD-VALIDATE-001",
+      "path": "tools/stsf_validator/validate.py",
+      "role": "bundled active STSF validation",
+      "version": "0.1.2"
+    },
+    {
+      "id": "PRG-SUPERMATH-ADAPTIVE-001",
+      "path": "prg/engines/supermath_adaptive_search_v0.1.0.py",
+      "role": "bounded adaptive search",
+      "version": "0.1.0"
+    },
+    {
+      "id": "PRG-SUPERMATH-SCALED-001",
+      "path": "prg/engines/supermath_scaled_search_v0.1.1.py",
+      "role": "scalable bounded numerical proposal search",
+      "version": "0.1.1"
+    },
+    {
+      "id": "SUPERMATH-PROGRAM-ROUTER",
+      "path": "prg/routing/supermath_program_router_v0.1.0.py",
+      "role": "fixed internal mathematical dispatch",
+      "version": "0.1.0"
+    },
+    {
+      "id": "STD-SUPERMATH-SERIAL-001",
+      "path": "spec/runtime/STD-SUPERMATH-SERIAL-001_v0.1.0.txt",
+      "role": "serial interface authority",
+      "version": "0.1.0"
+    },
+    {
+      "id": "PRG-SUPERMATH-SERIAL-001",
+      "path": "prg/PRG-SUPERMATH-SERIAL-001_v0.1.0.txt",
+      "role": "serial interface authority",
+      "version": "0.1.0"
+    },
+    {
+      "id": "SPL-SUPERMATH-SERIAL-001",
+      "path": "spl/SPL-SUPERMATH-SERIAL-001_v0.1.0.txt",
+      "role": "serial interface authority",
+      "version": "0.1.0"
+    },
+    {
+      "id": "SUPERMATH-SERIAL-RUNTIME",
+      "path": "prg/cli/supermath_serial_v0.1.0.py",
+      "role": "bounded sequential stdio transport",
+      "version": "0.1.0"
+    }
+  ],
+  "numerical_interface_coverage": {
+    "batch_schema": "schemas/interfaces/SupermathBatchJob_v0.1.1.schema.json",
+    "helper_path": "prg/governance/supermath_search_admission_v0.1.0.py",
+    "helper_sha256": "b763b3b40a0c2e0b8d037917341fd56de28b27dd154d4309b88585d990345b5e",
+    "hook_admission_only": true,
+    "hook_schema": "schemas/hooks/AIHookRequest_v0.1.1.schema.json",
+    "regression_path": "prg/validation/supermath_search_coverage_regression_v0.1.0.py"
+  },
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.5.8",
+  "program_routing": {
+    "batch_path": "prg/batch/supermath_batch_runner_v0.3.9.py",
+    "direct_adapters_unchanged": true,
+    "hook_unchanged": false,
+    "operation_count": 8,
+    "path": "prg/routing/supermath_program_router_v0.1.0.py",
+    "regression_path": "prg/validation/supermath_routing_regression_v0.1.0.py",
+    "runtime_path": "prg/supermath_runtime_v0.5.8.py",
+    "sha256": "9ab2172db631ae30d494abb181184e7fa31a6a52b5529c2dcff90c4d0f313ffc"
+  },
+  "scaled_resource_repair": {
+    "algorithm_path": "prg/engines/supermath_scaled_search_v0.1.1.py",
+    "algorithm_sha256": "2cb9f70756039b9ff1b38da9f17332fbc931134cfa5f3f5d0d80a6ac765ba9be",
+    "fallback_fixture": "fixtures/construction/scaled_search_fallback_request_v0.1.0.json",
+    "regression_path": "prg/validation/supermath_scaled_resource_regression_v0.1.0.py",
+    "standards": [
+      "spec/runtime/STD-SUPERMATH-SCALED-001_v0.1.1.txt",
+      "prg/PRG-SUPERMATH-SCALED-001_v0.1.1.txt",
+      "spl/SPL-SUPERMATH-SCALED-001_v0.1.1.txt"
+    ],
+    "superseded_path": "prg/engines/supermath_scaled_search_v0.1.0.py",
+    "superseded_sha256": "1c29c491438dd0973956d18d0a6ee2443040e86dd0e51fe76f6c356f7281252e"
+  },
+  "serial_interface": {
+    "execution_authorized": false,
+    "max_frame_bytes": 16777216,
+    "max_response_bytes": 33554432,
+    "mutation_authorized": false,
+    "operations": [
+      "construct",
+      "validate_problem",
+      "compile_tokenizer",
+      "validate_tokenizer",
+      "evaluate_tokenizer",
+      "validate_evaluation",
+      "adaptive_search",
+      "scaled_search"
+    ],
+    "path": "prg/cli/supermath_serial_v0.1.0.py",
+    "regression_path": "prg/validation/supermath_serial_regression_v0.1.1.py",
+    "schemas": [
+      "schemas/interfaces/SupermathSerialRequest_v0.1.0.schema.json",
+      "schemas/interfaces/SupermathSerialResponse_v0.1.0.schema.json"
+    ],
+    "sha256": "52c25b2eac5c72a3b6734f014d6d279d7f9fc8684c98befab066f2096b288c3f",
+    "standards": [
+      "spec/runtime/STD-SUPERMATH-SERIAL-001_v0.1.0.txt",
+      "prg/PRG-SUPERMATH-SERIAL-001_v0.1.0.txt",
+      "spl/SPL-SUPERMATH-SERIAL-001_v0.1.0.txt"
+    ]
+  },
+  "strict_json_admission": {
+    "decoder_path": "prg/validation/supermath_strict_json_v0.1.0.py",
+    "decoder_sha256": "0aa2004b7bbe54f3def1b2651d8736ac0422a4f637ec09e4dc712eec95b14641",
+    "mathematical_entrypoint_adapters": {
+      "adaptive_search": {
+        "algorithm_path": "prg/engines/supermath_adaptive_search_v0.1.0.py",
+        "algorithm_sha256": "03b9ebbd631636aa4dc8330e437887afc1c9daec1325961dd14c9569ad8eaf67",
+        "path": "prg/engines/adaptive_search_strict_entry_v0.1.0.py"
+      },
+      "construction": {
+        "algorithm_path": "prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py",
+        "algorithm_sha256": "ea03ce47d4a3eefb21a287f117b6522464fe38193af589d4e57c8100b25e9c15",
+        "path": "prg/engines/cpog_construction/construction_strict_entry_v0.1.0.py"
+      },
+      "scaled_search": {
+        "algorithm_path": "prg/engines/supermath_scaled_search_v0.1.1.py",
+        "algorithm_sha256": "2cb9f70756039b9ff1b38da9f17332fbc931134cfa5f3f5d0d80a6ac765ba9be",
+        "path": "prg/engines/scaled_search_strict_entry_v0.1.1.py"
+      },
+      "tokenizer_compiler": {
+        "algorithm_path": "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py",
+        "algorithm_sha256": "221838961759c0996816e7803a20f16a98ebe73a0c9c385593ad30614b7793a3",
+        "path": "prg/engines/tokenizer_math/tokenizer_compiler_strict_entry_v0.1.0.py"
+      },
+      "tokenizer_evaluator": {
+        "algorithm_path": "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py",
+        "algorithm_sha256": "b8754ec64f555e376097a4fb28c101a5866692fad8014e938bf8a03331a4084c",
+        "path": "prg/engines/tokenizer_eval/tokenizer_evaluator_strict_entry_v0.1.0.py"
+      }
+    }
+  },
+  "stsf_version": "7.8.23"
+}

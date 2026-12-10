@@ -1,0 +1,55 @@
+# 1. DOCUMENT_METADATA
+NAME: "STD_SUPERMATH_001"
+CATEGORY: "STSF_SYSTEM_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-001"
+VERSION: "0.5.2"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-12-09"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines the governed Supermath package for bounded mathematical construction, tokenizer-mathematics compilation, corpus-bound evaluation, bounded adaptive numerical search, validation, and replay.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, execution, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+MATHEMATICAL PROBLEM -> STRICT GOVERNANCE -> CANDIDATE CONSTRUCTION -> OPTIONAL DOMAIN COMPILATION -> OPTIONAL BOUNDED EVALUATION -> VALIDATION -> AUDIT.
+
+# 5. ARCHITECTURE
+Adaptive search accepts bounded numeric lattice axes and measured observations, returns unobserved candidate coordinates, and never executes the objective. The package uses versioned runtimes for construction, tokenizer compilation, corpus evaluation, AI-hook admission, batch admission, schema validation, CLI routing, package status, and CI.
+
+# 6. INTERFACE_DEFINITIONS
+The public surfaces are enumerated in indexes/RUNTIME_ENTRYPOINT_MAP_v0.5.2.json. All active subprocess calls close standard input and have explicit time bounds.
+
+Active subordinate document identities and unchanged executable bindings are recorded in indexes/DEPENDENCY_GRAPH_v0.5.2.json. Document and runtime versions are separate.
+
+# 7. DATA_MODELS
+Current schemas, indexes, manifests, examples, fixtures, CTI selection evidence, DVA audit evidence, and CI records are normative package artifacts.
+
+# 8. ALGORITHMIC_FORMALISM
+Construction uses five canonical profiles plus bounded operator grammar. Adaptive search follows the subordinate STD-SUPERMATH-ADAPTIVE-001 v0.1.0. Scaled search follows STD-SUPERMATH-SCALED-001 v0.1.0; the original adaptive engine remains unchanged. Tokenizer evaluation requires nonempty evidence, preflight operation budgets, exact decoding, and deterministic ranking.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23; STD-CPOG-001 v0.1.9; STD-BRA-001 v2.9.1; STD-DECODE-001 v0.9.1; STD-MATH-GOV-001 v0.1.1; SYS-CTI-001 package/standard v12.0.0, implementation v9.0.0, for new repair evidence; CTI-001 v3.2.1 historical evidence only; STD-DVA-001 v0.2.11.
+
+# 10. CONSTRAINTS
+The package is proposal-only. It grants no theorem, semantic truth, certification, execution, mutation, production promotion, or global-optimality authority.
+
+# 11. FAILURE_MODES
+ERR_RUNTIME, ERR_CI_TIMEOUT, ERR_CONSTRUCTION_INPUT, ERR_AI_HOOK_INPUT, ERR_BATCH_SCHEMA, ERR_EVIDENCE_EMPTY, ERR_OPERATION_BUDGET, and component-specific closed failures.
+
+# 12. SECURITY_CONSIDERATIONS
+No caller expression is evaluated. No network access is required. Package-owned code and evidence are hash-governed. CTI scores select repair proposals but do not authorize execution or mutation. DVA is the only package mutation mechanism.
+
+# 13. VALIDATION_CRITERIA
+All current standards pass the active STSF validator; schemas and records validate; all indexed entrypoints terminate; component self-tests and canonical replay pass; manifests and indexes match; CTI selected repair scores are at least 0.95; new repair evidence uses the qualified CTI package v12.0.0 (implementation v9.0.0), preserves historical evidence, and is independently result-validated without execution or mutation authority; DVA reports zero unauthorized changes. Active document filenames and embedded versions agree; current authority-to-runtime bindings and the active entrypoint-map reference are verified by CI. Adaptive and scaled search tests cover deterministic replay, bounded termination, objective directions, malformed inputs, constraints and synthetic optimization.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Add new capabilities only through subordinate versioned layers. Keep proposal generation, evidence measurement, selection, training, certification, and mutation authority distinct.
+
+# 15. VERSIONING_POLICY
+Version 0.5.2 supersedes 0.5.1. Corrects active document identity and reference coherence through versioned successors; preserves mathematical engines and historical evidence.

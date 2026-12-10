@@ -1,0 +1,12 @@
+STD-SUPERMATH-001 v0.2.3
+
+Changes:
+- Added STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0 full draft standard.
+- Added InvariantAnchorRecord JSON schema.
+- Added CTI decision log preserving semantic-continuity decisions.
+- Updated CI required artifact list to active Math Gov standard path and semantic-continuity artifacts.
+- Regenerated manifest and SHA-256 inventory without transient bytecode.
+
+Certification boundary:
+- Semantic continuity artifacts are draft governance artifacts.
+- No runtime semantic-continuity validator certification is claimed in this version.

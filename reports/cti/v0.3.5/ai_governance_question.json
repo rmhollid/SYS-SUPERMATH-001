@@ -1,0 +1,37 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.ai_governance",
+      "reliability_score": 1.0,
+      "source_label": "VALIDATES_REQUIRED_FIELDS_TYPES_SCOPE_AND_ERROR_ENVELOPES",
+      "value": "VERSIONED_STRICT_HOOK_PLUS_CLOSED_GOVERNANCE_VALIDATOR"
+    },
+    {
+      "confidence": 0.62,
+      "proposition_key": "supermath.repair.ai_governance",
+      "reliability_score": 0.7,
+      "source_label": "LEAVES_GOVERNANCE_BYPASS",
+      "value": "PATCH_EMPTY_STDIN_ONLY"
+    },
+    {
+      "confidence": 0.5,
+      "proposition_key": "supermath.repair.ai_governance",
+      "reliability_score": 0.6,
+      "source_label": "REMOVES_DECLARED_CAPABILITY",
+      "value": "DISABLE_AI_HOOK"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which repair should make the active Supermath AI hook fail closed under current governance?",
+  "target": {
+    "proposition_key": "supermath.repair.ai_governance",
+    "value": "VERSIONED_STRICT_HOOK_PLUS_CLOSED_GOVERNANCE_VALIDATOR"
+  }
+}

@@ -1,0 +1,15 @@
+
+SUPERMATH TOKENIZER CORPUS EVALUATOR VALIDATION PROFILE
+VERSION: 0.1.0
+
+Required checks:
+1. Canonical request validates as a closed record.
+2. Five blueprint profiles are compiled and evaluated.
+3. Every emitted document token stream decodes to identical source bytes.
+4. Every profile emits a bounded non-empty promoted vocabulary.
+5. Measurement and comparison outputs replay byte-identically.
+6. Duplicate document identifiers fail closed.
+7. Corpus byte overflow fails closed.
+8. Production promotion, optimality, theorem, and external-corpus flags fail closed.
+9. Canonical report is replay-identical to package example.
+10. Package CI, manifest, DVA preservation, and fresh extraction pass.

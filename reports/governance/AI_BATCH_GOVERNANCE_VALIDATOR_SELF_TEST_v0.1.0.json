@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "case": "ai_pass",
+      "expected": "PASS",
+      "got": "PASS",
+      "passed": true
+    },
+    {
+      "case": "ai_proof_block",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "batch_pass",
+      "expected": "PASS",
+      "got": "PASS",
+      "passed": true
+    },
+    {
+      "case": "batch_write_block",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    }
+  ],
+  "self_test_status": "PASS"
+}

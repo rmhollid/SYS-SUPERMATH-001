@@ -1,0 +1,19 @@
+{
+  "archive_root": "STD-SUPERMATH-001_v0.3.5",
+  "current_components": {
+    "ai_batch_governance_validator": "0.1.1",
+    "ai_hook": "0.1.1",
+    "batch": "0.3.5",
+    "ci": "0.3.5",
+    "cli": "0.3.5",
+    "construction_engine": "0.2.1",
+    "runtime": "0.3.5",
+    "schema_validator": "0.1.0",
+    "tokenizer_corpus_evaluator": "0.1.2",
+    "tokenizer_math_compiler": "0.1.2"
+  },
+  "current_version": "0.3.5",
+  "history_preservation": "Historical artifacts are retained; v0.3.5 indexes are authoritative for current resolution.",
+  "package_id": "STD-SUPERMATH-001",
+  "supersedes": "0.3.4"
+}

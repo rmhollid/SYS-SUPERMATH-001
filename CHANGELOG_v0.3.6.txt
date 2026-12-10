@@ -1,0 +1,10 @@
+STD-SUPERMATH-001 CHANGELOG v0.3.6
+DATE: 2026-07-12
+STATUS: CONTRACT REPAIR RELEASE
+
+- Aligned SupermathBatchJob.schema.json with supermath_batch_runner_v0.3.5.py.
+- Aligned BatchJobGovernance.schema.json with ai_batch_governance_validator_v0.1.1.py.
+- Added canonical executable-batch and standalone-governance fixtures.
+- Added direct batch contract alignment to package CI.
+- Preserved all v0.3.5 mathematical construction, tokenizer compilation, evaluation, and fail-closed behavior.
+- All package mutation is applied through STD-DVA-001 v0.2.7.

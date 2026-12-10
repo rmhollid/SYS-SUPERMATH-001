@@ -1,0 +1,30 @@
+STD-SUPERMATH-001 REPAIR CLOSURE
+TARGET_VERSION: 0.3.4
+DATE: 2026-07-12
+STATUS: PENDING_FINAL_DVA_AND_FRESH_EXTRACTION_VERIFICATION
+BASELINE: STD-SUPERMATH-001_v0.3.3
+MUTATION_MECHANISM: STD-DVA-001 v0.2.7
+CTI_RUNTIME: CTI-001 v3.2.1
+CTI_THRESHOLD: 0.95
+CTI_SELECTED_SCORE: 1.0 FOR ALL EIGHT REPAIR BLOCKS
+
+F-001 CLOSED BY current STSF-valid authority replacements and v0.3.4 dependency graph.
+F-002 CLOSED BY bundled active STD-VALIDATE-001 invocation in package CI.
+F-003 CLOSED BY bounded operator-grammar synthesis in construction engine v0.2.0 while preserving canonical profiles.
+F-004 CLOSED BY infeasible-candidate exclusion and negative-infinity semantics in gated formulations.
+F-005 CLOSED BY common unit-interval desirability and exact declared soft-penalty weights.
+F-006 CLOSED BY a separate gated evaluation branch and feasibility admission.
+F-007 CLOSED BY recursive parent-anchor lineage in compiler and evaluator.
+F-008 CLOSED BY exact JSON Boolean validation and rejection of every enabled authority-bearing flag.
+F-009 CLOSED BY exact non-Boolean integer priority validation without coercion.
+F-010 CLOSED BY mandatory five-profile evaluator admission and report semantic validation.
+F-011 CLOSED BY exact closed six-measure evaluator admission before measurement.
+F-012 CLOSED BY resolvable schema references, strengthened current schemas, and operational fixture/output schema validation.
+F-013 CLOSED BY O(M^2*K) Pareto layering with M limited to 1024 eligible candidates and a separate bounded observation set.
+F-014 CLOSED BY DVA-declared internal archive-root rename to STD-SUPERMATH-001_v0.3.4.
+F-015 CLOSED BY DEPENDENCY_GRAPH_v0.3.4 and VERSION_GRAPH_v0.3.4.
+F-016 CLOSED BY package_status invoking current evidence-backed package CI.
+F-017 CLOSED BY relative paths, sorted traversal, canonical JSON, fixed entrypoint ordering, and replay hashes in v0.3.4 CI evidence.
+F-018 CLOSED BY indexed execution of all current entrypoint surfaces.
+
+No closure is final until DVA apply/verify, manifest verification, current STSF validation, package CI, archive-safety validation, and fresh-extraction replay all pass.

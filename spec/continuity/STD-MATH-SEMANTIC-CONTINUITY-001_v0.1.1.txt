@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "MATHEMATICAL_SEMANTIC_CONTINUITY_STANDARD"
+CATEGORY: "STSF_CONTINUITY_STANDARD"
+IDENTIFIER: "STD-MATH-SEMANTIC-CONTINUITY-001"
+VERSION: "0.1.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines recursive content-addressed anchors that preserve mathematical-object lineage across composition and vocabulary evolution.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+PRIMITIVE_ANCHORS -> SORTED_PARENT_ANCHORS -> CONTENT_BINDING -> DESCENDANT_ANCHOR -> LINEAGE_TRACE.
+
+# 5. ARCHITECTURE
+Anchors are deterministic identifiers, not claims of semantic truth. Parent lineage is recursively bound for composite spans.
+
+# 6. INTERFACE_DEFINITIONS
+Primitive and composite anchor derivation interfaces accept bytes, normalization policy, and direct parent anchors.
+
+# 7. DATA_MODELS
+Anchor hash, parent-anchor list, content bytes, normalization policy, lineage depth, and replay evidence are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+A composite anchor is SHA256(label || length || bytes || normalization_policy || sorted(direct_parent_anchors)); primitive byte anchors use the declared primitive label.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23 and STD-DECODE-001 v0.9.1.
+
+# 10. CONSTRAINTS
+Parent anchors MUST be present for every composite object; retired token identifiers MUST NOT be reused.
+
+# 11. FAILURE_MODES
+ERR_CONTINUITY_PARENT, ERR_CONTINUITY_HASH, ERR_CONTINUITY_REPLAY.
+
+# 12. SECURITY_CONSIDERATIONS
+Hashes identify declared content and lineage only. Collision resistance is assumed, not proven by this package.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and recursive-lineage vectors pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Record direct parents and preserve recursive reconstructability.
+
+# 15. VERSIONING_POLICY
+Version 0.1.1 supersedes 0.1.0 by making parent-lineage binding operational.

@@ -1,0 +1,22 @@
+{
+  "claim_boundary": "CTI selection is not execution or mutation authority.",
+  "cti_selected_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "cti_threshold": 0.95,
+  "mutation_mechanism": "STD-DVA-001_v0.2.7",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.5",
+  "repair_blocks": [
+    "ci_status",
+    "ai_governance",
+    "batch",
+    "construction",
+    "evaluator"
+  ],
+  "status": "READY_FOR_DVA_APPLICATION"
+}

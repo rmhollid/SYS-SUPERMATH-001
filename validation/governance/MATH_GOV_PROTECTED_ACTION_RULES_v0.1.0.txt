@@ -1,0 +1,38 @@
+# 1. DOCUMENT_METADATA
+NAME: "MATH_GOV_PROTECTED_ACTION_RULES"
+CATEGORY: "VALIDATION_RULES"
+IDENTIFIER: "MATH-GOV-PROTECTED-ACTION-RULES"
+VERSION: "0.1.0"
+STATUS: "STUB_VALIDATION_RULESET"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-15"
+COMPATIBILITY: "STD-MATH-GOV-001==0.1.0"
+
+# 2. PURPOSE_SCOPE
+Defines schema-first validator rules for protected mathematical actions in STD-MATH-GOV-001.
+
+# 3. REQUIRED RULES
+VAL-MATH-GOV-001: Every protected mathematical action SHALL produce a ProtectedMathematicalActionRecord.
+VAL-MATH-GOV-002: PROMOTE_TO_VALIDATED SHALL require verifier_profile_required other than NONE and at least one evidence_ref.
+VAL-MATH-GOV-003: PROMOTE_TO_THEOREM SHALL require VERIFIER_EXTERNAL_PROOF or an explicitly accepted formal proof verifier profile.
+VAL-MATH-GOV-004: HEURISTIC_LAYER, STAIRCASE_LAYER, and DECODE_LAYER SHALL NOT self-authorize PROMOTE_TO_VALIDATED.
+VAL-MATH-GOV-005: Any direct transition from STRUCTURE_OBSERVED or CANDIDATE_PATTERN to VALIDATED_COMPUTATION without verifier evidence SHALL be DENY or PROOF_SAFE_HOLD.
+VAL-MATH-GOV-006: Contradictory boundary or validation state SHALL emit PROOF_SAFE_HOLD or QUARANTINE.
+VAL-MATH-GOV-007: AUDIT suppression SHALL be blocking.
+VAL-MATH-GOV-008: Decision-token requirement SHALL be true for every protected mathematical action that mutates claim state.
+VAL-MATH-GOV-009: FALSE_DISCOVERY and REJECTED states SHALL NOT be silently removed; remediation requires a new governed record.
+VAL-MATH-GOV-010: External claims SHALL remain EXTERNAL_PROOF_REQUIRED until accepted by the declared verifier profile.
+
+# 4. FAILURE_CODES
+ERR_MATH_GOV_RECORD_MISSING
+ERR_MATH_GOV_UNAUTHORIZED_PROMOTION
+ERR_MATH_GOV_SELF_CERTIFICATION
+ERR_MATH_GOV_VERIFIER_MISSING
+ERR_MATH_GOV_EVIDENCE_MISSING
+ERR_MATH_GOV_CONTRADICTION
+ERR_MATH_GOV_AUDIT_SUPPRESSION
+ERR_MATH_GOV_TOKEN_MISSING
+ERR_MATH_GOV_EXTERNAL_PROOF_REQUIRED
+
+# 5. NOTES
+This file is schema-first and intentionally narrow. It does not replace the full STD-MATH-GOV-001 standard.

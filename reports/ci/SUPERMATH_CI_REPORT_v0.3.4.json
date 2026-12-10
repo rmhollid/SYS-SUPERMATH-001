@@ -1,0 +1,424 @@
+{
+  "audit_hash_sha256": "ddebd9a59f32521dad43cdbe51a594af1bcf923815b98e6a7076c63222aa983b",
+  "checks": [
+    {
+      "check_id": "CI-REQUIRED-CURRENT-ARTIFACTS",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-JSON-PARSE",
+      "count": 146,
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-PYTHON-COMPILE",
+      "count": 51,
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-NO-CACHE",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ACTIVE-STSF-VALIDATION",
+      "documents": [
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "81737aa079e121e25a38e509047460065ddcc49647d3a951de261c6cc33c9e39",
+          "path": "spec/STD-SUPERMATH-001_v0.3.4.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "51b74fa6c283f7e6c4544eb960bb2f132cb13faea2bbd525c7424e1682086aa7",
+          "path": "spec/authorities/STD-BRA-001_v2.9.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "f3b334a3b5f7b76f6c21ab51339db55aa0fda8c5463b885c4bffd774298e03de",
+          "path": "spec/authorities/STD-CPOG-001_v0.1.9.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "facdf4ae743baa5409ed3f24dd75ba2776f8f2f52520dd322142b72b0d75a097",
+          "path": "spec/authorities/STD-DECODE-001_v0.9.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "a3fc678d7d0a1707f69ba4b774d63adddc5e7c0a13dd44288f012ca79f40eb11",
+          "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "5a0c472de08b7344bc97c8a3498a8f8f509ad4b4ef07d8ccb42fc4e88a31fa4a",
+          "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "16ab733b789c8c8eeeb4309b47eff97ffdd412cad4f2e34b7522752f40043587",
+          "path": "spec/governance/STD-MATH-GOV-001_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "b533238ce21eb07a9c7d1ee4b783d9b7b10295f5116389a8a0b14b6a4ae43471",
+          "path": "spec/language/STD-MATHLANG-001_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "e8955e54d9b6bc1b30a56dfd9f48b29086c2714d49f05dcd790ffe8299ed036a",
+          "path": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "664eb9eaf3988d00c6ca594d53baea37ba3d35fe5660b1c4ba092eb21b119597",
+          "path": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "44ee23145b9cba06bbc36375046481c8a2704cfc7f981effc67c6e9ddfcebe84",
+          "path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.2.0.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "0d19a990ef099f08b4ddb29c11ce6dc06e4b8cf254b7fcf5ce110a043e3a6dae",
+          "path": "spec/runtime/SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "classification": {
+            "compliance": "COMPLIANT",
+            "validity": "VALID",
+            "version": "EXACT_VERSION"
+          },
+          "output_hash_sha256": "65f5499f203ee9d4a732cf74f3983084eb40631f21a0453b51c1a5fcdcf3198b",
+          "path": "spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.1.txt",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-OPERATIONAL-SCHEMA-VALIDATION",
+      "result": {
+        "exit_code": 0,
+        "output_hash_sha256": "b8a4e311e9b8fad2ed50b9406368c1127140fc39eced01ca1f2e1acb6c6756f3",
+        "path": "prg/validation/supermath_schema_validator_v0.1.0.py",
+        "status": "PASS",
+        "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CORE-RUNTIME-SELF-TESTS",
+      "results": [
+        {
+          "exit_code": 0,
+          "output_hash_sha256": "96528b7fc7c2e46ffc528dc0e567ccf6080bf13c0deabf61c24aedf94d44e497",
+          "path": "prg/engines/cpog_construction/supermath_construction_engine_v0.2.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "output_hash_sha256": "d61baef172316d69a83e54c86ec21fae4eee96648e703e04956c998a4e4c7203",
+          "path": "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.1.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "output_hash_sha256": "fa29e7159c4c06ab3f817fb12df76b926cf10bc33af8e909b0ace2fbbfb1b1c5",
+          "path": "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.1.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ALL-ENTRYPOINTS",
+      "entrypoint_count": 16,
+      "entrypoints": [
+        {
+          "exit_code": 0,
+          "name": "ai_batch_governance",
+          "output_hash_sha256": "3ada6d81c8e46db08c22bafd4188512dff00b6443f8e5750e4d9873bb7ccf2bd",
+          "path": "prg/governance/ai_batch_governance_validator_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "ai_hook",
+          "output_hash_sha256": "668176bf1a9156939cdb434ed46633fb038af64dfe79dc0d3ed46b579e796913",
+          "path": "prg/hooks/supermath_ai_hook_contract_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "batch",
+          "output_hash_sha256": "c2137f10e70e70005e4899f98f3655431a556dd8be6188a279dc094d2ff086cb",
+          "path": "prg/batch/supermath_batch_runner_v0.3.4.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "self_reference",
+          "name": "ci",
+          "path": "prg/ci/supermath_ci_runner_v0.3.4.py",
+          "status": "PASS"
+        },
+        {
+          "exit_code": 0,
+          "name": "cli",
+          "output_hash_sha256": "2fbd79cb7811a27d29512ef78f7fc74b90135bcb4369db96da0a9d8f97b77a22",
+          "path": "prg/cli/supermath_cli_v0.3.4.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "construction",
+          "output_hash_sha256": "ebe05aa5b552c9f25eed6a68f303c9967dfe3aa2cb141ab6a7588d590b6ce309",
+          "path": "prg/engines/cpog_construction/supermath_construction_engine_v0.2.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "generator_flow",
+          "output_hash_sha256": "9034cded8e5066841de1b68f86807f54a273111a75f4a20524f0fc82cf66c585",
+          "path": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "gui_status",
+          "output_hash_sha256": "e5931224a35dd80baf4ee539690359113fb7858762fc9bbb3279914c292eb438",
+          "path": "prg/gui/supermath_gui_v0.3.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "math_governance",
+          "output_hash_sha256": "99afb04ca6ca42cd51c568d228d26be3edc2c79d94fc65f93c4de95df9ae0a2b",
+          "path": "prg/governance/math_gov_protected_action_validator_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "mathlang",
+          "output_hash_sha256": "a5474bcb0b34ad3e070ec004e988d3148a688be14aa69e6f30d278098f65b2d1",
+          "path": "prg/language/mathlang_qualifier_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "prime_boundary",
+          "output_hash_sha256": "6b2411b5284059d01880ba468ba594a243c4940ad9e9f98b89f584ceea1d71f5",
+          "path": "prg/root/prime_boundary_core_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "runtime",
+          "output_hash_sha256": "397310ef1af7d6189656c6815a38e9d20e3709a324fb8567fc07c6db2953c0c1",
+          "path": "prg/supermath_runtime_v0.3.4.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "schema_validator",
+          "output_hash_sha256": "b35e5326b427447bbf573b05220b808dda28a1bad41769f2c9566ec090b34b22",
+          "path": "prg/validation/supermath_schema_validator_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "semantic_continuity",
+          "output_hash_sha256": "e22824185665254ce0e3396724c10c3a9155c1bee613bea396ea3f89a2150676",
+          "path": "prg/continuity/semantic_continuity_validator_v0.1.0.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "tokenizer_compiler",
+          "output_hash_sha256": "c505446be0b20ddc5ba5d45d19b85521acc65e83052b34fded15a0d8cad9a64d",
+          "path": "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.1.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exit_code": 0,
+          "name": "tokenizer_evaluator",
+          "output_hash_sha256": "6d90a5ab4ee3d381cb0bcf6cc958dbad5efeca820774dff67c118e53afe9773b",
+          "path": "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.1.py",
+          "status": "PASS",
+          "stderr_hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "actual_count": 314,
+      "check_id": "CI-ARTIFACT-INDEX",
+      "index_count": 314,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-PAYLOAD",
+      "expected_count": 310,
+      "hash_mismatches": [],
+      "listed_count": 310,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-OBJECT",
+      "expected": "b4da19a41ad59d517b5afca303be8e9b7c43f944e2b50303913229caeea7df6e",
+      "observed": "b4da19a41ad59d517b5afca303be8e9b7c43f944e2b50303913229caeea7df6e",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-FILE-HASH-LIST",
+      "entry_count": 310,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CURRENT-DEPENDENCY-GRAPH",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-VERSION-AND-ROOT-IDENTITY",
+      "observed_root": "STD-SUPERMATH-001_v0.3.4",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CTI-REPAIR-THRESHOLD",
+      "run_count": 8,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CANONICAL-REPLAY",
+      "replays": [
+        {
+          "expected_hash_sha256": "7c3628d4be6d928cee9a119d8c5b6c392e21271dd84709bd7a39ee0403161894",
+          "name": "construction",
+          "output_hash_sha256": "7c3628d4be6d928cee9a119d8c5b6c392e21271dd84709bd7a39ee0403161894",
+          "status": "PASS"
+        },
+        {
+          "expected_hash_sha256": "1a989f221af4accee4f47a9f18d17707fbbb4564dff3efc9875a607e8f9a6882",
+          "name": "tokenizer",
+          "output_hash_sha256": "1a989f221af4accee4f47a9f18d17707fbbb4564dff3efc9875a607e8f9a6882",
+          "status": "PASS"
+        },
+        {
+          "expected_hash_sha256": "6ce318141b0955bbabe2b93a2f9799088f2435fac2a00421a4e14b67e80b13f1",
+          "name": "evaluation",
+          "output_hash_sha256": "6ce318141b0955bbabe2b93a2f9799088f2435fac2a00421a4e14b67e80b13f1",
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "ci_status": "PASS",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.4",
+  "runner_id": "supermath_ci_runner",
+  "runner_version": "0.3.4"
+}

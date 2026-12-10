@@ -1,0 +1,135 @@
+{
+  "$id": "MathematicalCandidateSet.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "assumptions": {
+      "type": "array"
+    },
+    "audit_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "candidate_count": {
+      "maximum": 32,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "candidates": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "candidate_hash_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "candidate_id": {
+            "type": "string"
+          },
+          "derivation_steps": {
+            "minItems": 1,
+            "type": "array"
+          },
+          "objective": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "profile": {
+            "type": "string"
+          },
+          "selection_rule": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "status": {
+            "const": "PROPOSAL_ONLY"
+          },
+          "validation": {
+            "properties": {
+              "external_validation_required": {
+                "const": true
+              },
+              "numeric_evaluation_status": {
+                "const": "NOT_EVALUATED"
+              },
+              "structural_status": {
+                "const": "PASS"
+              },
+              "theorem_status": {
+                "const": "NOT_CLAIMED"
+              }
+            },
+            "required": [
+              "external_validation_required",
+              "numeric_evaluation_status",
+              "structural_status",
+              "theorem_status"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "candidate_id",
+          "profile",
+          "objective",
+          "selection_rule",
+          "derivation_steps",
+          "candidate_hash_sha256",
+          "status",
+          "validation"
+        ],
+        "type": "object"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "type": "array"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "engine_id": {
+      "const": "supermath_construction_engine"
+    },
+    "engine_version": {
+      "const": "0.2.1"
+    },
+    "format": {
+      "const": "supermath-candidate-set/v1"
+    },
+    "goal": {
+      "type": "string"
+    },
+    "governance": {
+      "type": "object"
+    },
+    "problem_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "problem_id": {
+      "type": "string"
+    },
+    "replay": {
+      "required": [
+        "deterministic",
+        "profile_order",
+        "canonical_input_sha256"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "format",
+    "engine_id",
+    "engine_version",
+    "problem_id",
+    "problem_hash_sha256",
+    "candidate_count",
+    "candidates",
+    "governance",
+    "replay",
+    "audit_hash_sha256"
+  ],
+  "title": "MathematicalCandidateSet",
+  "type": "object"
+}

@@ -1,0 +1,44 @@
+{
+  "audit_hash_sha256": "255eaa8be9241e7704f32c57e3c40287fdf1dddeb92bf7a6661a579ff2b6bdda",
+  "hook_id": "supermath_ai_hook_contract",
+  "hook_version": "0.1.1",
+  "results": [
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "got": "PASS",
+      "passed": true
+    },
+    {
+      "case": "unknown",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "protected",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "external",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "wrong_scope",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "not_object",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    }
+  ],
+  "self_test_status": "PASS"
+}

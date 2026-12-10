@@ -1,0 +1,82 @@
+[
+  {
+    "candidates": [
+      "CURRENT_AUTHORITY_REPLACEMENTS_AND_REAL_VALIDATOR_CI",
+      "KEEP_LEGACY_AUTHORITIES_AND_RENAME_CI",
+      "REMOVE_ALL_DEPENDENCY_AUTHORITIES"
+    ],
+    "cluster": "governance",
+    "question_file": "governance_question.json",
+    "target": "CURRENT_AUTHORITY_REPLACEMENTS_AND_REAL_VALIDATOR_CI"
+  },
+  {
+    "candidates": [
+      "EXACT_PROFILE_SEMANTICS_WITH_FEASIBILITY_EXCLUSION",
+      "CLAMP_ALL_SCORES_NONNEGATIVE",
+      "DELETE_GATED_AND_ROBUST_PROFILES"
+    ],
+    "cluster": "mathematics",
+    "question_file": "mathematics_question.json",
+    "target": "EXACT_PROFILE_SEMANTICS_WITH_FEASIBILITY_EXCLUSION"
+  },
+  {
+    "candidates": [
+      "STRICT_TYPES_CLOSED_MEASURES_AND_SCHEMA_VALIDATION",
+      "COERCE_VALUES_AND_LOG_WARNINGS",
+      "SCHEMA_ONLY_WITHOUT_RUNTIME_CHECKS"
+    ],
+    "cluster": "validation",
+    "question_file": "validation_question.json",
+    "target": "STRICT_TYPES_CLOSED_MEASURES_AND_SCHEMA_VALIDATION"
+  },
+  {
+    "candidates": [
+      "IMPLEMENT_PARENT_ANCHOR_LINEAGE_RECURSIVELY",
+      "REMOVE_PARENT_ANCHORS_FROM_STANDARD",
+      "STORE_PARENT_ANCHORS_WITHOUT_HASH_BINDING"
+    ],
+    "cluster": "lineage",
+    "question_file": "lineage_question.json",
+    "target": "IMPLEMENT_PARENT_ANCHOR_LINEAGE_RECURSIVELY"
+  },
+  {
+    "candidates": [
+      "BOUNDED_NONDOMINATED_SORT_WITH_ADMISSION_LIMIT",
+      "KEEP_CUBIC_AND_LOWER_GLOBAL_LIMIT",
+      "REMOVE_PARETO_PROFILE"
+    ],
+    "cluster": "performance",
+    "question_file": "performance_question.json",
+    "target": "BOUNDED_NONDOMINATED_SORT_WITH_ADMISSION_LIMIT"
+  },
+  {
+    "candidates": [
+      "VERSIONED_ROOT_CURRENT_GRAPH_AND_SEMANTIC_STATUS",
+      "KEEP_STALE_ROOT_FOR_PRESERVATION",
+      "CHANGE_ONLY_OUTER_FILENAME"
+    ],
+    "cluster": "identity",
+    "question_file": "identity_question.json",
+    "target": "VERSIONED_ROOT_CURRENT_GRAPH_AND_SEMANTIC_STATUS"
+  },
+  {
+    "candidates": [
+      "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+      "KEEP_ONLY_FIVE_FIXED_TEMPLATES",
+      "UNBOUNDED_SYMBOLIC_SEARCH"
+    ],
+    "cluster": "construction",
+    "question_file": "construction_question.json",
+    "target": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY"
+  },
+  {
+    "candidates": [
+      "RELATIVE_PATHS_SORTED_INPUTS_ALL_ENTRYPOINTS_AND_REPLAY_HASH",
+      "KEEP_ABSOLUTE_PATHS_AND_IGNORE_HASH_DRIFT",
+      "REMOVE_CI_AUDIT_HASH"
+    ],
+    "cluster": "ci_evidence",
+    "question_file": "ci_evidence_question.json",
+    "target": "RELATIVE_PATHS_SORTED_INPUTS_ALL_ENTRYPOINTS_AND_REPLAY_HASH"
+  }
+]

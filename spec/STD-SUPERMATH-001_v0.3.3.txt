@@ -1,0 +1,54 @@
+
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_PACKAGE_STANDARD"
+CATEGORY: "STSF_PROGRAM_PACKAGE_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-001"
+VERSION: "0.3.3"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-11"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE", "STSF_SELF_CONTAINED_SOURCE_SYSTEM_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines Supermath as a governed mathematical construction framework. Version 0.3.3 adds bounded corpus measurement and comparative tokenizer evaluation: the five generated tokenizer blueprints can now be applied to an embedded ordered UTF-8 corpus, measured, converted into evaluation vocabularies, verified for exact decode, compared, and recorded with deterministic evidence.
+
+# 3. DEFINITIONS
+MATHEMATICAL_PROBLEM_RECORD: A closed record declaring goals, primitives, measures, constraints, assumptions, profiles, and governance boundaries. TOKENIZER_MATH_BLUEPRINT: A complete tokenizer mathematical architecture derived from one candidate profile. TOKENIZER_EVALUATION_REQUEST: A blueprint source request plus embedded corpus and execution bounds. PROFILE_EVALUATION: One corpus-derived vocabulary and measured encoding result. FIXTURE_WINNER: A corpus-specific comparative result without production, semantic-truth, or global-optimality authority.
+
+# 4. SYSTEM_OVERVIEW
+PROBLEM_RECORD -> GENERIC_CANDIDATES -> TOKENIZER_BLUEPRINTS -> EVALUATION_REQUEST -> EMBEDDED_CORPUS -> SPAN_MEASUREMENTS -> PROFILE_VOCABULARIES -> DETERMINISTIC_SEGMENTATION -> EXACT_DECODE -> PROFILE_METRICS -> COMPARATIVE_RANK -> BOUNDED_EVALUATION_REPORT.
+
+# 5. ARCHITECTURE
+The construction engine remains authoritative for generic candidate profiles. The tokenizer compiler remains authoritative for mathematical blueprints. The new evaluator at prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.0.py is governed by spec/runtime/SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_v0.1.0.txt. Root runtime, CLI, batch, CI, schemas, fixtures, examples, reports, indexes, and validation surfaces expose all three layers.
+
+# 6. INTERFACE_DEFINITIONS
+The package SHALL expose package status, generic problem validation and construction, tokenizer request validation and blueprint compilation, tokenizer evaluation request validation and execution, deterministic self-tests, bounded batch execution, CLI routing, and current CI. Evaluation accepts one TokenizerCorpusEvaluationRequest and returns one TokenizerCorpusEvaluationReport.
+
+# 7. DATA_MODELS
+Normative current records are MathematicalProblemRecord, MathematicalCandidateSet, TokenizerMathRequest, TokenizerMathBlueprintSet, TokenizerCorpusEvaluationRequest, TokenizerCorpusEvaluationReport, corpus document, span evidence, promoted token, vocabulary record, encoded document, profile metrics, comparison rank, tie set, semantic anchor, replay hash, and validation boundary.
+
+# 8. ALGORITHMIC_FORMALISM
+The compiler defines byte primitives, bounded spans, profile promotion relations, semantic anchors, deterministic IDs, segmentation, exact decode, and vocabulary evolution. The evaluator instantiates those relations with normalized corpus evidence. It selects bounded promoted spans, encodes by dynamic programming, verifies byte-identical decode, aggregates token count and coverage metrics, and compares profiles using a declared deterministic order. All outputs bind request, corpus, blueprint, vocabulary, and report hashes.
+
+# 9. DEPENDENCIES
+Required local authorities are STD-STSF-004_v7.8.23, STD-CPOG-001, STD-BRA-001, STD-DECODE-001, STD-MATH-GOV-001, STD-MATH-SEMANTIC-CONTINUITY-001, PRG-SUPERMATH-CONSTRUCTION-001_v0.1.0, PRG-SUPERMATH-TOKENIZER-MATH-001_v0.1.0, and PRG-SUPERMATH-TOKENIZER-EVALUATOR-001_v0.1.0. CTI may inspect outputs only when a verified external runtime actually executes and records evidence.
+
+# 10. CONSTRAINTS
+All 256 byte tokens remain permanent. Evaluation corpus data MUST be embedded and bounded. Unknown fields, duplicate document identifiers, unsupported policies, overflow, and enabled protected actions fail closed. The evaluator MAY perform bounded corpus-derived vocabulary construction and segmentation. It MUST NOT claim corpus representativeness, semantic truth, production promotion, model quality, theorem status, or global optimality.
+
+# 11. FAILURE_MODES
+ERR_TOKENIZER_MATH, ERR_TOKENIZER_EVALUATION, invalid request, invalid nested problem, unsupported policy, corpus overflow, duplicate document, candidate overflow, capacity failure, missing engine, Pareto failure, segmentation failure, exact-decode mismatch, replay mismatch, schema failure, entrypoint failure, manifest mismatch, DVA preservation failure, or package CI failure.
+
+# 12. SECURITY_CONSIDERATIONS
+All formulas and corpus documents are bounded data. The runtime is local and standard-library-only, imports only package-owned modules, performs no network operation, evaluates no caller expression, executes no generated string, reads no undeclared corpus path, and enforces explicit document, byte, candidate, context, and vocabulary bounds.
+
+# 13. VALIDATION_CRITERIA
+Current standards contain fifteen STSF sections; schemas parse; construction, tokenizer compiler, and tokenizer evaluator self-tests pass; the canonical evaluation request emits five deterministic profile records; all exact-decode checks pass; prohibited promotion and overflow fail closed; root runtime, CLI, batch, entrypoints, indexes, manifest payload, file-hash list, DVA preservation, and fresh-extraction CI pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep mathematical construction, domain compilation, corpus measurement, production training, and model integration as separate versioned layers. Preserve explicit measurement definitions and claim boundaries. Treat fixture rankings as functional evidence only. Add representative corpora, held-out evaluation, or production promotion only through new governed versions.
+
+# 15. VERSIONING_POLICY
+Every mutation increments the package version. Version 0.3.3 supersedes 0.3.2 by adding bounded corpus measurement and comparative tokenizer evaluation while preserving all prior files and runtime surfaces. Historical artifacts remain immutable. The outer archive filename increments to v0.3.3; the inherited archive root record remains preserved by DVA.

@@ -1,0 +1,20 @@
+STD-SUPERMATH-001_v0.1.2 scaffold map
+
+Root package: STD-SUPERMATH-001
+Root research profile: STD-PRIME-BOUNDARY-001
+Mathematical governor profile: STD-MATH-GOV-001
+
+Primary directories:
+- spec/: package and standard documents
+- spec/root/: prime-boundary root profile stubs
+- spec/governance/: mathematical governance profile stubs
+- prg/: runtime stubs and future implementation modules
+- schemas/: machine-operable record schemas
+- validation/: validation plans
+- reports/: CTI/audit reports
+- sources/: local reference inventory and copied standards
+
+Version 0.1.2 additions:
+- spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt
+- sources/reference_copies/STD-GOV-002_v0.2.0.txt
+- sources/reference_copies/validator_runtime_binding_v0.1.0.py

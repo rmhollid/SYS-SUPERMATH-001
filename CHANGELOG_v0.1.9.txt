@@ -1,0 +1,8 @@
+STD-SUPERMATH-001 v0.1.9 CHANGELOG
+
+- Expanded spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt from approved stub into a full 15-section STSF-style draft standard.
+- Preserved identifier STD-MATH-GOV-001 and version 0.1.0 because the standard itself remains its first semantic draft.
+- Added AI-hook and batch-job governance coverage into the mathematical governor text.
+- Preserved package-local schema, validator, behavior-vector, and CI bindings.
+- Updated CI runner package version constant to v0.1.9.
+- Added SUPERMATH_CI_REPORT_v0.1.9.json after validation.

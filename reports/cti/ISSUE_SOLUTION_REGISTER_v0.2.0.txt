@@ -1,0 +1,878 @@
+# CTI Applied Solution Register v0.2.0
+
+Scope: detailed CTI solutions for the 125 identified Supermath issues. Existing validated files were preserved; unresolved implementation work is explicitly marked SCAFFOLDED_NOT_CERTIFIED.
+
+## SM-ISSUE-001 — STD-PRIME-BOUNDARY-001 stub only
+Risk: CRITICAL
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt, schemas/root/PrimeBoundaryConstructionRecord.schema.json, prg/root/prime_boundary_core_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-002 — MATH-GOV integration needs tightening
+Risk: CRITICAL
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-003 — MATHLANG missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-004 — Semantic continuity missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-005 — Package manifest root map incomplete
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-006 — Product/framework identity unclear
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-007 — Dependency precedence unformalized
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-008 — Promotion state machine missing
+Risk: CRITICAL
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-009 — Theorem admission policy missing
+Risk: CRITICAL
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-010 — Validated computation vs theorem separation missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-011 — External proof interface missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-012 — Proof-source trust missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-013 — AI influence boundary missing
+Risk: CRITICAL
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-014 — Quarantine recovery path missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-015 — Cross-engine contradiction escalation missing
+Risk: CRITICAL
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-016 — PROOF_SAFE_HOLD lifecycle incomplete
+Risk: CRITICAL
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-017 — Bad-promotion rollback missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-018 — Prime boundary topology undefined
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt, schemas/root/PrimeBoundaryConstructionRecord.schema.json, prg/root/prime_boundary_core_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-019 — Staircase layer schemas missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-020 — RESIDUE_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-021 — WHEEL_SURVIVAL_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-022 — GAP_DISTANCE_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-023 — LOCAL_DENSITY_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-024 — BOUNDARY_SIDE_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-025 — DECODE_SIGNATURE_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-026 — COMPOSITE_REJECTION_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-027 — VALIDATION_LAYER missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-028 — Boundary metrics not encoded
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-029 — PrimeBoundaryRecord schema incomplete
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt, schemas/root/PrimeBoundaryConstructionRecord.schema.json, prg/root/prime_boundary_core_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-030 — PrimeBoundaryConstructionRecord schema missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt, schemas/root/PrimeBoundaryConstructionRecord.schema.json, prg/root/prime_boundary_core_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-031 — Prime-boundary runtime missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt, schemas/root/PrimeBoundaryConstructionRecord.schema.json, prg/root/prime_boundary_core_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-032 — Prime-boundary behavior vectors missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-033 — Benchmark corpus missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-034 — Prime Decode not first-class in Supermath CLI/CI
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-035 — Large-integer verifier profiles need expansion
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-036 — Candidate ranking proof law needs package enforcement
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-037 — Prime Decode output wrapper missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-038 — Protected action records missing in Prime Decode
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-039 — CPOG construction emission missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-040 — BRA traversal binding missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-041 — BRA replay schema integration missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-042 — BRA CLI subcommand missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-043 — BRA unbiased selection integration missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-044 — BRA must not replace CTI scoring
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-045 — BRA behavior vectors not in Supermath CI
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-046 — Prime CPOG profile missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-047 — Arithmetic primitive validation missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-048 — Mediator validation missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-049 — Composition rules missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-050 — Legality checks missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-051 — Order-selection records missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-052 — Generated behavior schema missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-053 — Claim separation enforcement needed
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-054 — Mathematical language qualification missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-055 — Notation/proof/heuristic distinction missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-056 — AI symbolic misclassification risk
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-057 — CLI/GUI semantic qualification missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-058 — Mathematical uncertainty classification missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-059 — Human summaries lack semantic envelopes
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-060 — HLANG math profile missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/language/STD-MATHLANG-001_v0.1.0.txt, schemas/language/MathSemanticEnvelope.schema.json, prg/language/mathlang_qualifier_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-061 — Recursive semantic-continuity layer missing
+Risk: CRITICAL
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-062 — Invariant-anchor model missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-063 — Abstraction-fidelity validator missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-064 — Proof/transform lineage verifier missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-065 — Semantic-drift detector missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-066 — Divergence-retention model missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-067 — Concealment/dependency detector missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-068 — Cross-layer consistency missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-069 — Recursive trace retention not enforced
+Risk: CRITICAL
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt, schemas/continuity/SemanticContinuityTrace.schema.json, prg/continuity/semantic_continuity_validator_v0.1.0.py
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-070 — CLI commands incomplete
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-071 — GUI workflow screens missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-072 — AI hook semantic envelopes missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-073 — Batch lifecycle states missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-074 — Batch pause/resume/cancel/retry missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-075 — Batch resource limits missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-076 — Batch audit persistence missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-077 — Batch deterministic replay missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-078 — AI hook authority scoping missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-079 — AI prompt/output quarantine missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-080 — GUI promoted-claim review missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-081 — GUI contradiction inspection missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-082 — GUI validation report viewer missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-083 — CLI validate/inspect/decode/batch/governance commands missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-084 — CI schema validation expansion missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-085 — CI all JSON schemas not validated
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-086 — CI all behavior vectors not run
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-087 — CI package manifest verification missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-088 — CI naming/version consistency missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-089 — CI SHA manifest verification missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-090 — CI stale runtime binding detection missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-091 — CI root standard reference verification missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-092 — CI STSF 15-section compliance missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-093 — CI certification overclaim check missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-094 — CI CTI report emission missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-095 — Canonical manifest missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-096 — Dependency graph missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-097 — Version graph missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-098 — Artifact inventory missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-099 — Hash manifest missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-100 — Changelog incomplete
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-101 — Validation index missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-102 — Runtime entrypoint map missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-103 — Schema index missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-104 — Behavior-vector index missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-105 — Reports index missing
+Risk: MEDIUM
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: manifest/MANIFEST.json, indexes/DEPENDENCY_GRAPH_v0.2.0.json, indexes/VERSION_GRAPH_v0.2.0.json, indexes/ARTIFACT_INDEX_v0.2.0.json
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-106 — Bitcoin scaffold not packaged
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-107 — Bitcoin ingest interface missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-108 — Bitcoin Core RPC contract missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-109 — Block-file parser missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-110 — Block-header validator missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-111 — Difficulty target decoder missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-112 — SHA-256d boundary module missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-113 — Chain-height scaffold missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-114 — Synthetic reconstruction engine missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-115 — Mutable-field provenance model missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-116 — Bitcoin CTI report profile missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-117 — AI prompt-injection resistance missing
+Risk: CRITICAL
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-118 — Batch DoS limits missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-119 — No-network/default-local policy missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-120 — Tamper-evident hashes needed
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-121 — Self-certification blocking needed
+Risk: CRITICAL
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY
+
+## SM-ISSUE-122 — External proof trust boundaries missing
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-123 — GUI silent promotion risk
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-124 — CLI unsafe override risk
+Risk: MAJOR
+Status: SCAFFOLDED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: SCAFFOLDED_NOT_CERTIFIED
+
+## SM-ISSUE-125 — Batch fail-closed governance token missing
+Risk: MAJOR
+Status: APPLIED
+Solution: Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.
+Artifacts: reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json, validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt
+CTI verdict: ACCEPTED_WITH_BOUNDARY

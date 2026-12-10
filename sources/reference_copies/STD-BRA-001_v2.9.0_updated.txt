@@ -1,0 +1,328 @@
+# 1. DOCUMENT_METADATA
+
+IDENTIFIER: "STD-BRA-001"
+NAME: "BOUNDED_RANGE_ALGORITHM_SPECIFICATION"
+CATEGORY: "DETERMINISTIC_COMPUTING"
+VERSION: "2.9.0"
+STATUS: "UPDATED_DRAFT"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-05"
+COMPATIBILITY: "STSF>=7.4.6,<8.0.0"
+
+# 2. PURPOSE_SCOPE
+
+This specification defines a deterministic, high-performance method for generating a uniformly distributed integer in the half-open interval [0, s) using wide multiplication and rejection sampling.
+
+- elimination of modulo bias
+- deterministic reproducibility
+- expected O(1) execution
+- correctness for all s in [1, 2^64)
+
+# 3. DEFINITIONS
+
+Modulo Bias: Non-uniformity from improper reduction.
+Rejection Sampling: Discard invalid subset samples.
+Boundary Layer: Interval [0, t).
+Entropy Source: Uniform 64-bit generator.
+Deterministic Entropy Source: Deterministic function of inputs.
+State: Immutable logical input.
+Index: Deterministic attempt counter.
+Context: Logical call identifier.
+Canonical Encoding: Byte-exact representation.
+uint128_t: Conceptual 128-bit unsigned integer.
+
+# 4. SYSTEM_OVERVIEW
+
+Compute: m = x * s using 128-bit multiplication.
+Extract: h = high_64_bits(m).
+Extract: l = low_64_bits(m).
+Compute: t = 2^64 mod s.
+Reject samples where l < t.
+Return h for the first accepted sample.
+
+# 5. ARCHITECTURE
+
+Deterministic mode only.
+No hidden state.
+The entropy interface shall be explicit.
+The algorithm shall be replayable from identical inputs.
+
+# 6. INTERFACE_DEFINITIONS
+
+uint64_t bra64(uint64_t s, rng64, state, index, context)
+
+Inputs:
+- s: upper bound of the half-open interval [0, s)
+- rng64: 64-bit entropy function
+- state: immutable logical input
+- index: deterministic attempt counter
+- context: logical call identifier
+
+Output:
+- uniformly distributed uint64_t in [0, s)
+
+# 7. DATA_MODELS
+
+x: uint64_t
+m: uint128_t
+l: uint64_t
+h: uint64_t
+t: uint64_t
+
+# 8. ALGORITHMIC_FORMALISM
+
+t = ((uint64_t)(-s)) % s
+
+Loop:
+1. x = rng64(state, index, context)
+2. m = (uint128_t)x * s
+3. l = low_64_bits(m)
+4. if l >= t: return high_64_bits(m)
+5. index++
+6. repeat
+
+# 9. DEPENDENCIES
+
+- STD-STSF-004
+- STD-GOV-001
+- STD-CTI-001
+
+# 10. CONSTRAINTS
+
+Exact 128-bit multiplication semantics are required.
+The entropy function shall be deterministic when replayability is required.
+The range parameter s shall satisfy 1 <= s < 2^64.
+
+# 11. FAILURE_MODES
+
+ERR-BRA-001: invalid range
+ERR-BRA-002: entropy invalid
+ERR-BRA-003: replay failure
+
+# 12. SECURITY_CONSIDERATIONS
+
+This algorithm provides unbiased bounded integer generation under a valid entropy source.
+This specification does not guarantee constant-time execution.
+Implementations shall not introduce hidden mutable state when deterministic replay is required.
+
+# 13. VALIDATION_CRITERIA
+
+Small-range validation shall verify full distribution coverage.
+Large-range validation may use:
+BIN = ((uint128_t)v * 1024) / s
+Sample count: 100000000
+Expected count per bin: 97656.25
+Chi-square threshold: 1135.979352169716
+
+# 14. IMPLEMENTATION_GUIDELINES
+
+Use stateless entropy where deterministic replay is required.
+Prefer native 128-bit multiplication when available.
+Where native 128-bit arithmetic is unavailable, provide an equivalent exact implementation.
+
+# 15. APPROVED_UPDATE_EXTENSIONS
+
+This section records user-approved additions applied after reconstruction. Approval source: user instruction "approve all" on 2026-05-05. These additions are normative unless explicitly marked informative.
+
+## 15.1 Deterministic Selector Profile
+
+BRA MAY be used as a deterministic bounded selector for ranked or unranked candidate lists when an unbiased bounded integer is required.
+
+BRA SHALL be used for unbiased bounded selection when each candidate must have equal probability or byte-exact deterministic replay is required.
+
+BRA SHALL NOT replace CTI scoring when the task requires selecting the best candidate by evidence, policy, safety, compatibility, or ranked fitness.
+
+For a candidate list of length s, BRA returns an index in [0, s). The caller SHALL define the canonical candidate ordering before invoking BRA.
+
+## 15.2 Required Test-Vector Suite
+
+A conforming BRA implementation SHALL include test vectors for:
+
+- s = 1
+- s = 2
+- s = 3
+- s equal to powers of two
+- s = 2^64 - 1
+- rejection-boundary cases where l < t
+- acceptance-boundary cases where l >= t
+- repeated deterministic replay from the same state, index, and context
+- invalid range s = 0
+
+Each test vector SHALL declare input, expected output or expected property, expected exit or error state, and replay status.
+
+## 15.3 Language Portability Profile
+
+Implementations without native uint128_t SHALL implement exact two-limb multiplication.
+
+The two-limb profile SHALL produce byte-identical high_64_bits and low_64_bits values to conceptual unsigned 128-bit multiplication.
+
+Portable implementations SHALL define:
+
+- limb width
+- endianness for serialized test records
+- carry propagation behavior
+- overflow handling
+- signedness assumptions
+
+Any implementation that approximates multiplication, truncates intermediate products, or relies on floating-point arithmetic for the core reduction is non-conforming.
+
+## 15.4 Entropy-Source Contract
+
+The rng64 interface SHALL produce a uniform 64-bit word for each logical input tuple.
+
+A deterministic rng64 SHALL be a deterministic function of:
+
+- state
+- index
+- context
+- implementation_profile when required
+
+rng64 SHALL NOT use hidden mutable state when deterministic replay is required.
+
+rng64 SHALL NOT silently change seed, context encoding, attempt counter, or byte order across calls in the same validation profile.
+
+BRA correctness assumes a valid entropy source. Invalid or biased entropy is outside the corrective scope of the range-reduction algorithm and SHALL be reported as ERR-BRA-002 or equivalent validation failure.
+
+## 15.5 Attempt-Bound and Failure Semantics
+
+Unbounded mathematical retry semantics are normative for unbiased behavior.
+
+Constrained runtimes MAY declare a maximum attempt count only as an implementation safety boundary. If the attempt bound is reached before acceptance, the implementation SHALL fail closed and SHALL NOT return a biased fallback result.
+
+Required failure fields:
+
+- failure_code
+- bound_s
+- attempt_count
+- threshold_t
+- last_low_64_when_available
+- implementation_profile
+- deterministic_replay_reference
+
+The standard failure code for attempt exhaustion is ERR-BRA-004: attempt bound exceeded.
+
+## 15.6 Canonical Context Encoding
+
+Deterministic BRA calls SHALL use byte-exact context encoding.
+
+A CanonicalBRAContext SHALL define:
+
+- standard_id
+- algorithm_profile
+- implementation_profile
+- caller_standard_or_program_id
+- call_site_id
+- state_encoding_profile
+- index_encoding_profile
+- context_payload
+
+String values SHALL be normalized under the active STSF canonicalization profile before byte encoding.
+
+Array and object fields SHALL have deterministic ordering. Undefined ordering SHALL invalidate cross-language replay claims.
+
+## 15.7 Security Boundary Statement
+
+BRA produces an unbiased bounded integer only when supplied with a valid entropy source and conforming arithmetic.
+
+BRA is not by itself a cryptographic random number generator, key generator, nonce generator, password generator, or security boundary.
+
+A security-sensitive caller SHALL use a cryptographically valid rng64 and SHALL validate that deterministic replay requirements do not conflict with secrecy requirements.
+
+## 15.8 Repo and Tool Validation Hooks
+
+A BRA implementation intended for STSF tool or repository validation SHALL expose at least one bounded validation mode that can:
+
+- run declared test vectors
+- report pass/fail state
+- emit implementation profile
+- emit algorithm profile
+- report invalid bound handling
+- report deterministic replay status
+- report behavior-vector validation output in a machine-checkable form
+
+Validation output SHOULD be JSON when the host environment supports JSON safely.
+
+## 15.9 BRA Behavior-Vector Profile
+
+A BRA behavior vector SHALL contain:
+
+- behavior_vector_id
+- standard_id
+- implementation_id
+- command_surface
+- argv
+- input_record
+- expected_exit_code
+- expected_json_subset
+- deterministic_replay_required
+- rejection_boundary_required
+- timeout_seconds
+- observed_exit_code
+- observed_json_subset
+- pass_fail_state
+
+Behavior vectors SHALL include deterministic replay cases and rejection-boundary cases.
+
+The expected_json_subset SHALL be sufficient to validate behavior without relying on incidental narrative output.
+
+## 15.10 Canonical BRA Validation Record
+
+A canonical BRA validation record SHALL include:
+
+- validation_record_id
+- mode
+- bound_s
+- source_word_x_or_seed_context_reference
+- product_high_64
+- product_low_64
+- threshold_t
+- rejection_state
+- result
+- attempt_count
+- algorithm_profile
+- implementation_profile
+- context_encoding_profile
+- replay_status
+- error_code_when_applicable
+
+For deterministic mode, the record SHALL bind state, index, and context either directly or through a declared canonical reference.
+
+## 15.11 BRA PRG-Binding Readiness
+
+BRA MAY be certified as a small deterministic kernel when bound to a PRG or equivalent program record.
+
+A BRA PRG-binding readiness record SHALL contain:
+
+- semantic_standard: STD-BRA-001
+- source_artifact
+- executable_surface
+- behavior_vector_source
+- validation_authority
+- certification_target
+- implementation_profile
+- algorithm_profile
+
+A BRA implementation SHALL NOT be classified as PRG-validated unless the source artifact, executable surface, behavior-vector source, and validation authority are all present and coherent.
+
+## 15.12 BRA Bounded-Execution Validation Profile
+
+A BRA bounded-execution validation profile SHALL test:
+
+- invalid bounds
+- s = 1 immediate acceptance behavior
+- powers of two
+- near-maximum bounds
+- rejection loops
+- attempt-bound exhaustion
+- deterministic replay
+- timeout handling
+- canonical context encoding stability
+
+If a timeout or attempt bound occurs, the implementation SHALL fail closed and emit a validation record. It SHALL NOT substitute modulo reduction or any other biased fallback.
+
+# 16. VERSIONING_POLICY
+
+Semantic versioning applies.
+Behavioral changes that alter output semantics require a major version increment.
+Editorial clarifications that do not alter algorithm semantics may use minor or patch increments.

@@ -1,0 +1,223 @@
+{
+  "audit_hash_sha256": "58cc7a280487d3bc21f1e20959a284d4b8470b14e16a879aeaaf9821c97ec7f7",
+  "core_self_test_status": "PASS",
+  "runtime_id": "supermath_runtime",
+  "runtime_version": "0.3.7",
+  "tests": {
+    "construction": {
+      "audit_hash_sha256": "bd4e1d494bb1ea50a349084749ae61a3f526567a2adce7a8816b4b03d763a7cf",
+      "engine_id": "supermath_construction_engine",
+      "engine_version": "0.2.2",
+      "self_test_status": "PASS",
+      "tests": [
+        {
+          "passed": true,
+          "test": "deterministic_replay"
+        },
+        {
+          "passed": true,
+          "test": "gated_exclusion_semantics"
+        },
+        {
+          "passed": true,
+          "test": "robust_desirability_semantics"
+        },
+        {
+          "passed": true,
+          "test": "theorem_claim_blocked"
+        },
+        {
+          "passed": true,
+          "test": "protected_action_blocked"
+        },
+        {
+          "passed": true,
+          "test": "boolean_coercion_blocked"
+        },
+        {
+          "passed": true,
+          "test": "fractional_priority_blocked"
+        },
+        {
+          "passed": true,
+          "test": "boolean_priority_blocked"
+        },
+        {
+          "passed": true,
+          "test": "unsupported_normalization_blocked"
+        },
+        {
+          "passed": true,
+          "test": "underflow_weight_blocked"
+        },
+        {
+          "passed": true,
+          "test": "overflow_weight_blocked"
+        },
+        {
+          "passed": true,
+          "test": "measure_count_bound"
+        },
+        {
+          "passed": true,
+          "test": "bounded_operator_grammar"
+        },
+        {
+          "passed": true,
+          "test": "candidate_hashes_unique"
+        },
+        {
+          "passed": true,
+          "test": "normalized_numbers_remain_numeric"
+        },
+        {
+          "passed": true,
+          "test": "grammar_capacity_fail_closed"
+        }
+      ]
+    },
+    "schemas": {
+      "checks": [
+        {
+          "errors": [],
+          "instance": "fixtures/construction/tokenizer_problem_v0.1.0.json",
+          "schema": "schemas/construction/MathematicalProblemRecord.schema.json",
+          "status": "PASS"
+        },
+        {
+          "errors": [],
+          "instance": "examples/construction/tokenizer_candidate_set_v0.1.0.json",
+          "schema": "schemas/construction/MathematicalCandidateSet.schema.json",
+          "status": "PASS"
+        },
+        {
+          "errors": [],
+          "instance": "fixtures/tokenizer/tokenizer_math_request_v0.1.0.json",
+          "schema": "schemas/tokenizer/TokenizerMathRequest.schema.json",
+          "status": "PASS"
+        },
+        {
+          "errors": [],
+          "instance": "examples/tokenizer/tokenizer_math_blueprint_set_v0.1.0.json",
+          "schema": "schemas/tokenizer/TokenizerMathBlueprintSet.schema.json",
+          "status": "PASS"
+        },
+        {
+          "errors": [],
+          "instance": "fixtures/tokenizer_eval/tokenizer_corpus_evaluation_request_v0.1.0.json",
+          "schema": "schemas/tokenizer_eval/TokenizerCorpusEvaluationRequest.schema.json",
+          "status": "PASS"
+        },
+        {
+          "errors": [],
+          "instance": "examples/tokenizer_eval/tokenizer_corpus_evaluation_report_v0.1.0.json",
+          "schema": "schemas/tokenizer_eval/TokenizerCorpusEvaluationReport.schema.json",
+          "status": "PASS"
+        }
+      ],
+      "self_test_status": "PASS",
+      "validator_id": "supermath_schema_validator",
+      "validator_version": "0.1.1"
+    },
+    "tokenizer_evaluation": {
+      "audit_hash_sha256": "2062b2478fb52829ba3596b934f8863839d004658e37be48841565e7a2bab5c7",
+      "checks": [
+        {
+          "check_id": "TOK-EVAL-DETERMINISTIC",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-FIVE-PROFILES",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-EXACT-DECODE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-PARENT-LINEAGE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-BOOLEAN-COERCION",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-CUSTOM-MEASURE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-ONE-PROFILE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-PARETO-BOUND",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-ROBUST-PENALTY-BOUND",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-BACKPOINTER-EQUIVALENCE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-EMPTY-CORPUS",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-NO-ELIGIBLE-EVIDENCE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-OPERATION-BUDGET",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-TYPED-BOUNDARIES",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-EVAL-GLOBAL-FEASIBILITY-GATE",
+          "status": "PASS"
+        }
+      ],
+      "evaluator_id": "supermath_tokenizer_corpus_evaluator",
+      "evaluator_version": "0.1.3",
+      "self_test_status": "PASS"
+    },
+    "tokenizer_math": {
+      "audit_hash_sha256": "83e63d325d7786f978746183f75ef375f3b358e660b1a66a8886a8d100cf51a1",
+      "checks": [
+        {
+          "check_id": "TOK-MATH-DETERMINISTIC-REPLAY",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-MATH-FIVE-BLUEPRINTS",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-MATH-RECURSIVE-LINEAGE",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-MATH-BOOLEAN-COERCION-REJECTED",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-MATH-PROTECTED-REJECTED",
+          "status": "PASS"
+        },
+        {
+          "check_id": "TOK-MATH-PROFILE-CONTRACT",
+          "status": "PASS"
+        }
+      ],
+      "compiler_id": "supermath_tokenizer_math_compiler",
+      "compiler_version": "0.1.3",
+      "self_test_status": "PASS"
+    }
+  }
+}

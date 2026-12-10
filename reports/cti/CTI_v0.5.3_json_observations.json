@@ -1,0 +1,38 @@
+{
+  "baseline_sha256": "ba743a79788b5cec147d7b900fdfc218ed1dac2fd306176501e978d8d2540956",
+  "observed_acceptance": [
+    {
+      "duplicate_key": "assumptions",
+      "exit_code": 0,
+      "format": "supermath-candidate-set/v1",
+      "input_sha256": "f29880ffa9b4f42051bc83970efffddda2cebc01f2bef0b259f047ef4a784111",
+      "surface": "construct",
+      "validation_status": null
+    },
+    {
+      "duplicate_key": "format",
+      "exit_code": 0,
+      "format": "supermath-tokenizer-blueprint-set/v1",
+      "input_sha256": "61aacdeab48665e3dde9ce0a32eea9787b7e6dad4c1e33f899fa3f65b68f84e6",
+      "surface": "compile",
+      "validation_status": null
+    },
+    {
+      "duplicate_key": "corpus",
+      "exit_code": 0,
+      "format": "supermath-tokenizer-evaluation-report/v1",
+      "input_sha256": "c4660bb1f60a97d29e289597ba6b6c9d959491507f9cb6b969cef6176ca23736",
+      "surface": "evaluate",
+      "validation_status": "PASS"
+    },
+    {
+      "duplicate_key": "job_id",
+      "exit_code": 0,
+      "format": null,
+      "input_sha256": "0b9b05953d12fa18bdbc111b7ed0dc0c021f490d9f5aa657e2a0bb65b256a680",
+      "surface": "batch",
+      "validation_status": "PASS"
+    }
+  ],
+  "repair_scope": "Strict UTF-8 JSON admission; reject duplicates including nested, nonfinite constants and overflow, invalid Unicode, malformed input. Preserve algorithms, numerical search bounds, history and output shapes."
+}

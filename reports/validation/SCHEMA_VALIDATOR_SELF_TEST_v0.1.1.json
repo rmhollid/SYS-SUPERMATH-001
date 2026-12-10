@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "errors": [],
+      "instance": "fixtures/construction/tokenizer_problem_v0.1.0.json",
+      "schema": "schemas/construction/MathematicalProblemRecord.schema.json",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "instance": "examples/construction/tokenizer_candidate_set_v0.1.0.json",
+      "schema": "schemas/construction/MathematicalCandidateSet.schema.json",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "instance": "fixtures/tokenizer/tokenizer_math_request_v0.1.0.json",
+      "schema": "schemas/tokenizer/TokenizerMathRequest.schema.json",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "instance": "examples/tokenizer/tokenizer_math_blueprint_set_v0.1.0.json",
+      "schema": "schemas/tokenizer/TokenizerMathBlueprintSet.schema.json",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "instance": "fixtures/tokenizer_eval/tokenizer_corpus_evaluation_request_v0.1.0.json",
+      "schema": "schemas/tokenizer_eval/TokenizerCorpusEvaluationRequest.schema.json",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "instance": "examples/tokenizer_eval/tokenizer_corpus_evaluation_report_v0.1.0.json",
+      "schema": "schemas/tokenizer_eval/TokenizerCorpusEvaluationReport.schema.json",
+      "status": "PASS"
+    }
+  ],
+  "self_test_status": "PASS",
+  "validator_id": "supermath_schema_validator",
+  "validator_version": "0.1.1"
+}

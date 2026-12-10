@@ -1,0 +1,59 @@
+{
+  "schemas": [
+    {
+      "path": "schemas/PrimeBoundaryRecord.schema.json",
+      "sha256": "45fe89dfd918d2027b0024fe2bf6ab5b2febeeb246ee26768a83737612eee87f",
+      "size_bytes": 3003
+    },
+    {
+      "path": "schemas/StaircaseProfileRecord.schema.json",
+      "sha256": "cc757b121ebe1e8378e1c93e1e6cefa8c63bef3f7fdce6e07177a5be8406fa11",
+      "size_bytes": 444
+    },
+    {
+      "path": "schemas/batch/BatchJobGovernance.schema.json",
+      "sha256": "5f6fd6632115b74e258284e14911aaad6cbd659ae2fe9a4b335bed1caeab2aaf",
+      "size_bytes": 1416
+    },
+    {
+      "path": "schemas/continuity/SemanticContinuityTrace.schema.json",
+      "sha256": "a906334bf9aa848ef64bdbed835fbe9152d744e55fc71891f11617a8ca9c4754",
+      "size_bytes": 986
+    },
+    {
+      "path": "schemas/cti/CTIIssueSolutionRecord.schema.json",
+      "sha256": "aa4388d9a8e29d286711900df3afb21ac669c8548553d9aca770fe331e0e2929",
+      "size_bytes": 783
+    },
+    {
+      "path": "schemas/governance/ProtectedMathematicalAction.schema.json",
+      "sha256": "8e16e46f4c56bfa80fe0783a15c7adc99824f580556bff6d08e13a2db3fdee43",
+      "size_bytes": 3789
+    },
+    {
+      "path": "schemas/hooks/AIHookRequest.schema.json",
+      "sha256": "9e149b9b3d50021f6a180af49004d36d328c9a9e04eca96d7a0337fe5f02f9b2",
+      "size_bytes": 1155
+    },
+    {
+      "path": "schemas/interfaces/SupermathBatchJob.schema.json",
+      "sha256": "33a96d61f7d0d93e432774b4969169d2329c566e8aa0941f7c20e0bb59e6070b",
+      "size_bytes": 518
+    },
+    {
+      "path": "schemas/interfaces/SupermathOperationalSurface.schema.json",
+      "sha256": "3cff6db2c334bd605f3d0e044303c51fcd859aa862489a6e0b611ed7db39add2",
+      "size_bytes": 599
+    },
+    {
+      "path": "schemas/language/MathSemanticEnvelope.schema.json",
+      "sha256": "9abab97dd28b236addc118d61f7a763148d60cb803acc680df5a90ba38d69e2c",
+      "size_bytes": 1049
+    },
+    {
+      "path": "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+      "sha256": "0aa1ec3100c1ef26ee88991cb9239245e268e1c1e30efc843b890abf7651242b",
+      "size_bytes": 1157
+    }
+  ]
+}

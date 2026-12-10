@@ -1,0 +1,13 @@
+CTI_GENERATOR_FLOW_PRIMITIVE_SCORING v0.2.8
+
+DECISION: INCLUDE_AS_PRIMITIVE
+SCORE: 0.91
+
+SELECTED SOLUTION:
+Add GENERATOR_FLOW_PRIMITIVE as a governed SuperMath primitive record. It must remain a primitive and must not be promoted to a theorem, exact global solver, or proof-certified operator.
+
+RATIONALE:
+The candidate is compact, standard in operator-flow mathematics, useful for state evolution, and fits SuperMath's semantic-continuity layer when boundedness, approximation order, drift measurement, and replay emission are mandatory.
+
+BOUNDARY:
+The package certifies governance record shape only. It does not certify exact global evolution, physical correctness, theorem truth, or downstream action authorization.

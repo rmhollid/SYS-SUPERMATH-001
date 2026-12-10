@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PrimeBoundaryRecord",
+  "type": "object",
+  "required": ["record_id", "standard_id", "value", "domain_window", "boundary_state", "validation_record", "claim_classification", "failure_records", "audit"],
+  "properties": {
+    "record_id": {"type": "string"},
+    "standard_id": {"const": "STD-PRIME-BOUNDARY-001"},
+    "standard_version": {"type": "string"},
+    "runtime_id": {"type": ["string", "null"]},
+    "runtime_version": {"type": ["string", "null"]},
+    "value": {"type": "integer"},
+    "domain_window": {
+      "type": "object",
+      "required": ["window_id", "start", "end", "inclusive_policy", "traversal_mode"],
+      "properties": {
+        "window_id": {"type": "string"},
+        "start": {"type": "integer"},
+        "end": {"type": "integer"},
+        "inclusive_policy": {"enum": ["CLOSED", "HALF_OPEN"]},
+        "traversal_mode": {"enum": ["NUMERIC_ORDER", "BRA_DETERMINISTIC_SAMPLE", "WHEEL_ORDER", "GAP_ORDER", "STAIRCASE_ORDER", "BOUNDARY_PRIORITY_ORDER"]}
+      }
+    },
+    "boundary_state": {
+      "type": "object",
+      "required": ["boundary_class", "boundary_side"],
+      "properties": {
+        "boundary_class": {"enum": ["VALIDATED_PRIME", "VALIDATED_COMPOSITE", "BOUNDARY_UNRESOLVED", "PRIME_CANDIDATE", "COMPOSITE_REJECTED", "STRUCTURE_CANDIDATE", "FALSE_PATTERN"]},
+        "boundary_side": {"enum": ["PRIME_SIDE", "COMPOSITE_SIDE", "UNRESOLVED_SIDE", "STRUCTURE_SIDE"]},
+        "boundary_distance": {"type": ["number", "null"]},
+        "boundary_metric_profile": {"type": ["string", "null"]}
+      }
+    },
+    "candidate_score": {
+      "type": "object",
+      "properties": {
+        "score_value": {"type": "number"},
+        "score_profile": {"type": "string"},
+        "score_inputs": {"type": "object"},
+        "score_is_proof": {"const": false}
+      }
+    },
+    "validation_record": {
+      "type": "object",
+      "required": ["verifier_profile", "validation_status", "classification", "evidence", "warnings"],
+      "properties": {
+        "verifier_profile": {"type": "string"},
+        "validation_status": {"enum": ["VALIDATED", "UNVERIFIED", "INVALID"]},
+        "classification": {"enum": ["VALIDATED_PRIME", "VALIDATED_COMPOSITE", "BOUNDARY_UNRESOLVED", "INVALID_INPUT"]},
+        "evidence": {"type": "array"},
+        "warnings": {"type": "array"}
+      }
+    },
+    "claim_classification": {
+      "type": "object",
+      "required": ["claim_class", "construction_claim", "external_claims", "claim_separation_status"],
+      "properties": {
+        "claim_class": {"enum": ["GROUNDED_ARITHMETIC", "VALIDATED_COMPUTATION", "ABSTRACT_SIMULATION", "SPECULATIVE_PATTERN", "FALSE_DISCOVERY", "UNSUPPORTED_CLAIM"]},
+        "construction_claim": {"type": "string"},
+        "external_claims": {"type": "array"},
+        "claim_separation_status": {"enum": ["PASS", "FAIL"]}
+      }
+    },
+    "failure_records": {"type": "array"},
+    "audit": {"type": "object"}
+  }
+}

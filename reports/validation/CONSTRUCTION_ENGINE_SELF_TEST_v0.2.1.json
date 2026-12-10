@@ -1,0 +1,64 @@
+{
+  "audit_hash_sha256": "7c038640ebc5a23856020ea57e3d4c34397a2d08bac49cac28745001788bbc08",
+  "engine_id": "supermath_construction_engine",
+  "engine_version": "0.2.1",
+  "self_test_status": "PASS",
+  "tests": [
+    {
+      "passed": true,
+      "test": "deterministic_replay"
+    },
+    {
+      "passed": true,
+      "test": "gated_exclusion_semantics"
+    },
+    {
+      "passed": true,
+      "test": "robust_desirability_semantics"
+    },
+    {
+      "passed": true,
+      "test": "theorem_claim_blocked"
+    },
+    {
+      "passed": true,
+      "test": "protected_action_blocked"
+    },
+    {
+      "passed": true,
+      "test": "boolean_coercion_blocked"
+    },
+    {
+      "passed": true,
+      "test": "fractional_priority_blocked"
+    },
+    {
+      "passed": true,
+      "test": "boolean_priority_blocked"
+    },
+    {
+      "passed": true,
+      "test": "unsupported_normalization_blocked"
+    },
+    {
+      "passed": true,
+      "test": "underflow_weight_blocked"
+    },
+    {
+      "passed": true,
+      "test": "overflow_weight_blocked"
+    },
+    {
+      "passed": true,
+      "test": "measure_count_bound"
+    },
+    {
+      "passed": true,
+      "test": "bounded_operator_grammar"
+    },
+    {
+      "passed": true,
+      "test": "candidate_hashes_unique"
+    }
+  ]
+}

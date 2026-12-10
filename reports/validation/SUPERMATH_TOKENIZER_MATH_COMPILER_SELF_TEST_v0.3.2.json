@@ -1,0 +1,43 @@
+{
+  "audit_hash_sha256": "772ad4cca8b288ab866db1a5ccc6027a821357b25b19c3f180bb61a191d0900f",
+  "checks": [
+    {
+      "check_id": "TOK-MATH-DETERMINISTIC-REPLAY",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-MATH-FIVE-BLUEPRINTS",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-MATH-UNIQUE-HASHES",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-MATH-COMPLETE-OBJECT-SET",
+      "object_counts": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-MATH-EXACT-DECODE-PRESENT",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-MATH-INVALID-CAPACITY-REJECTED",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-MATH-TRAINING-EXECUTION-REJECTED",
+      "status": "PASS"
+    }
+  ],
+  "compiler_id": "supermath_tokenizer_math_compiler",
+  "compiler_version": "0.1.0",
+  "self_test_status": "PASS"
+}

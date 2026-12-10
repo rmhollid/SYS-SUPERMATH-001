@@ -1,0 +1,18 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.3.4
+DATE: 2026-07-12
+STATUS: REPAIR_RELEASE
+
+- Repaired all findings F-001 through F-018 from the v0.3.3 issue audit.
+- Added current STSF-valid authority replacements and real bundled STSF validation in CI.
+- Added bounded operator-grammar mathematical synthesis while preserving five canonical profiles.
+- Corrected gated feasibility, minimize desirability, robust penalties, and profile-specific evaluation.
+- Enforced strict Boolean and integer contracts and closed evaluator measure/profile contracts.
+- Implemented recursive parent-anchor lineage.
+- Bounded Pareto evaluation to O(M^2*K) with M <= 1024.
+- Added operational schema validation and stronger current schemas.
+- Updated runtime, CLI, batch, CI, dependency graph, version graph, and current indexes.
+- Replaced existence-only package status with evidence-backed current CI status.
+- Normalized deterministic relative-path CI evidence.
+- Renamed the internal archive root to STD-SUPERMATH-001_v0.3.4 through DVA v0.2.7.
+- Recorded eight executed CTI-001 v3.2.1 repair selections, each scoring 1.0.

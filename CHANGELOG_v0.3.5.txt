@@ -1,0 +1,11 @@
+STD-SUPERMATH-001 CHANGELOG v0.3.5
+DATE: 2026-07-12
+STATUS: REPAIR RELEASE
+
+- Closed standard input and added explicit subprocess timeouts in CI and package status.
+- Added strict AI-hook and batch governance validation.
+- Added duplicate-task and operation-specific batch admission with partial failure evidence.
+- Enforced unit-interval normalization and bounded decimal admission in construction.
+- Added nonempty corpus evidence gates, explicit work budgets, and ranked-backpointer segmentation.
+- Updated active standards, schemas, entrypoint map, dependency/version indexes, manifests, CTI evidence, and replay records.
+- All package mutation is applied through STD-DVA-001 v0.2.7.

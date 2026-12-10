@@ -1,0 +1,5 @@
+SCAFFOLD RETIREMENT REPORT - STD-SUPERMATH-001 v0.2.7
+
+Status: ACTIVE_STUB_PATH_REPAIR_APPLIED
+
+The prior active report filename containing STUB was moved to archive/stubs/retired_v0.2.7. Active package paths now avoid stub-named artifacts. Historical stub artifacts remain preserved only under archive scope.

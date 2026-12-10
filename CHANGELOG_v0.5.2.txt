@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.2
+DATE: 2026-12-09
+STATUS: REVIEW
+CHANGE active document identity coherence: four corrected successor documents, main authority entrypoint-map reference, authority/runtime bindings and CI regression. KEEP all prior versioned files, mathematical engines, historical evidence and CLI behavior.

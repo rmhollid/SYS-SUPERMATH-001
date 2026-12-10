@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "PRIME_BOUNDARY_ROOT_STANDARD"
+CATEGORY: "STSF_MATHEMATICAL_DOMAIN_STANDARD"
+IDENTIFIER: "STD-PRIME-BOUNDARY-001"
+VERSION: "0.1.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines the retained prime-boundary research domain as one bounded Supermath application, not the package root authority.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+DOMAIN_INPUT -> BOUNDED_BOUNDARY_ANALYSIS -> PROPOSAL_RECORD -> VALIDATION_BOUNDARY.
+
+# 5. ARCHITECTURE
+Prime-boundary components are subordinate optional domain modules under the Supermath package standard.
+
+# 6. INTERFACE_DEFINITIONS
+Interfaces accept bounded integer windows and emit observational boundary records.
+
+# 7. DATA_MODELS
+Window, candidate, boundary classification, evidence, and claim-separation records are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+All searches operate over explicitly finite integer windows with declared traversal and no theorem inference.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23, STD-BRA-001 v2.9.1, and STD-DECODE-001 v0.9.1.
+
+# 10. CONSTRAINTS
+No global prime theorem, exhaustive infinity claim, or unsupported certification is permitted.
+
+# 11. FAILURE_MODES
+ERR_PRIME_WINDOW, ERR_PRIME_BOUNDARY, ERR_PRIME_EVIDENCE.
+
+# 12. SECURITY_CONSIDERATIONS
+Integer bounds and resource limits are required before traversal.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and bounded domain behavior vectors pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep this domain separate from generic construction authority.
+
+# 15. VERSIONING_POLICY
+Version 0.1.1 supersedes 0.1.0 with current STSF binding and subordinate-domain status.

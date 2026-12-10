@@ -1,0 +1,23 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.3.2
+DATE: 2026-07-11
+STATUS: REVIEW
+
+ADDED
+- Operational tokenizer mathematics compiler.
+- Closed TokenizerMathRequest and TokenizerMathBlueprintSet schemas.
+- Canonical tokenizer request, behavior vectors, and five-blueprint replay example.
+- Twelve-object tokenizer architecture: byte alphabet, spans, evidence, feasibility, promotion function, total order, bounded vocabulary, semantic anchor, token IDs, segmentation recurrence, exact decode, and vocabulary evolution.
+- Current root runtime, CLI, batch, CI, entrypoint, index, validation, and self-test surfaces.
+
+CORRECTED
+- Superseded the obsolete CPOG placeholder README with an operational-status README.
+- Separated stable semantic anchors from compact runtime token IDs.
+
+PRESERVED
+- Every v0.3.1 artifact and behavior.
+- Generic candidate construction remains proposal-only.
+- No corpus measurement, tokenizer training, blueprint promotion, theorem claim, or CTI execution.
+
+BOUNDARY
+The new compiler creates complete mathematical blueprints but does not yet calculate corpus measurements or run comparative experiments.

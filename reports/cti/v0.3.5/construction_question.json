@@ -1,0 +1,37 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.construction",
+      "reliability_score": 1.0,
+      "source_label": "MATCHES_DESIRABILITY_MATH_AND_PREVENTS_QUANTIZE_CRASH",
+      "value": "UNIT_INTERVAL_CONTRACT_AND_BOUNDED_DECIMAL_ADMISSION"
+    },
+    {
+      "confidence": 0.66,
+      "proposition_key": "supermath.repair.construction",
+      "reliability_score": 0.72,
+      "source_label": "LEAVES_INVALID_1_MINUS_MEASURE_SEMANTICS",
+      "value": "CATCH_DECIMAL_ERRORS_ONLY"
+    },
+    {
+      "confidence": 0.48,
+      "proposition_key": "supermath.repair.construction",
+      "reliability_score": 0.58,
+      "source_label": "LOSES_REQUIRED_CAPABILITY",
+      "value": "REMOVE_MINIMIZE_AND_SYNTHESIS"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which repair should protect Supermath construction mathematics from unsupported normalization and numeric overflow?",
+  "target": {
+    "proposition_key": "supermath.repair.construction",
+    "value": "UNIT_INTERVAL_CONTRACT_AND_BOUNDED_DECIMAL_ADMISSION"
+  }
+}

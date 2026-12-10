@@ -1,0 +1,1449 @@
+{
+  "assumptions": [
+    "All measures are normalized before candidate evaluation.",
+    "Proposal generation does not establish semantic truth."
+  ],
+  "audit_hash_sha256": "8b6ae982ca905901a7e39b7942cd9fa06101219c61f7535fb4d9ba7ce22b48a5",
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "candidate_hash_sha256": "d50b57abb70f1a600cf7e54c98503cbf7f063314b157b579a1a904c1ece40094",
+      "candidate_id": "CAND-0CADF5372DEC2C57",
+      "derivation_steps": [
+        {
+          "operation": "bind_goal_domain_and_primitives",
+          "result": {
+            "domain": "reversible hierarchical tokenization",
+            "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+            "primitives": [
+              "utf8_byte",
+              "unicode_codepoint",
+              "candidate_span",
+              "context_window",
+              "semantic_anchor"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "operation": "normalize_measure_desirability",
+          "result": [
+            {
+              "desirability_expression": "frequency(x)",
+              "direction": "maximize",
+              "measure_id": "frequency",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "compression_gain(x)",
+              "direction": "maximize",
+              "measure_id": "compression_gain",
+              "normalized_weight": "0.2"
+            },
+            {
+              "desirability_expression": "boundary_stability(x)",
+              "direction": "maximize",
+              "measure_id": "boundary_stability",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "semantic_continuity(x)",
+              "direction": "maximize",
+              "measure_id": "semantic_continuity",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "(1-reconstruction_error(x))",
+              "direction": "minimize",
+              "measure_id": "reconstruction_error",
+              "normalized_weight": "0.333333333333"
+            },
+            {
+              "desirability_expression": "(1-ambiguity_cost(x))",
+              "direction": "minimize",
+              "measure_id": "ambiguity_cost",
+              "normalized_weight": "0.066666666667"
+            }
+          ],
+          "step": 2
+        },
+        {
+          "operation": "synthesize_operator_graph",
+          "result": {
+            "max_depth": 2,
+            "mode": "canonical_profile",
+            "nodes": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "node_id": "M-001",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "node_id": "M-002",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "node_id": "M-003",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "node_id": "M-004",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "node_id": "M-005",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "node_id": "M-006",
+                "operator": "desirability"
+              },
+              {
+                "inputs": [
+                  "M-001",
+                  "M-002",
+                  "M-003",
+                  "M-004",
+                  "M-005",
+                  "M-006"
+                ],
+                "node_id": "ROOT",
+                "operator": "weighted_sum"
+              }
+            ],
+            "root_node_id": "ROOT"
+          },
+          "step": 3
+        },
+        {
+          "operation": "bind_constraints",
+          "result": {
+            "hard": [
+              "exact_decode",
+              "finite_vocabulary",
+              "deterministic_replay"
+            ],
+            "soft": [
+              "training_cost"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "operation": "emit_symbolic_candidate",
+          "result": "Q(x) = 0.133333333333*frequency(x) + 0.2*compression_gain(x) + 0.133333333333*boundary_stability(x) + 0.133333333333*semantic_continuity(x) + 0.333333333333*(1-reconstruction_error(x)) + 0.066666666667*(1-ambiguity_cost(x))",
+          "step": 5
+        }
+      ],
+      "goal_binding": {
+        "domain": "reversible hierarchical tokenization",
+        "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage."
+      },
+      "hard_constraints": [
+        {
+          "id": "exact_decode",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Every encoded sequence reconstructs the original UTF-8 byte sequence exactly."
+        },
+        {
+          "id": "finite_vocabulary",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Vocabulary size remains within the declared training bound."
+        },
+        {
+          "id": "deterministic_replay",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Identical corpus and settings produce identical vocabulary lineage."
+        }
+      ],
+      "measure_terms": [
+        {
+          "desirability_expression": "frequency(x)",
+          "direction": "maximize",
+          "measure_id": "frequency",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "compression_gain(x)",
+          "direction": "maximize",
+          "measure_id": "compression_gain",
+          "normalized_weight": "0.2"
+        },
+        {
+          "desirability_expression": "boundary_stability(x)",
+          "direction": "maximize",
+          "measure_id": "boundary_stability",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "semantic_continuity(x)",
+          "direction": "maximize",
+          "measure_id": "semantic_continuity",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "(1-reconstruction_error(x))",
+          "direction": "minimize",
+          "measure_id": "reconstruction_error",
+          "normalized_weight": "0.333333333333"
+        },
+        {
+          "desirability_expression": "(1-ambiguity_cost(x))",
+          "direction": "minimize",
+          "measure_id": "ambiguity_cost",
+          "normalized_weight": "0.066666666667"
+        }
+      ],
+      "objective": "Q(x) = 0.133333333333*frequency(x) + 0.2*compression_gain(x) + 0.133333333333*boundary_stability(x) + 0.133333333333*semantic_continuity(x) + 0.333333333333*(1-reconstruction_error(x)) + 0.066666666667*(1-ambiguity_cost(x))",
+      "operator_graph": {
+        "max_depth": 2,
+        "mode": "canonical_profile",
+        "nodes": [
+          {
+            "direction": "maximize",
+            "measure_id": "frequency",
+            "node_id": "M-001",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "compression_gain",
+            "node_id": "M-002",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "boundary_stability",
+            "node_id": "M-003",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "semantic_continuity",
+            "node_id": "M-004",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "reconstruction_error",
+            "node_id": "M-005",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "ambiguity_cost",
+            "node_id": "M-006",
+            "operator": "desirability"
+          },
+          {
+            "inputs": [
+              "M-001",
+              "M-002",
+              "M-003",
+              "M-004",
+              "M-005",
+              "M-006"
+            ],
+            "node_id": "ROOT",
+            "operator": "weighted_sum"
+          }
+        ],
+        "root_node_id": "ROOT"
+      },
+      "primitive_bindings": [
+        "utf8_byte",
+        "unicode_codepoint",
+        "candidate_span",
+        "context_window",
+        "semantic_anchor"
+      ],
+      "profile": "weighted_sum",
+      "selection_rule": "discard infeasible candidates, then maximize Q(x)",
+      "soft_constraints": [
+        {
+          "id": "training_cost",
+          "kind": "soft",
+          "penalty_weight": "1",
+          "statement": "Prefer candidates with lower measured training cost."
+        }
+      ],
+      "status": "PROPOSAL_ONLY",
+      "validation": {
+        "external_validation_required": true,
+        "numeric_evaluation_status": "NOT_EVALUATED",
+        "structural_status": "PASS",
+        "theorem_status": "NOT_CLAIMED"
+      }
+    },
+    {
+      "candidate_hash_sha256": "da9766f31d00addb4b554589e7f134cda0517042d7b29575add26254707dc40d",
+      "candidate_id": "CAND-2BD067D91B42DBE9",
+      "derivation_steps": [
+        {
+          "operation": "bind_goal_domain_and_primitives",
+          "result": {
+            "domain": "reversible hierarchical tokenization",
+            "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+            "primitives": [
+              "utf8_byte",
+              "unicode_codepoint",
+              "candidate_span",
+              "context_window",
+              "semantic_anchor"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "operation": "normalize_measure_desirability",
+          "result": [
+            {
+              "desirability_expression": "frequency(x)",
+              "direction": "maximize",
+              "measure_id": "frequency",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "compression_gain(x)",
+              "direction": "maximize",
+              "measure_id": "compression_gain",
+              "normalized_weight": "0.2"
+            },
+            {
+              "desirability_expression": "boundary_stability(x)",
+              "direction": "maximize",
+              "measure_id": "boundary_stability",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "semantic_continuity(x)",
+              "direction": "maximize",
+              "measure_id": "semantic_continuity",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "(1-reconstruction_error(x))",
+              "direction": "minimize",
+              "measure_id": "reconstruction_error",
+              "normalized_weight": "0.333333333333"
+            },
+            {
+              "desirability_expression": "(1-ambiguity_cost(x))",
+              "direction": "minimize",
+              "measure_id": "ambiguity_cost",
+              "normalized_weight": "0.066666666667"
+            }
+          ],
+          "step": 2
+        },
+        {
+          "operation": "synthesize_operator_graph",
+          "result": {
+            "max_depth": 2,
+            "mode": "canonical_profile",
+            "nodes": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "node_id": "M-001",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "node_id": "M-002",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "node_id": "M-003",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "node_id": "M-004",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "node_id": "M-005",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "node_id": "M-006",
+                "operator": "desirability"
+              },
+              {
+                "inputs": [
+                  "M-001",
+                  "M-002",
+                  "M-003",
+                  "M-004",
+                  "M-005",
+                  "M-006"
+                ],
+                "node_id": "ROOT",
+                "operator": "gated_weighted_sum"
+              }
+            ],
+            "root_node_id": "ROOT"
+          },
+          "step": 3
+        },
+        {
+          "operation": "bind_constraints",
+          "result": {
+            "hard": [
+              "exact_decode",
+              "finite_vocabulary",
+              "deterministic_replay"
+            ],
+            "soft": [
+              "training_cost"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "operation": "emit_symbolic_candidate",
+          "result": "Q_g(x) = Q(x) if F(x)=1 else -infinity; F(x)=I[exact_decode(x) and finite_vocabulary(x) and deterministic_replay(x)]",
+          "step": 5
+        }
+      ],
+      "goal_binding": {
+        "domain": "reversible hierarchical tokenization",
+        "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage."
+      },
+      "hard_constraints": [
+        {
+          "id": "exact_decode",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Every encoded sequence reconstructs the original UTF-8 byte sequence exactly."
+        },
+        {
+          "id": "finite_vocabulary",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Vocabulary size remains within the declared training bound."
+        },
+        {
+          "id": "deterministic_replay",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Identical corpus and settings produce identical vocabulary lineage."
+        }
+      ],
+      "measure_terms": [
+        {
+          "desirability_expression": "frequency(x)",
+          "direction": "maximize",
+          "measure_id": "frequency",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "compression_gain(x)",
+          "direction": "maximize",
+          "measure_id": "compression_gain",
+          "normalized_weight": "0.2"
+        },
+        {
+          "desirability_expression": "boundary_stability(x)",
+          "direction": "maximize",
+          "measure_id": "boundary_stability",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "semantic_continuity(x)",
+          "direction": "maximize",
+          "measure_id": "semantic_continuity",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "(1-reconstruction_error(x))",
+          "direction": "minimize",
+          "measure_id": "reconstruction_error",
+          "normalized_weight": "0.333333333333"
+        },
+        {
+          "desirability_expression": "(1-ambiguity_cost(x))",
+          "direction": "minimize",
+          "measure_id": "ambiguity_cost",
+          "normalized_weight": "0.066666666667"
+        }
+      ],
+      "objective": "Q_g(x) = Q(x) if F(x)=1 else -infinity; F(x)=I[exact_decode(x) and finite_vocabulary(x) and deterministic_replay(x)]",
+      "operator_graph": {
+        "max_depth": 2,
+        "mode": "canonical_profile",
+        "nodes": [
+          {
+            "direction": "maximize",
+            "measure_id": "frequency",
+            "node_id": "M-001",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "compression_gain",
+            "node_id": "M-002",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "boundary_stability",
+            "node_id": "M-003",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "semantic_continuity",
+            "node_id": "M-004",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "reconstruction_error",
+            "node_id": "M-005",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "ambiguity_cost",
+            "node_id": "M-006",
+            "operator": "desirability"
+          },
+          {
+            "inputs": [
+              "M-001",
+              "M-002",
+              "M-003",
+              "M-004",
+              "M-005",
+              "M-006"
+            ],
+            "node_id": "ROOT",
+            "operator": "gated_weighted_sum"
+          }
+        ],
+        "root_node_id": "ROOT"
+      },
+      "primitive_bindings": [
+        "utf8_byte",
+        "unicode_codepoint",
+        "candidate_span",
+        "context_window",
+        "semantic_anchor"
+      ],
+      "profile": "gated_weighted_sum",
+      "selection_rule": "exclude every F(x)=0 candidate before maximizing Q(x)",
+      "soft_constraints": [
+        {
+          "id": "training_cost",
+          "kind": "soft",
+          "penalty_weight": "1",
+          "statement": "Prefer candidates with lower measured training cost."
+        }
+      ],
+      "status": "PROPOSAL_ONLY",
+      "validation": {
+        "external_validation_required": true,
+        "numeric_evaluation_status": "NOT_EVALUATED",
+        "structural_status": "PASS",
+        "theorem_status": "NOT_CLAIMED"
+      }
+    },
+    {
+      "candidate_hash_sha256": "1bb558469889b5c736ef86ef3a085e02f25facf2a027e8b376ef09dbdcead1ad",
+      "candidate_id": "CAND-4B5CBCCA05681C6A",
+      "derivation_steps": [
+        {
+          "operation": "bind_goal_domain_and_primitives",
+          "result": {
+            "domain": "reversible hierarchical tokenization",
+            "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+            "primitives": [
+              "utf8_byte",
+              "unicode_codepoint",
+              "candidate_span",
+              "context_window",
+              "semantic_anchor"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "operation": "normalize_measure_desirability",
+          "result": [
+            {
+              "desirability_expression": "frequency(x)",
+              "direction": "maximize",
+              "measure_id": "frequency",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "compression_gain(x)",
+              "direction": "maximize",
+              "measure_id": "compression_gain",
+              "normalized_weight": "0.2"
+            },
+            {
+              "desirability_expression": "boundary_stability(x)",
+              "direction": "maximize",
+              "measure_id": "boundary_stability",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "semantic_continuity(x)",
+              "direction": "maximize",
+              "measure_id": "semantic_continuity",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "(1-reconstruction_error(x))",
+              "direction": "minimize",
+              "measure_id": "reconstruction_error",
+              "normalized_weight": "0.333333333333"
+            },
+            {
+              "desirability_expression": "(1-ambiguity_cost(x))",
+              "direction": "minimize",
+              "measure_id": "ambiguity_cost",
+              "normalized_weight": "0.066666666667"
+            }
+          ],
+          "step": 2
+        },
+        {
+          "operation": "synthesize_operator_graph",
+          "result": {
+            "max_depth": 2,
+            "mode": "canonical_profile",
+            "nodes": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "node_id": "M-001",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "node_id": "M-002",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "node_id": "M-003",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "node_id": "M-004",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "node_id": "M-005",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "node_id": "M-006",
+                "operator": "desirability"
+              },
+              {
+                "inputs": [
+                  "M-001",
+                  "M-002",
+                  "M-003",
+                  "M-004",
+                  "M-005",
+                  "M-006"
+                ],
+                "node_id": "ROOT",
+                "operator": "lexicographic"
+              }
+            ],
+            "root_node_id": "ROOT"
+          },
+          "step": 3
+        },
+        {
+          "operation": "bind_constraints",
+          "result": {
+            "hard": [
+              "exact_decode",
+              "finite_vocabulary",
+              "deterministic_replay"
+            ],
+            "soft": [
+              "training_cost"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "operation": "emit_symbolic_candidate",
+          "result": "L(x) = <(1-reconstruction_error(x)), frequency(x), compression_gain(x), boundary_stability(x), semantic_continuity(x), (1-ambiguity_cost(x))>",
+          "step": 5
+        }
+      ],
+      "goal_binding": {
+        "domain": "reversible hierarchical tokenization",
+        "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage."
+      },
+      "hard_constraints": [
+        {
+          "id": "exact_decode",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Every encoded sequence reconstructs the original UTF-8 byte sequence exactly."
+        },
+        {
+          "id": "finite_vocabulary",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Vocabulary size remains within the declared training bound."
+        },
+        {
+          "id": "deterministic_replay",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Identical corpus and settings produce identical vocabulary lineage."
+        }
+      ],
+      "measure_terms": [
+        {
+          "desirability_expression": "frequency(x)",
+          "direction": "maximize",
+          "measure_id": "frequency",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "compression_gain(x)",
+          "direction": "maximize",
+          "measure_id": "compression_gain",
+          "normalized_weight": "0.2"
+        },
+        {
+          "desirability_expression": "boundary_stability(x)",
+          "direction": "maximize",
+          "measure_id": "boundary_stability",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "semantic_continuity(x)",
+          "direction": "maximize",
+          "measure_id": "semantic_continuity",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "(1-reconstruction_error(x))",
+          "direction": "minimize",
+          "measure_id": "reconstruction_error",
+          "normalized_weight": "0.333333333333"
+        },
+        {
+          "desirability_expression": "(1-ambiguity_cost(x))",
+          "direction": "minimize",
+          "measure_id": "ambiguity_cost",
+          "normalized_weight": "0.066666666667"
+        }
+      ],
+      "objective": "L(x) = <(1-reconstruction_error(x)), frequency(x), compression_gain(x), boundary_stability(x), semantic_continuity(x), (1-ambiguity_cost(x))>",
+      "operator_graph": {
+        "max_depth": 2,
+        "mode": "canonical_profile",
+        "nodes": [
+          {
+            "direction": "maximize",
+            "measure_id": "frequency",
+            "node_id": "M-001",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "compression_gain",
+            "node_id": "M-002",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "boundary_stability",
+            "node_id": "M-003",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "semantic_continuity",
+            "node_id": "M-004",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "reconstruction_error",
+            "node_id": "M-005",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "ambiguity_cost",
+            "node_id": "M-006",
+            "operator": "desirability"
+          },
+          {
+            "inputs": [
+              "M-001",
+              "M-002",
+              "M-003",
+              "M-004",
+              "M-005",
+              "M-006"
+            ],
+            "node_id": "ROOT",
+            "operator": "lexicographic"
+          }
+        ],
+        "root_node_id": "ROOT"
+      },
+      "primitive_bindings": [
+        "utf8_byte",
+        "unicode_codepoint",
+        "candidate_span",
+        "context_window",
+        "semantic_anchor"
+      ],
+      "profile": "lexicographic",
+      "selection_rule": "discard infeasible candidates, then maximize the lexicographic desirability tuple",
+      "soft_constraints": [
+        {
+          "id": "training_cost",
+          "kind": "soft",
+          "penalty_weight": "1",
+          "statement": "Prefer candidates with lower measured training cost."
+        }
+      ],
+      "status": "PROPOSAL_ONLY",
+      "validation": {
+        "external_validation_required": true,
+        "numeric_evaluation_status": "NOT_EVALUATED",
+        "structural_status": "PASS",
+        "theorem_status": "NOT_CLAIMED"
+      }
+    },
+    {
+      "candidate_hash_sha256": "b41b40e39c59fd8d3335f658ff74d40f32e4058872c644cceab0f1116926f2a7",
+      "candidate_id": "CAND-9EE87B0F7C25D034",
+      "derivation_steps": [
+        {
+          "operation": "bind_goal_domain_and_primitives",
+          "result": {
+            "domain": "reversible hierarchical tokenization",
+            "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+            "primitives": [
+              "utf8_byte",
+              "unicode_codepoint",
+              "candidate_span",
+              "context_window",
+              "semantic_anchor"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "operation": "normalize_measure_desirability",
+          "result": [
+            {
+              "desirability_expression": "frequency(x)",
+              "direction": "maximize",
+              "measure_id": "frequency",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "compression_gain(x)",
+              "direction": "maximize",
+              "measure_id": "compression_gain",
+              "normalized_weight": "0.2"
+            },
+            {
+              "desirability_expression": "boundary_stability(x)",
+              "direction": "maximize",
+              "measure_id": "boundary_stability",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "semantic_continuity(x)",
+              "direction": "maximize",
+              "measure_id": "semantic_continuity",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "(1-reconstruction_error(x))",
+              "direction": "minimize",
+              "measure_id": "reconstruction_error",
+              "normalized_weight": "0.333333333333"
+            },
+            {
+              "desirability_expression": "(1-ambiguity_cost(x))",
+              "direction": "minimize",
+              "measure_id": "ambiguity_cost",
+              "normalized_weight": "0.066666666667"
+            }
+          ],
+          "step": 2
+        },
+        {
+          "operation": "synthesize_operator_graph",
+          "result": {
+            "max_depth": 2,
+            "mode": "canonical_profile",
+            "nodes": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "node_id": "M-001",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "node_id": "M-002",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "node_id": "M-003",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "node_id": "M-004",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "node_id": "M-005",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "node_id": "M-006",
+                "operator": "desirability"
+              },
+              {
+                "inputs": [
+                  "M-001",
+                  "M-002",
+                  "M-003",
+                  "M-004",
+                  "M-005",
+                  "M-006"
+                ],
+                "node_id": "ROOT",
+                "operator": "pareto"
+              }
+            ],
+            "root_node_id": "ROOT"
+          },
+          "step": 3
+        },
+        {
+          "operation": "bind_constraints",
+          "result": {
+            "hard": [
+              "exact_decode",
+              "finite_vocabulary",
+              "deterministic_replay"
+            ],
+            "soft": [
+              "training_cost"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "operation": "emit_symbolic_candidate",
+          "result": "P(x) = <frequency(x), compression_gain(x), boundary_stability(x), semantic_continuity(x), (1-reconstruction_error(x)), (1-ambiguity_cost(x))>",
+          "step": 5
+        }
+      ],
+      "goal_binding": {
+        "domain": "reversible hierarchical tokenization",
+        "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage."
+      },
+      "hard_constraints": [
+        {
+          "id": "exact_decode",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Every encoded sequence reconstructs the original UTF-8 byte sequence exactly."
+        },
+        {
+          "id": "finite_vocabulary",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Vocabulary size remains within the declared training bound."
+        },
+        {
+          "id": "deterministic_replay",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Identical corpus and settings produce identical vocabulary lineage."
+        }
+      ],
+      "measure_terms": [
+        {
+          "desirability_expression": "frequency(x)",
+          "direction": "maximize",
+          "measure_id": "frequency",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "compression_gain(x)",
+          "direction": "maximize",
+          "measure_id": "compression_gain",
+          "normalized_weight": "0.2"
+        },
+        {
+          "desirability_expression": "boundary_stability(x)",
+          "direction": "maximize",
+          "measure_id": "boundary_stability",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "semantic_continuity(x)",
+          "direction": "maximize",
+          "measure_id": "semantic_continuity",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "(1-reconstruction_error(x))",
+          "direction": "minimize",
+          "measure_id": "reconstruction_error",
+          "normalized_weight": "0.333333333333"
+        },
+        {
+          "desirability_expression": "(1-ambiguity_cost(x))",
+          "direction": "minimize",
+          "measure_id": "ambiguity_cost",
+          "normalized_weight": "0.066666666667"
+        }
+      ],
+      "objective": "P(x) = <frequency(x), compression_gain(x), boundary_stability(x), semantic_continuity(x), (1-reconstruction_error(x)), (1-ambiguity_cost(x))>",
+      "operator_graph": {
+        "max_depth": 2,
+        "mode": "canonical_profile",
+        "nodes": [
+          {
+            "direction": "maximize",
+            "measure_id": "frequency",
+            "node_id": "M-001",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "compression_gain",
+            "node_id": "M-002",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "boundary_stability",
+            "node_id": "M-003",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "semantic_continuity",
+            "node_id": "M-004",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "reconstruction_error",
+            "node_id": "M-005",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "ambiguity_cost",
+            "node_id": "M-006",
+            "operator": "desirability"
+          },
+          {
+            "inputs": [
+              "M-001",
+              "M-002",
+              "M-003",
+              "M-004",
+              "M-005",
+              "M-006"
+            ],
+            "node_id": "ROOT",
+            "operator": "pareto"
+          }
+        ],
+        "root_node_id": "ROOT"
+      },
+      "primitive_bindings": [
+        "utf8_byte",
+        "unicode_codepoint",
+        "candidate_span",
+        "context_window",
+        "semantic_anchor"
+      ],
+      "profile": "pareto",
+      "selection_rule": "discard infeasible candidates, retain non-dominated candidates, then apply declared priorities",
+      "soft_constraints": [
+        {
+          "id": "training_cost",
+          "kind": "soft",
+          "penalty_weight": "1",
+          "statement": "Prefer candidates with lower measured training cost."
+        }
+      ],
+      "status": "PROPOSAL_ONLY",
+      "validation": {
+        "external_validation_required": true,
+        "numeric_evaluation_status": "NOT_EVALUATED",
+        "structural_status": "PASS",
+        "theorem_status": "NOT_CLAIMED"
+      }
+    },
+    {
+      "candidate_hash_sha256": "740a9a17ed55a998ef42b27e93fca60a15ea12e96dd3aeb6bfea1fca4d3ff37b",
+      "candidate_id": "CAND-02CECE56ECD2C048",
+      "derivation_steps": [
+        {
+          "operation": "bind_goal_domain_and_primitives",
+          "result": {
+            "domain": "reversible hierarchical tokenization",
+            "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+            "primitives": [
+              "utf8_byte",
+              "unicode_codepoint",
+              "candidate_span",
+              "context_window",
+              "semantic_anchor"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "operation": "normalize_measure_desirability",
+          "result": [
+            {
+              "desirability_expression": "frequency(x)",
+              "direction": "maximize",
+              "measure_id": "frequency",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "compression_gain(x)",
+              "direction": "maximize",
+              "measure_id": "compression_gain",
+              "normalized_weight": "0.2"
+            },
+            {
+              "desirability_expression": "boundary_stability(x)",
+              "direction": "maximize",
+              "measure_id": "boundary_stability",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "semantic_continuity(x)",
+              "direction": "maximize",
+              "measure_id": "semantic_continuity",
+              "normalized_weight": "0.133333333333"
+            },
+            {
+              "desirability_expression": "(1-reconstruction_error(x))",
+              "direction": "minimize",
+              "measure_id": "reconstruction_error",
+              "normalized_weight": "0.333333333333"
+            },
+            {
+              "desirability_expression": "(1-ambiguity_cost(x))",
+              "direction": "minimize",
+              "measure_id": "ambiguity_cost",
+              "normalized_weight": "0.066666666667"
+            }
+          ],
+          "step": 2
+        },
+        {
+          "operation": "synthesize_operator_graph",
+          "result": {
+            "max_depth": 2,
+            "mode": "canonical_profile",
+            "nodes": [
+              {
+                "direction": "maximize",
+                "measure_id": "frequency",
+                "node_id": "M-001",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "compression_gain",
+                "node_id": "M-002",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "boundary_stability",
+                "node_id": "M-003",
+                "operator": "desirability"
+              },
+              {
+                "direction": "maximize",
+                "measure_id": "semantic_continuity",
+                "node_id": "M-004",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "reconstruction_error",
+                "node_id": "M-005",
+                "operator": "desirability"
+              },
+              {
+                "direction": "minimize",
+                "measure_id": "ambiguity_cost",
+                "node_id": "M-006",
+                "operator": "desirability"
+              },
+              {
+                "inputs": [
+                  "M-001",
+                  "M-002",
+                  "M-003",
+                  "M-004",
+                  "M-005",
+                  "M-006"
+                ],
+                "node_id": "ROOT",
+                "operator": "robust_floor"
+              }
+            ],
+            "root_node_id": "ROOT"
+          },
+          "step": 3
+        },
+        {
+          "operation": "bind_constraints",
+          "result": {
+            "hard": [
+              "exact_decode",
+              "finite_vocabulary",
+              "deterministic_replay"
+            ],
+            "soft": [
+              "training_cost"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "operation": "emit_symbolic_candidate",
+          "result": "R(x) = min(frequency(x), compression_gain(x), boundary_stability(x), semantic_continuity(x), (1-reconstruction_error(x)), (1-ambiguity_cost(x))) - (1*violation_training_cost(x))",
+          "step": 5
+        }
+      ],
+      "goal_binding": {
+        "domain": "reversible hierarchical tokenization",
+        "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage."
+      },
+      "hard_constraints": [
+        {
+          "id": "exact_decode",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Every encoded sequence reconstructs the original UTF-8 byte sequence exactly."
+        },
+        {
+          "id": "finite_vocabulary",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Vocabulary size remains within the declared training bound."
+        },
+        {
+          "id": "deterministic_replay",
+          "kind": "hard",
+          "penalty_weight": "1",
+          "statement": "Identical corpus and settings produce identical vocabulary lineage."
+        }
+      ],
+      "measure_terms": [
+        {
+          "desirability_expression": "frequency(x)",
+          "direction": "maximize",
+          "measure_id": "frequency",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "compression_gain(x)",
+          "direction": "maximize",
+          "measure_id": "compression_gain",
+          "normalized_weight": "0.2"
+        },
+        {
+          "desirability_expression": "boundary_stability(x)",
+          "direction": "maximize",
+          "measure_id": "boundary_stability",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "semantic_continuity(x)",
+          "direction": "maximize",
+          "measure_id": "semantic_continuity",
+          "normalized_weight": "0.133333333333"
+        },
+        {
+          "desirability_expression": "(1-reconstruction_error(x))",
+          "direction": "minimize",
+          "measure_id": "reconstruction_error",
+          "normalized_weight": "0.333333333333"
+        },
+        {
+          "desirability_expression": "(1-ambiguity_cost(x))",
+          "direction": "minimize",
+          "measure_id": "ambiguity_cost",
+          "normalized_weight": "0.066666666667"
+        }
+      ],
+      "objective": "R(x) = min(frequency(x), compression_gain(x), boundary_stability(x), semantic_continuity(x), (1-reconstruction_error(x)), (1-ambiguity_cost(x))) - (1*violation_training_cost(x))",
+      "operator_graph": {
+        "max_depth": 2,
+        "mode": "canonical_profile",
+        "nodes": [
+          {
+            "direction": "maximize",
+            "measure_id": "frequency",
+            "node_id": "M-001",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "compression_gain",
+            "node_id": "M-002",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "boundary_stability",
+            "node_id": "M-003",
+            "operator": "desirability"
+          },
+          {
+            "direction": "maximize",
+            "measure_id": "semantic_continuity",
+            "node_id": "M-004",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "reconstruction_error",
+            "node_id": "M-005",
+            "operator": "desirability"
+          },
+          {
+            "direction": "minimize",
+            "measure_id": "ambiguity_cost",
+            "node_id": "M-006",
+            "operator": "desirability"
+          },
+          {
+            "inputs": [
+              "M-001",
+              "M-002",
+              "M-003",
+              "M-004",
+              "M-005",
+              "M-006"
+            ],
+            "node_id": "ROOT",
+            "operator": "robust_floor"
+          }
+        ],
+        "root_node_id": "ROOT"
+      },
+      "primitive_bindings": [
+        "utf8_byte",
+        "unicode_codepoint",
+        "candidate_span",
+        "context_window",
+        "semantic_anchor"
+      ],
+      "profile": "robust_floor",
+      "selection_rule": "discard infeasible candidates, then maximize R(x)",
+      "soft_constraints": [
+        {
+          "id": "training_cost",
+          "kind": "soft",
+          "penalty_weight": "1",
+          "statement": "Prefer candidates with lower measured training cost."
+        }
+      ],
+      "status": "PROPOSAL_ONLY",
+      "validation": {
+        "external_validation_required": true,
+        "numeric_evaluation_status": "NOT_EVALUATED",
+        "structural_status": "PASS",
+        "theorem_status": "NOT_CLAIMED"
+      }
+    }
+  ],
+  "domain": "reversible hierarchical tokenization",
+  "engine_id": "supermath_construction_engine",
+  "engine_version": "0.2.1",
+  "format": "supermath-candidate-set/v1",
+  "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+  "governance": {
+    "claim_boundary": "Candidates are deterministic symbolic proposals; correctness and domain fitness require external evidence.",
+    "external_execution": false,
+    "protected_action_executed": false,
+    "status": "PROPOSAL_ONLY"
+  },
+  "problem_hash_sha256": "0de752c87fd71ca81981f1bbe10d4e96436e9314ebb81b89882217a6a977dedb",
+  "problem_id": "STSF-TOKENIZER-MATH-001",
+  "replay": {
+    "canonical_input_sha256": "0de752c87fd71ca81981f1bbe10d4e96436e9314ebb81b89882217a6a977dedb",
+    "deterministic": true,
+    "profile_order": [
+      "weighted_sum",
+      "gated_weighted_sum",
+      "lexicographic",
+      "pareto",
+      "robust_floor"
+    ]
+  }
+}

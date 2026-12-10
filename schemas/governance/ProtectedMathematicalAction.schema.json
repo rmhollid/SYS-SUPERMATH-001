@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProtectedMathematicalActionRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "standard_id",
+    "standard_version",
+    "action_type",
+    "actor_scope",
+    "target_scope",
+    "claim_state_before",
+    "claim_state_after_requested",
+    "verifier_profile_required",
+    "evidence_refs",
+    "decision",
+    "failure_records",
+    "audit"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "standard_id": {
+      "const": "STD-MATH-GOV-001"
+    },
+    "standard_version": {
+      "type": "string",
+      "pattern": "^0\\.1\\.0$"
+    },
+    "action_type": {
+      "type": "string",
+      "enum": [
+        "PROMOTE_TO_VALIDATED",
+        "PROMOTE_TO_THEOREM",
+        "MUTATE_BOUNDARY_STATE",
+        "AUTHORIZE_TRAVERSAL",
+        "AUTHORIZE_HEURISTIC_WEIGHT",
+        "AUTHORIZE_EXTERNAL_CLAIM",
+        "QUARANTINE_PATTERN",
+        "ENTER_PROOF_SAFE_HOLD",
+        "RELEASE_PROOF_SAFE_HOLD"
+      ]
+    },
+    "actor_scope": {
+      "type": "string",
+      "enum": [
+        "VERIFIER",
+        "HEURISTIC_LAYER",
+        "STAIRCASE_LAYER",
+        "DECODE_LAYER",
+        "BOUNDARY_LAYER",
+        "CTI_LAYER",
+        "EXTERNAL_PROOF_SOURCE",
+        "GOVERNOR"
+      ]
+    },
+    "target_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim_state_before": {
+      "type": "string",
+      "enum": [
+        "RAW_INPUT",
+        "TRANSFORMED",
+        "STRUCTURE_OBSERVED",
+        "CANDIDATE_PATTERN",
+        "BOUNDARY_UNRESOLVED",
+        "VALIDATION_PENDING",
+        "VALIDATED_COMPUTATION",
+        "REJECTED",
+        "FALSE_DISCOVERY",
+        "EXTERNAL_PROOF_REQUIRED",
+        "THEOREM_ACCEPTED"
+      ]
+    },
+    "claim_state_after_requested": {
+      "type": "string",
+      "enum": [
+        "RAW_INPUT",
+        "TRANSFORMED",
+        "STRUCTURE_OBSERVED",
+        "CANDIDATE_PATTERN",
+        "BOUNDARY_UNRESOLVED",
+        "VALIDATION_PENDING",
+        "VALIDATED_COMPUTATION",
+        "REJECTED",
+        "FALSE_DISCOVERY",
+        "EXTERNAL_PROOF_REQUIRED",
+        "THEOREM_ACCEPTED"
+      ]
+    },
+    "verifier_profile_required": {
+      "type": "string",
+      "enum": [
+        "VERIFIER_PRIMALITY_DETERMINISTIC",
+        "VERIFIER_ARITHMETIC_IDENTITY",
+        "VERIFIER_STATISTICAL_BASELINE",
+        "VERIFIER_REPLAYABILITY",
+        "VERIFIER_CTI_CONTRADICTION",
+        "VERIFIER_EXTERNAL_PROOF",
+        "NONE"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "APPROVE",
+        "APPROVE_WITH_CONSTRAINTS",
+        "DENY",
+        "QUARANTINE",
+        "PROOF_SAFE_HOLD",
+        "REQUIRE_VALIDATION",
+        "REQUIRE_EXTERNAL_PROOF",
+        "REQUIRE_REPLAY"
+      ]
+    },
+    "failure_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "failure_code",
+          "blocking_status"
+        ],
+        "properties": {
+          "failure_code": {
+            "type": "string"
+          },
+          "blocking_status": {
+            "type": "string",
+            "enum": [
+              "BLOCKING",
+              "NON_BLOCKING"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "audit": {
+      "type": "object",
+      "required": [
+        "audit_hash_sha256",
+        "decision_token_required"
+      ],
+      "properties": {
+        "audit_hash_sha256": {
+          "type": "string"
+        },
+        "decision_token_required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

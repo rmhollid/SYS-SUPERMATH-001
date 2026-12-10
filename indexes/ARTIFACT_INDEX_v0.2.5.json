@@ -1,0 +1,22 @@
+{
+  "added_or_updated_artifacts": [
+    {
+      "path": "validation/continuity/SemanticGovernanceTransitionTable_v0.1.0.json",
+      "sha256": "ad9c93cb256e2003c4fb2c488ff643a6e960832061c6aa97bb1a95faea1cb34c"
+    },
+    {
+      "path": "schemas/continuity/SemanticGovernanceTransitionTable.schema.json",
+      "sha256": "cc0ecd93cbb00125a3a317815be6270b5151d77478bba63acd27e238d0b5be94"
+    },
+    {
+      "path": "reports/cti/SEMANTIC_CONTINUITY_ITEM_STATUS_REGISTER_v0.2.5.json",
+      "sha256": "c26ccdece2dfe9bba6daa242367b18ea4d08d94fe6e8d180c12c21348e7ccf31"
+    },
+    {
+      "path": "reports/cti/SEMANTIC_CONTINUITY_ITEM_STATUS_REGISTER_v0.2.5.txt",
+      "sha256": "5e70c3b388522a584912245952d1dc211a546a1734530058001e97d2b888e147"
+    }
+  ],
+  "index_id": "ARTIFACT-INDEX-STD-SUPERMATH-001-v0.2.5",
+  "package_version": "0.2.5"
+}

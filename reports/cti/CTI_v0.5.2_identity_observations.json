@@ -1,0 +1,32 @@
+{
+  "active_entrypoint_map": "indexes/RUNTIME_ENTRYPOINT_MAP_v0.5.1.json",
+  "active_mismatches": [
+    {
+      "filename_version": "0.1.4",
+      "metadata_version": "0.1.3",
+      "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.4.txt",
+      "sha256": "e781de879343cae8cd4ae26f3520ff84619f3f6a906b7dc39e4a93f19c5d329f"
+    },
+    {
+      "filename_version": "0.2.2",
+      "metadata_version": "0.2.1",
+      "path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.2.2.txt",
+      "sha256": "f0b8835b61a8fef7deaf08492424fe5ad18074f8bc95a8a5bc5be7d318c16033"
+    },
+    {
+      "filename_version": "0.1.3",
+      "metadata_version": "0.1.2",
+      "path": "spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.3.txt",
+      "sha256": "bf93f51c6d348d61db1cb5882d677cc4aaa595556c76ff08df185e7b93e9cf79"
+    },
+    {
+      "filename_version": "0.1.3",
+      "metadata_version": "0.1.2",
+      "path": "spec/runtime/SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_v0.1.3.txt",
+      "sha256": "fa11c29a72657357ca574dfccdc8c8e6342870f5b4339c4fa3cf99684baf3067"
+    }
+  ],
+  "baseline_sha256": "7861dd0ca16b0575d0460bac1cb5c75ecd14b3cd7853f29b00373727a2ef9177",
+  "repair_scope": "new corrected successor documents; retain original files; bind active authority and unchanged runtime versions separately; add identity regression check",
+  "stale_main_reference": "indexes/RUNTIME_ENTRYPOINT_MAP_v0.5.0.json"
+}

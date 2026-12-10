@@ -1,0 +1,20 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.3.7
+DATE: 2026-07-23
+STATUS: BOUNDED_DEFECT_REPAIR
+
+REPAIRED
+- JSON Schema minProperties, maxProperties, and oneOf enforcement.
+- AI-hook schema, governance validator, and hook decision alignment.
+- Numeric normalized construction weights and penalties.
+- Global hard-feasibility filtering for all tokenizer profiles.
+- Typed corpus boundary identities that cannot collide with literal bytes.
+- Mutually exclusive public runtime modes and orphan-modifier rejection.
+- Enforced public CLI subprocess timeout.
+- Operation-discriminated batch task schema.
+- Canonical synthesized-expression deduplication and capacity rejection.
+- Independent negative differential CI coverage.
+- Current source identity strings.
+
+BOUNDARY
+Outputs remain proposal-only and corpus-bound. No theorem, production promotion, external execution, CTI authority, or mutation authority is claimed.

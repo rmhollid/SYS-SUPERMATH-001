@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_TOKENIZER_MATH_COMPILER_STANDARD"
+CATEGORY: "STSF_PROGRAM_STANDARD"
+IDENTIFIER: "PRG-SUPERMATH-TOKENIZER-MATH-001"
+VERSION: "0.1.2"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Governs deterministic compilation of canonical mathematical candidates into complete reversible tokenizer blueprints.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, execution, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+TOKENIZER REQUEST -> CANDIDATE SET -> BLUEPRINTS -> INVARIANTS -> REPLAY.
+
+# 5. ARCHITECTURE
+The runtime is prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.2.py and depends on construction engine v0.2.1.
+
+# 6. INTERFACE_DEFINITIONS
+CLI accepts --request, --validate-only, --self-test, --root, and --out.
+
+# 7. DATA_MODELS
+TokenizerMathRequest and TokenizerMathBlueprintSet are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+Each blueprint defines byte coverage, bounded spans, feasibility exclusion, profile semantics, recursive anchors, IDs, ranked-backpointer segmentation, exact decode, and append-retire evolution.
+
+# 9. DEPENDENCIES
+PRG-SUPERMATH-CONSTRUCTION-001 v0.2.1 and STD-MATH-SEMANTIC-CONTINUITY-001 v0.1.1.
+
+# 10. CONSTRAINTS
+Exactly five canonical profiles are required for comparative tokenizer compilation; training is not executed.
+
+# 11. FAILURE_MODES
+ERR_TOKENIZER_MATH_INPUT, ERR_TOKENIZER_PROFILE, ERR_TOKENIZER_LINEAGE, ERR_TOKENIZER_REPLAY.
+
+# 12. SECURITY_CONSIDERATIONS
+All inputs are bounded data and imported modules are package-owned.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation, schema validation, self-test, and five-blueprint replay pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep domain compilation separate from generic mathematical construction.
+
+# 15. VERSIONING_POLICY
+Version 0.1.2 supersedes 0.1.1 by binding construction engine v0.2.1 and ranked-backpointer complexity.

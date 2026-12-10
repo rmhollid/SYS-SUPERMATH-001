@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.7
+DATE: 2026-12-09
+STATUS: REVIEW
+ADD bounded local sequential JSON-lines interface; KEEP all mathematical engines, authority and historical files.

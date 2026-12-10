@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "DECODE_EVIDENCE_BOUNDARY_STANDARD"
+CATEGORY: "STSF_VALIDATION_STANDARD"
+IDENTIFIER: "STD-DECODE-001"
+VERSION: "0.9.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines the boundary between direct reconstruction, interpretation, and unsupported semantic claims.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+SOURCE -> DECLARED_TRANSFORM -> RECONSTRUCTION -> BYTE_COMPARISON -> EVIDENCE_RECORD.
+
+# 5. ARCHITECTURE
+Decode validation is separate from semantic interpretation and theorem status.
+
+# 6. INTERFACE_DEFINITIONS
+The interface accepts source bytes, encoded representation, declared decoder, and produces exact reconstruction evidence.
+
+# 7. DATA_MODELS
+Source hash, decoded hash, byte equality, failure offset, and claim boundary are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+Exact decode passes iff reconstructed bytes equal source bytes at every position and length.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23.
+
+# 10. CONSTRAINTS
+Exact reconstruction MUST NOT be presented as semantic truth or model quality.
+
+# 11. FAILURE_MODES
+ERR_DECODE_LENGTH, ERR_DECODE_BYTE, ERR_DECODE_UNKNOWN_TOKEN, ERR_DECODE_REPLAY.
+
+# 12. SECURITY_CONSIDERATIONS
+Decoder inputs remain bounded data; no generated expression is executed.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and positive/negative exact-decode vectors pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Report the first mismatch and both hashes. Preserve source ordering.
+
+# 15. VERSIONING_POLICY
+Version 0.9.1 supersedes 0.9.0 with current STSF binding and explicit evidence separation.

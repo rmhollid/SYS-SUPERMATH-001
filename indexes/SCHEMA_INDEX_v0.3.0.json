@@ -1,0 +1,21 @@
+{
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.0",
+  "schema_count": 14,
+  "schemas": [
+    "schemas/PrimeBoundaryRecord.schema.json",
+    "schemas/StaircaseProfileRecord.schema.json",
+    "schemas/batch/BatchJobGovernance.schema.json",
+    "schemas/continuity/InvariantAnchorRecord.schema.json",
+    "schemas/continuity/SemanticContinuityTrace.schema.json",
+    "schemas/continuity/SemanticGovernanceTransitionTable.schema.json",
+    "schemas/cti/CTIIssueSolutionRecord.schema.json",
+    "schemas/governance/ProtectedMathematicalAction.schema.json",
+    "schemas/hooks/AIHookRequest.schema.json",
+    "schemas/interfaces/SupermathBatchJob.schema.json",
+    "schemas/interfaces/SupermathOperationalSurface.schema.json",
+    "schemas/language/MathSemanticEnvelope.schema.json",
+    "schemas/primitives/GeneratorFlowPrimitiveRecord.schema.json",
+    "schemas/root/PrimeBoundaryConstructionRecord.schema.json"
+  ]
+}

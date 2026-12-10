@@ -1,0 +1,248 @@
+{
+  "audit_hash_sha256": "07a32000e460c1a566504b472f454f3578f6fcd8277d7092ed71c397848b8e77",
+  "check_count": 16,
+  "checks": [
+    {
+      "check_id": "CI-REQUIRED-CURRENT-ARTIFACTS",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-JSON-PARSE",
+      "count": 231,
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-PYTHON-COMPILE",
+      "count": 74,
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-NO-CACHE",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ACTIVE-STSF-VALIDATION",
+      "documents": [
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/STD-SUPERMATH-001_v0.3.7.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/authorities/STD-CPOG-001_v0.1.9.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/authorities/STD-BRA-001_v2.9.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/authorities/STD-DECODE-001_v0.9.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/governance/STD-MATH-GOV-001_v0.1.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.4.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/language/STD-MATHLANG-001_v0.1.1.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.2.2.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.3.txt",
+          "status": "PASS"
+        },
+        {
+          "classification": [
+            "VALID",
+            "COMPLIANT",
+            "EXACT_VERSION"
+          ],
+          "path": "spec/runtime/SUPERMATH_TOKENIZER_CORPUS_EVALUATOR_v0.1.3.txt",
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "audit_hashes": {
+        "batch": "b298889c842afc26213d17bfb391e49c3039b96ec435be04033693a1d3b05b12",
+        "compiler": "83e63d325d7786f978746183f75ef375f3b358e660b1a66a8886a8d100cf51a1",
+        "construction": "bd4e1d494bb1ea50a349084749ae61a3f526567a2adce7a8816b4b03d763a7cf",
+        "evaluator": "2062b2478fb52829ba3596b934f8863839d004658e37be48841565e7a2bab5c7",
+        "governance": "41c422628356637d14283b233abd2bc2979f98bce48367f225bf8e6f8d5f457d",
+        "hook": "df7252d0d4be4e2084aac57f3387fd46adce0edc3b268b0ff79a02b88e2ee2a7",
+        "runtime": "58cc7a280487d3bc21f1e20959a284d4b8470b14e16a879aeaaf9821c97ec7f7",
+        "schemas": null
+      },
+      "check_id": "CI-CURRENT-NATIVE-SELF-TESTS",
+      "status": "PASS",
+      "statuses": {
+        "batch": "PASS",
+        "compiler": "PASS",
+        "construction": "PASS",
+        "evaluator": "PASS",
+        "governance": "PASS",
+        "hook": "PASS",
+        "runtime": "PASS",
+        "schemas": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-ENTRYPOINT-MAP-NO-SELF-REFERENCE",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ARTIFACT-INDEX",
+      "expected": 440,
+      "observed": 440,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-PAYLOAD",
+      "expected": 436,
+      "listed": 436,
+      "mismatches": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-OBJECT",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-FILE-HASH-LIST",
+      "entries": 436,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CURRENT-IDENTITY",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CTI-FULL-EVIDENCE",
+      "run_count": 5,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-BATCH-CONTRACT",
+      "status": "PASS"
+    },
+    {
+      "actual_hashes": [
+        "1f517783fd5ca699776187a5d31c4788757d5c0d0f75e2ddaf7e48927d579561",
+        "a4f7ad200ecf82648bbfb150c9ea0bc9d2c96b4575eff06f1e245f90b10800b5",
+        "33d3dbd2e915cca6dace312c567fe2192b5f5becf36288515b507eac348a8c51"
+      ],
+      "check_id": "CI-CANONICAL-REPLAY",
+      "expected_hashes": [
+        "1f517783fd5ca699776187a5d31c4788757d5c0d0f75e2ddaf7e48927d579561",
+        "a4f7ad200ecf82648bbfb150c9ea0bc9d2c96b4575eff06f1e245f90b10800b5",
+        "33d3dbd2e915cca6dace312c567fe2192b5f5becf36288515b507eac348a8c51"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_count": 12,
+      "check_id": "CI-NEGATIVE-DIFFERENTIAL",
+      "failed": [],
+      "status": "PASS"
+    }
+  ],
+  "ci_status": "PASS",
+  "claim_boundary": "Fresh-extraction structural, runtime, replay, and defect-regression verification only.",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.7",
+  "runner_id": "supermath_ci_runner",
+  "runner_version": "0.3.7"
+}

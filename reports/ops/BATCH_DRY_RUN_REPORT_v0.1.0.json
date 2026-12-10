@@ -1,0 +1,11 @@
+{
+  "audit_hash_sha256": "1a396b2ea0f6d00a52e2589f40a8edeeb4a8951038b55e0528f8decc249e621e",
+  "dry_run": true,
+  "execution_permitted": false,
+  "failure_records": [],
+  "job_id": "SUPERmath-BATCH-SAMPLE-001",
+  "runner_id": "supermath_batch_runner_stub",
+  "runner_version": "0.1.0",
+  "task_count": 2,
+  "validation_status": "PASS"
+}

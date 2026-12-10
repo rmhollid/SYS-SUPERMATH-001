@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "AI_BATCH_GOVERNANCE_PROFILE"
+CATEGORY: "STSF_GOVERNANCE_PROFILE"
+IDENTIFIER: "AI-BATCH-GOVERNANCE-PROFILE"
+VERSION: "0.1.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines bounded proposal-only batch admission for Supermath runtime tasks.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+BATCH_JOB -> CLOSED_TASK_VALIDATION -> RISK_CLASS -> DRY_RUN_OR_REJECTION -> AUDIT.
+
+# 5. ARCHITECTURE
+The batch runner routes only declared local proposal/validation operations and performs no external action.
+
+# 6. INTERFACE_DEFINITIONS
+Input is a closed batch job with finite tasks; output is a deterministic batch report.
+
+# 7. DATA_MODELS
+Job identifier, task operations, bounds, authority scope, results, and audit hash are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+Tasks are processed in listed order under fixed maximum item and runtime bounds; protected operations fail closed.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23 and STD-MATH-GOV-001 v0.1.1.
+
+# 10. CONSTRAINTS
+No network, repository mutation, production promotion, or external execution is permitted.
+
+# 11. FAILURE_MODES
+ERR_BATCH_SCHEMA, ERR_BATCH_BOUND, ERR_BATCH_OPERATION, ERR_BATCH_AUTHORITY.
+
+# 12. SECURITY_CONSIDERATIONS
+Caller strings remain data and are never executed.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and batch self-tests pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep operations allowlisted and report each rejection.
+
+# 15. VERSIONING_POLICY
+Version 0.1.1 supersedes 0.1.0 by binding current governance and strict task admission.

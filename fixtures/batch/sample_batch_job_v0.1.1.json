@@ -1,0 +1,14 @@
+{
+  "job_id": "SCHEMA-BATCH-001",
+  "job_version": "1",
+  "tasks": [
+    {
+      "external_execution": false,
+      "model_training_execution": false,
+      "operation": "dry_run",
+      "production_promotion": false,
+      "protected_action": false,
+      "task_id": "T1"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+# 1. DOCUMENT_METADATA
+NAME: "GENERATOR_FLOW_PRIMITIVE"
+CATEGORY: "SUPERMATH_PRIMITIVE"
+IDENTIFIER: "GENERATOR_FLOW_PRIMITIVE"
+VERSION: "0.1.0"
+STATUS: "DRAFT_INCLUDED"
+AUTHOR: "Robert Michael Holliday"
+PUBLISHER: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-23"
+COMPATIBILITY: "STD-SUPERMATH-001>=0.2.8; STSF==7.8.17"
+
+# 2. PURPOSE_SCOPE
+Defines a bounded SuperMath primitive for local-to-global state evolution using a generator-flow operator. The primitive gives a governed record shape for estimating a next state from a state vector, a bounded generator, and a bounded step. It does not certify exact physical, semantic, cognitive, or global-system evolution unless exact evaluation and all required validations are explicitly declared and passed.
+
+# 3. DEFINITIONS
+State Vector: The declared finite-dimensional vector s to be advanced by the primitive.
+Generator: The bounded local update rule G represented as a matrix, bounded linear operator, or validated finite-dimensional operator surrogate.
+Bounded Step: The declared step Delta t with finite numeric value, unit or semantic clock binding, and maximum allowed magnitude.
+Flow Operator: The operator exp(G Delta t) used to map the current state estimate into the next state estimate.
+Approximation Order: The declared computational order or method used to approximate the exponential action when exact evaluation is not used.
+Semantic Drift: The measured change between semantic projections of s and s_next under a declared metric.
+Replay Record: The emitted audit record containing inputs, method, bounds, drift, output reference, and validation status.
+
+# 4. SYSTEM_OVERVIEW
+GENERATOR_FLOW_PRIMITIVE converts a local bounded generator into a bounded flow estimate. The primitive accepts s, G, and Delta t, constructs or approximates exp(G Delta t), applies the operator to s, measures drift, validates bounds, and emits a replay record.
+
+# 5. ARCHITECTURE
+The primitive has six stages: input declaration, boundedness validation, flow-operator construction, next-state estimation, semantic-drift measurement, and replay emission. Each stage must produce status evidence before the next stage may be accepted as governed output.
+
+# 6. INTERFACE_DEFINITIONS
+INPUTS: state_vector s; generator G; bounded_step Delta t; approximation_method; approximation_order; norm_family; semantic_drift_metric; replay_context.
+OUTPUTS: next_state_estimate s_next; boundedness_status; approximation_status; semantic_drift_value; replay_record_id; validation_status.
+REJECT CONDITIONS: missing approximation order; unbounded G; unbounded Delta t; missing drift metric; absent replay record; unsupported generator representation; undeclared exactness claim.
+
+# 7. DATA_MODELS
+A GeneratorFlowPrimitiveRecord must contain primitive_id, version, input_state_ref or inline state vector, generator_ref or inline generator, step_value, step_bound, approximation_method, approximation_order, generator_bound, operator_bound_estimate, semantic_drift_metric, semantic_drift_value, validation_status, replay_record_id, and audit_hash_sha256.
+
+# 8. ALGORITHMIC_FORMALISM
+Given state vector s, bounded generator G, and bounded step Delta t, the primitive models local-to-global state evolution as s_next approximately equals exp(G Delta t)s. Exact equality is forbidden unless exact exponential action is declared and validated. Approximation methods may include truncated Taylor expansion, scaling-and-squaring, Krylov action, Padé approximation, or another declared bounded method. The approximation remainder or error bound must be recorded when available. Boundedness must cover G, Delta t, and the resulting operator estimate. Semantic drift must be measured after computing s_next and before accepting the output.
+
+# 9. DEPENDENCIES
+Depends on STD-SUPERMATH-001 for package governance, STSF for document structure, CTI for issue scoring and inclusion audit, and the package semantic-continuity layer for drift measurement records. Mathematical interpretation uses standard operator-exponential semantics but does not import theorem certification by reference.
+
+# 10. CONSTRAINTS
+G must be bounded under the declared norm or accepted finite-dimensional representation. Delta t must be finite and must not exceed the declared step bound. The approximation order must be explicit. The semantic drift metric must be explicit. Replay emission is mandatory. This primitive must not be used as an unbounded global solver, proof engine, or physics certification engine.
+
+# 11. FAILURE_MODES
+Failure modes include unbounded generator, invalid step, dimension mismatch, unsupported generator representation, missing approximation order, approximation error above threshold, semantic drift above threshold, absent replay record, and exactness claim without exact validation.
+
+# 12. SECURITY_CONSIDERATIONS
+The primitive is governance-sensitive because local generator rules can alter downstream system state. Runtime use must be fail-closed when bounds, drift, or replay emission fail. Outputs may not authorize real-world action without the caller's separate governance layer.
+
+# 13. VALIDATION_CRITERIA
+A valid primitive record must pass schema shape checks, dimensional consistency checks, finite numeric checks, generator-bound declaration, step-bound declaration, approximation declaration, semantic-drift declaration, replay-record presence, and audit hash emission. Validation does not certify real-world truth of the modeled evolution.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Implementations should prefer computing exp(G Delta t)s directly without materializing a dense operator when that is safer or more stable. Implementations should keep state references immutable, store all declared bounds, and emit deterministic replay records. Implementations should record whether the method is exact, approximate, symbolic, numeric, or hybrid.
+
+# 15. VERSIONING_POLICY
+v0.1.0 is the initial SuperMath primitive definition added in STD-SUPERMATH-001 v0.2.8. Later versions may add stricter method profiles, numerical stability classes, and reference behavior vectors without weakening boundedness, drift, or replay requirements.
+
+NOTE: exact global evolution claims are rejected unless exact exponential evaluation and all validation gates are explicitly declared and passed.

@@ -1,0 +1,215 @@
+{
+  "$id": "MathematicalProblemRecord.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "assumptions": {
+      "items": {
+        "maxLength": 4096,
+        "type": "string"
+      },
+      "maxItems": 64,
+      "type": "array"
+    },
+    "candidate_limit": {
+      "maximum": 32,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "constraints": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "hard",
+              "soft"
+            ]
+          },
+          "penalty_weight": {
+            "minimum": 0,
+            "type": "number"
+          },
+          "statement": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "statement",
+          "kind"
+        ],
+        "type": "object"
+      },
+      "maxItems": 64,
+      "type": "array"
+    },
+    "construction_grammar": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_count": {
+          "maximum": 16,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "max_depth": {
+          "maximum": 3,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "operators": {
+          "items": {
+            "enum": [
+              "arithmetic_mean",
+              "geometric_mean",
+              "harmonic_mean",
+              "maximin",
+              "product"
+            ]
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "operators",
+        "max_depth",
+        "candidate_count"
+      ],
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "domain": {
+      "maxLength": 4096,
+      "minLength": 1,
+      "type": "string"
+    },
+    "format": {
+      "const": "supermath-problem/v1"
+    },
+    "goal": {
+      "maxLength": 4096,
+      "minLength": 1,
+      "type": "string"
+    },
+    "governance": {
+      "additionalProperties": false,
+      "properties": {
+        "external_execution": {
+          "const": false
+        },
+        "protected_action": {
+          "const": false
+        },
+        "theorem_claim": {
+          "const": false
+        }
+      },
+      "required": [
+        "protected_action",
+        "theorem_claim",
+        "external_execution"
+      ],
+      "type": "object"
+    },
+    "measures": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "maxLength": 4096,
+            "minLength": 1,
+            "type": "string"
+          },
+          "direction": {
+            "enum": [
+              "maximize",
+              "minimize"
+            ]
+          },
+          "id": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+            "type": "string"
+          },
+          "normalization": {
+            "const": "unit_interval"
+          },
+          "priority": {
+            "maximum": 1000000,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "weight": {
+            "maximum": 1000000000000.0,
+            "minimum": 1e-12,
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "direction",
+          "weight",
+          "priority",
+          "normalization"
+        ],
+        "type": "object"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "type": "array"
+    },
+    "primitives": {
+      "items": {
+        "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+        "type": "string"
+      },
+      "maxItems": 256,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "problem_id": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "profiles": {
+      "items": {
+        "enum": [
+          "weighted_sum",
+          "gated_weighted_sum",
+          "lexicographic",
+          "pareto",
+          "robust_floor"
+        ]
+      },
+      "maxItems": 5,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "format",
+    "problem_id",
+    "domain",
+    "goal",
+    "primitives",
+    "measures",
+    "constraints",
+    "assumptions",
+    "candidate_limit",
+    "profiles",
+    "governance"
+  ],
+  "title": "MathematicalProblemRecord",
+  "type": "object"
+}

@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "job_id": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "job_version": {
+      "const": "1"
+    },
+    "tasks": {
+      "items": {
+        "oneOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "external_execution": {
+                "const": false
+              },
+              "model_training_execution": {
+                "const": false
+              },
+              "operation": {
+                "const": "construct"
+              },
+              "problem": {
+                "minProperties": 1,
+                "type": "object"
+              },
+              "production_promotion": {
+                "const": false
+              },
+              "protected_action": {
+                "const": false
+              },
+              "task_id": {
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "task_id",
+              "operation",
+              "problem"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "external_execution": {
+                "const": false
+              },
+              "model_training_execution": {
+                "const": false
+              },
+              "operation": {
+                "const": "compile_tokenizer"
+              },
+              "production_promotion": {
+                "const": false
+              },
+              "protected_action": {
+                "const": false
+              },
+              "request": {
+                "minProperties": 1,
+                "type": "object"
+              },
+              "task_id": {
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "task_id",
+              "operation",
+              "request"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "external_execution": {
+                "const": false
+              },
+              "model_training_execution": {
+                "const": false
+              },
+              "operation": {
+                "const": "evaluate_tokenizer"
+              },
+              "production_promotion": {
+                "const": false
+              },
+              "protected_action": {
+                "const": false
+              },
+              "request": {
+                "minProperties": 1,
+                "type": "object"
+              },
+              "task_id": {
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "task_id",
+              "operation",
+              "request"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "external_execution": {
+                "const": false
+              },
+              "model_training_execution": {
+                "const": false
+              },
+              "operation": {
+                "const": "dry_run"
+              },
+              "production_promotion": {
+                "const": false
+              },
+              "protected_action": {
+                "const": false
+              },
+              "task_id": {
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "task_id",
+              "operation"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "type": "array"
+    }
+  },
+  "required": [
+    "job_id",
+    "job_version",
+    "tasks"
+  ],
+  "title": "SupermathBatchJob",
+  "type": "object"
+}

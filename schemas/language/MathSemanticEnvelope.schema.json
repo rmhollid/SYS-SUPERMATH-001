@@ -1,0 +1,51 @@
+{
+  "$id": "MathSemanticEnvelope.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "claim_classification": {
+      "type": "string"
+    },
+    "envelope_id": {
+      "type": "string"
+    },
+    "qualification_status": {
+      "enum": [
+        "qualifies",
+        "partially_qualifies",
+        "does_not_qualify",
+        "notation_adjacent",
+        "insufficient_evidence",
+        "disputed",
+        "out_of_scope"
+      ]
+    },
+    "standard_id": {
+      "const": "STD-MATHLANG-001"
+    },
+    "symbolic_role": {
+      "type": "string"
+    },
+    "uncertainty_notes": {
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "valid",
+        "invalid",
+        "valid_with_warnings",
+        "not_validated"
+      ]
+    }
+  },
+  "required": [
+    "envelope_id",
+    "standard_id",
+    "qualification_status",
+    "symbolic_role",
+    "claim_classification",
+    "uncertainty_notes",
+    "validation_status"
+  ],
+  "title": "MathSemanticEnvelope",
+  "type": "object"
+}

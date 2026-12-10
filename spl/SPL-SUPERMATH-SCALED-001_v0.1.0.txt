@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_SCALED_SEARCH_SPL"
+CATEGORY: "STSF_LANGUAGE_BINDING_STANDARD"
+IDENTIFIER: "SPL-SUPERMATH-SCALED-001"
+VERSION: "0.1.0"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-12-08"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Native scalable, bounded implicit-lattice proposal search from supplied numerical observations. Mixed integer and bounded real grids, weighted objectives and inequality residuals. No experiment execution, model mutation or global-optimality claim.
+
+# 3. DEFINITIONS
+Axis: named finite equally spaced grid represented by bounds and point count. Coordinate: integer index vector. Score: externally supplied measured objective value. Residual: measured constraint value, feasible exactly when all residuals are nonpositive. Weighted loss: direction-adjusted scaled weighted sum. Candidate pool: bounded set of unobserved coordinates. Prediction: heuristic inverse-distance interpolation, not measurement or probability.
+
+# 4. SYSTEM_OVERVIEW
+Validate request, rank measured observations, build bounded candidate pool, predict loss and violation over bounded reference history, select one unobserved coordinate or report budget/grid exhaustion, emit digest. Caller owns measurement and trial persistence.
+
+# 5. ARCHITECTURE
+prg/engines/supermath_scaled_search_v0.1.0.py implements read_request, validate, coordinate_values, rank, reference_rows, candidates, propose, self_test and main. Runtime and CLI expose scaled-search independently of legacy adaptive-search. Python standard library only.
+
+# 6. INTERFACE_DEFINITIONS
+propose(request) returns format supermath-scaled-search-result/v1, engine_version, validation_status, request_sha256, grid_points, observed_count, remaining_budget, feasible_observed_count, best_observed, last_improvement_trial, trials_since_improvement, candidate, pool_evaluated, reference_count, distance_component_evaluations, claim_boundary, status, selection and audit_sha256. Best contains indices, values, weighted_loss, violation, feasible, scores, residuals. Candidate contains indices, values, predicted_loss, predicted_violation, distance2; null at completion. Direct engine: --request PATH or --self-test. Package CLI: scaled-search --request PATH [--out PATH].
+
+# 7. DATA_MODELS
+Closed request format supermath-scaled-search-request/v1; fields format, axes, objectives, constraints, budget, pool_size, strategy, observations. Axes: 1..64 records name, kind (integer or real), lower, upper, points (2..1000001); distinct ASCII identifiers up to 64 characters; finite bounds within +/-1e12, strictly ascending; integer stride exact integral, real spacing greater than twice the endpoint-magnitude floating ULP. Objectives: 1..8 records name, direction (minimize or maximize), scale in [1e-12,1e12], weight in [1e-12,1e6]. Constraints: 0..8 records name, scale in [1e-12,1e12]; objective/constraint names unique. Budget 1..min(grid size,4096); pool_size 16..512; strategy balanced, explore or refine. Observations: unique valid indices, finite scores and residuals vectors within +/-1e12. File input <=8 MiB; reject duplicate keys, bools in numeric fields and unknown keys.
+
+# 8. ALGORITHMIC_FORMALISM
+Weighted loss = sum(normalized positive weight * signed score / scale); sign +1 minimize, -1 maximize. Violation = sum of positive residual/scale with a positive subnormal floor for positive residual. Rank by infeasibility, violation, loss, lexicographic coordinate. Grid cardinality uses integer product without materializing the full grid. Center first; if grid <= pool enumerate remaining, otherwise seed deterministic Python random generator by canonical configuration and trial count; sample global points, rotate five local radii around best observed, then joint perturbations. Exclude measured coordinates; if empty, bounded lexicographic fallback. Reference subset: best 32, latest 32, up to 64 evenly spaced, deduplicated and sorted. Normalized squared distance averages squared per-axis index differences. Predict by inverse-distance weighted mean of up to four nearest references, distance floor 1e-24. Explore maximizes nearest squared distance; balanced explores at trial history size <2 or divisible by five, otherwise refine; refine prioritizes predicted feasibility, normalized predicted violation, normalized relative predicted loss minus 0.1 sqrt(distance), then distance and coordinate tie-break. Stop at budget or grid exhaustion. Track strict rank-quality improvements without counting coordinate ties.
+
+# 9. DEPENDENCIES
+STD-SUPERMATH-001 v0.5.0, STD-STSF-004 v7.8.23, Python 3.10+ standard library. No external optimizer, ML framework, network, or external experiment invocation.
+
+# 10. CONSTRAINTS
+At most 512 candidates and 128 reference observations per proposal; at most 4194304 distance component evaluations. Real variables are discretized, not unrestricted continuous optimization. Weighted scalarization is not Pareto-front recovery. Predicted constraint feasibility is not proven feasibility. No guarantee of global optimum, convergence, or objective improvement.
+
+# 11. FAILURE_MODES
+Reject malformed JSON, duplicate keys, unknown or invalid records, inconsistent dimensions, invalid scales/weights, unrepresentable real spacing, invalid integer stride, invalid counts and duplicate coordinates. Direct engine returns ERR_SCALED_SEARCH_INPUT and nonzero exit; package runtime wraps failure as ERR_RUNTIME.
+
+# 12. SECURITY_CONSIDERATIONS
+No eval, caller executable expressions, subprocess, network, external dependencies or mutation authority in engine. Bounded file input and dimensions; canonical JSON SHA-256 for request and result. Measurements are caller-supplied, not independently certified.
+
+# 13. VALIDATION_CRITERIA
+Deterministic replay, bounded proposal work, 64-axis and 4096-observation tests, mixed objectives and constraints, subnormal feasibility, real-grid validity, no repeat coordinates, budget and grid exhaustion, strategy routing, invalid input rejection, package native CI, independent STSF and DVA verification.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Preserve original adaptive engine and all prior artifacts. Keep numerical proposal and external experiment execution separate. Treat predictions only as search heuristics.
+
+# 15. VERSIONING_POLICY
+Initial subordinate version 0.1.0; parent v0.5.0. Increment version when numerical semantics change.

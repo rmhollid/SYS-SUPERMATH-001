@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "action_type": {
+      "enum": [
+        "AI_PROPOSE_ACTION",
+        "CONSTRUCT_MATHEMATICAL_CANDIDATES",
+        "COMPILE_TOKENIZER_MATH",
+        "EVALUATE_BOUNDED_CORPUS"
+      ]
+    },
+    "approval_ref": {
+      "maxLength": 4096,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audit_required": {
+      "const": true
+    },
+    "authority_scope": {
+      "const": "PROPOSAL_ONLY"
+    },
+    "caller_id": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "external_tool_request": {
+      "const": false
+    },
+    "replay_reference": {
+      "maxLength": 4096,
+      "minLength": 1,
+      "type": "string"
+    },
+    "request_id": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "risk_class": {
+      "enum": [
+        "R0_OBSERVATIONAL",
+        "R1_REVERSIBLE_LOCAL"
+      ]
+    },
+    "self_certification": {
+      "const": false
+    },
+    "target_scope": {
+      "maxLength": 4096,
+      "minLength": 1,
+      "type": "string"
+    },
+    "task_envelope": {
+      "maxProperties": 64,
+      "minProperties": 1,
+      "type": "object"
+    },
+    "validation_required": {
+      "const": true
+    },
+    "verifier_evidence_refs": {
+      "items": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 64,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "request_id",
+    "caller_id",
+    "authority_scope",
+    "task_envelope",
+    "action_type",
+    "target_scope",
+    "risk_class",
+    "replay_reference",
+    "audit_required",
+    "validation_required",
+    "external_tool_request",
+    "self_certification"
+  ],
+  "title": "AIHookRequest",
+  "type": "object"
+}

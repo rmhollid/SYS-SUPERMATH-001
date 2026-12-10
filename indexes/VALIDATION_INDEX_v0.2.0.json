@@ -1,0 +1,29 @@
+{
+  "validation_artifacts": [
+    {
+      "path": "validation/VALIDATION_PLAN_v0.1.0.txt",
+      "sha256": "cfa76911f58eb9b8984a7e7cc28cbdcca932804dd7ad935943e6dc2b7f5b2a98",
+      "size_bytes": 454
+    },
+    {
+      "path": "validation/ci/CI_VALIDATION_PROFILE_v0.1.0.txt",
+      "sha256": "c9ad1d300ca4d1b17d77918d9770e871b915a8b9c8deaa64b6744e71a6ccd941",
+      "size_bytes": 793
+    },
+    {
+      "path": "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt",
+      "sha256": "6deaf27984a0b0c118997e611262f18e2debdf4e67d7bb748565eb3cf81c737d",
+      "size_bytes": 742
+    },
+    {
+      "path": "validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt",
+      "sha256": "6ec347a10ef59a5e88b3fa0368d5cefd500913cf61d9912d92fd6d6b4280f77e",
+      "size_bytes": 2038
+    },
+    {
+      "path": "validation/ops/OPERATIONAL_SURFACE_VALIDATION_v0.1.0.txt",
+      "sha256": "cfa2da2be848192fceeae2b7174216d01b41e8ab4d4f67217dd1eea826f12759",
+      "size_bytes": 619
+    }
+  ]
+}

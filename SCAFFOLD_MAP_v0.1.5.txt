@@ -1,0 +1,14 @@
+STD-SUPERMATH-001_v0.1.5 scaffold update
+
+Added behavior-vector fixtures for STD-MATH-GOV-001 protected mathematical action validation.
+
+New artifacts:
+- fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json
+- reports/governance/MATH_GOV_BEHAVIOR_VECTOR_REPORT_v0.1.0.json
+
+Purpose:
+- Exercise approved traversal authorization.
+- Exercise self-certification quarantine.
+- Exercise illegal theorem promotion rejection.
+- Exercise missing-evidence validation requirement.
+- Exercise verified/unverified external-claim handling.

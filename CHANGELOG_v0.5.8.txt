@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.8
+DATE: 2026-12-09
+STATUS: REVIEW
+CHANGE CLI tokenizer validation success classification; ADD CLI/serial result and status regression; KEEP mathematical engines, serial transport, batch, AI admission, historical evidence.

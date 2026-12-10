@@ -1,0 +1,19 @@
+{
+  "baseline_sha256": "d09366efc0572e88b9a4a79d4ac6a6d027703d05474f281f197e75f7b1676e5b",
+  "request_sha256": "3a7ead3e108700ecfcc26c0d8d13570040ced641bd4363667d8dd1caa5f52dca",
+  "axis_points": 1000001,
+  "observations": 200,
+  "old_peak_traced_bytes": 40066689,
+  "candidate": {
+    "indices": [
+      0
+    ],
+    "values": {
+      "x": 0
+    },
+    "predicted_loss": 1.0,
+    "predicted_violation": 0.0,
+    "distance2": 0.00010082168099999999
+  },
+  "scope": "Replace materializing Cartesian iteration with bounded lexicographic odometer; retain ordering, budgets and objective semantics."
+}

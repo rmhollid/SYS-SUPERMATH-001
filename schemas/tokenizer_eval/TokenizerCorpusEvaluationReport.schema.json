@@ -1,0 +1,130 @@
+{
+  "$id": "TokenizerCorpusEvaluationReport.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "claim_boundary": {
+      "type": "string"
+    },
+    "corpus": {
+      "type": "object"
+    },
+    "evaluation_id": {
+      "type": "string"
+    },
+    "evaluation_report_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "evaluation_winner_blueprint_id": {
+      "type": "string"
+    },
+    "evaluation_winner_tie_ids": {
+      "minItems": 1,
+      "type": "array"
+    },
+    "evaluator_id": {
+      "const": "supermath_tokenizer_corpus_evaluator"
+    },
+    "evaluator_version": {
+      "const": "0.1.2"
+    },
+    "format": {
+      "const": "supermath-tokenizer-evaluation-report/v1"
+    },
+    "measurement_definitions": {
+      "type": "object"
+    },
+    "measurement_inventory": {
+      "type": "object"
+    },
+    "profile_count": {
+      "const": 5
+    },
+    "profile_evaluations": {
+      "items": {
+        "properties": {
+          "blueprint_id": {
+            "type": "string"
+          },
+          "documents": {
+            "type": "array"
+          },
+          "metrics": {
+            "type": "object"
+          },
+          "profile": {
+            "enum": [
+              "weighted_sum",
+              "gated_weighted_sum",
+              "lexicographic",
+              "pareto",
+              "robust_floor"
+            ]
+          },
+          "profile_evaluation_hash_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "promoted_vocabulary": {
+            "type": "array"
+          },
+          "validation_status": {
+            "const": "PASS"
+          }
+        },
+        "required": [
+          "blueprint_id",
+          "profile",
+          "promoted_vocabulary",
+          "documents",
+          "metrics",
+          "validation_status",
+          "profile_evaluation_hash_sha256"
+        ],
+        "type": "object"
+      },
+      "maxItems": 5,
+      "minItems": 5,
+      "type": "array"
+    },
+    "request_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_blueprint_set_hash_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "winner_status": {
+      "const": "BOUNDED_FIXTURE_WINNER_ONLY"
+    }
+  },
+  "required": [
+    "format",
+    "evaluator_id",
+    "evaluator_version",
+    "evaluation_id",
+    "request_hash_sha256",
+    "corpus",
+    "source_blueprint_set_hash_sha256",
+    "measurement_inventory",
+    "measurement_definitions",
+    "profile_count",
+    "profile_evaluations",
+    "evaluation_winner_blueprint_id",
+    "evaluation_winner_tie_ids",
+    "winner_status",
+    "validation_status",
+    "claim_boundary",
+    "evaluation_report_hash_sha256"
+  ],
+  "title": "TokenizerCorpusEvaluationReport",
+  "type": "object"
+}

@@ -1,0 +1,1539 @@
+{
+  "cti_run": {
+    "active_profile_ids": [
+      "CTI-CANON-000001",
+      "CTI-INTAKE-000001",
+      "CTI-SCORE-000001"
+    ],
+    "final_validation_result_id": "CTI-VRES-000001",
+    "reasoning_chain_id": "CTI-RCHAIN-000001",
+    "run_id": "CTI-RUN-000001",
+    "run_status": "VALIDATED",
+    "solve_input_id": "CTI-SIN-000001",
+    "type": "CTIRun"
+  },
+  "execution_authorized": false,
+  "implementation_id": "PRG-CTI-001",
+  "implementation_version": "0.2.1",
+  "interpretation": {
+    "answer": "Yes",
+    "basis_hypothesis_id": "CTI-HYP-000004",
+    "basis_statement": "Project target proposition supermath.repair.construction=BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+    "goal_status": "GOAL_SATISFIED",
+    "question": "Which construction-engine repair should be applied to Supermath?"
+  },
+  "mutation_authorized": false,
+  "objects": {
+    "ApplicableConstraintSet": [
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000001",
+        "constraint_ids": [],
+        "derived_by_step_id": "CTI-STEP-000004",
+        "derived_from_constraint_set_id": "CTI-CSET-000001",
+        "type": "ApplicableConstraintSet"
+      },
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000002",
+        "constraint_ids": [],
+        "derived_by_step_id": "CTI-STEP-000004",
+        "derived_from_constraint_set_id": "CTI-CSET-000001",
+        "type": "ApplicableConstraintSet"
+      },
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000003",
+        "constraint_ids": [],
+        "derived_by_step_id": "CTI-STEP-000004",
+        "derived_from_constraint_set_id": "CTI-CSET-000001",
+        "type": "ApplicableConstraintSet"
+      },
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000004",
+        "constraint_ids": [],
+        "derived_by_step_id": "CTI-STEP-000004",
+        "derived_from_constraint_set_id": "CTI-CSET-000001",
+        "type": "ApplicableConstraintSet"
+      }
+    ],
+    "CTIRun": [
+      {
+        "active_profile_ids": [
+          "CTI-CANON-000001",
+          "CTI-INTAKE-000001",
+          "CTI-SCORE-000001"
+        ],
+        "final_validation_result_id": "CTI-VRES-000001",
+        "reasoning_chain_id": "CTI-RCHAIN-000001",
+        "run_id": "CTI-RUN-000001",
+        "run_status": "VALIDATED",
+        "solve_input_id": "CTI-SIN-000001",
+        "type": "CTIRun"
+      }
+    ],
+    "CTISolveInputEnvelope": [
+      {
+        "constraint_set_id": "CTI-CSET-000001",
+        "context_id": "CTI-CTX-000001",
+        "goal_id": "CTI-GOAL-000001",
+        "raw_input_set_id": "CTI-RSET-000001",
+        "solve_input_id": "CTI-SIN-000001",
+        "type": "CTISolveInputEnvelope"
+      }
+    ],
+    "CTIValidationResult": [
+      {
+        "check_ids": [
+          "CTI-CHECK-000001",
+          "CTI-CHECK-000002",
+          "CTI-CHECK-000003",
+          "CTI-CHECK-000004",
+          "CTI-CHECK-000005",
+          "CTI-CHECK-000006",
+          "CTI-CHECK-000007",
+          "CTI-CHECK-000008",
+          "CTI-CHECK-000009",
+          "CTI-CHECK-000010",
+          "CTI-CHECK-000011",
+          "CTI-CHECK-000012",
+          "CTI-CHECK-000013",
+          "CTI-CHECK-000014",
+          "CTI-CHECK-000015",
+          "CTI-CHECK-000016",
+          "CTI-CHECK-000017",
+          "CTI-CHECK-000018",
+          "CTI-CHECK-000019",
+          "CTI-CHECK-000020",
+          "CTI-CHECK-000021"
+        ],
+        "error_ids": [],
+        "type": "CTIValidationResult",
+        "valid": true,
+        "validated_object_ids": [
+          "CTI-ACSET-000001",
+          "CTI-ACSET-000002",
+          "CTI-ACSET-000003",
+          "CTI-ACSET-000004",
+          "CTI-CANON-000001",
+          "CTI-CHECK-000001",
+          "CTI-CHECK-000002",
+          "CTI-CHECK-000003",
+          "CTI-CHECK-000004",
+          "CTI-CHECK-000005",
+          "CTI-CHECK-000006",
+          "CTI-CHECK-000007",
+          "CTI-CHECK-000008",
+          "CTI-CHECK-000009",
+          "CTI-CHECK-000010",
+          "CTI-CHECK-000011",
+          "CTI-CHECK-000012",
+          "CTI-CHECK-000013",
+          "CTI-CHECK-000014",
+          "CTI-CHECK-000015",
+          "CTI-CHECK-000016",
+          "CTI-CHECK-000017",
+          "CTI-CHECK-000018",
+          "CTI-CHECK-000019",
+          "CTI-CHECK-000020",
+          "CTI-CHECK-000021",
+          "CTI-CONS-000001",
+          "CTI-CSET-000001",
+          "CTI-CSTATE-000001",
+          "CTI-CTX-000001",
+          "CTI-DED-000001",
+          "CTI-ESET-000001",
+          "CTI-EVID-000001",
+          "CTI-EVID-000002",
+          "CTI-EVID-000003",
+          "CTI-GEN-000001",
+          "CTI-GEN-000002",
+          "CTI-GEN-000003",
+          "CTI-GOAL-000001",
+          "CTI-HSET-000001",
+          "CTI-HYP-000001",
+          "CTI-HYP-000002",
+          "CTI-HYP-000003",
+          "CTI-HYP-000004",
+          "CTI-INF-000001",
+          "CTI-INF-000002",
+          "CTI-INF-000003",
+          "CTI-INTAKE-000001",
+          "CTI-PGRAPH-000001",
+          "CTI-PROB-000001",
+          "CTI-PROB-000002",
+          "CTI-PROP-000001",
+          "CTI-PROP-000002",
+          "CTI-PROP-000003",
+          "CTI-PROP-000004",
+          "CTI-RAW-000001",
+          "CTI-RAW-000002",
+          "CTI-RAW-000003",
+          "CTI-RCHAIN-000001",
+          "CTI-RSET-000001",
+          "CTI-RUN-000001",
+          "CTI-SCORE-000001",
+          "CTI-SIN-000001",
+          "CTI-SSET-000001",
+          "CTI-STATE-000001",
+          "CTI-STATE-000002",
+          "CTI-STATE-000003",
+          "CTI-STATE-000004",
+          "CTI-STATE-000005",
+          "CTI-STATE-000006",
+          "CTI-STATE-000007",
+          "CTI-STATE-000008",
+          "CTI-STATE-000009",
+          "CTI-STATE-000010",
+          "CTI-STATE-000011",
+          "CTI-STATE-000012",
+          "CTI-STEP-000001",
+          "CTI-STEP-000002",
+          "CTI-STEP-000003",
+          "CTI-STEP-000004",
+          "CTI-STEP-000005",
+          "CTI-STEP-000006",
+          "CTI-STEP-000007",
+          "CTI-STEP-000008",
+          "CTI-STEP-000009",
+          "CTI-STEP-000010",
+          "CTI-TPS-000001",
+          "CTI-TSTATE-000001",
+          "CTI-VRES-000001"
+        ],
+        "validation_result_id": "CTI-VRES-000001",
+        "warning_ids": []
+      }
+    ],
+    "CanonicalizationProfile": [
+      {
+        "array_order_policy": "SCHEMA_DEFINED",
+        "encoding": "UTF-8",
+        "hash_algorithm": "SHA-256",
+        "numeric_profile": "IEEE754_BINARY64",
+        "object_key_order": "LEX_ASCII",
+        "profile_id": "CTI-CANON-000001",
+        "profile_version": "1.0.0",
+        "string_normalization": "UNICODE_NFC",
+        "timestamp_format": "YYYY-MM-DDTHH:MM:SSZ",
+        "type": "CanonicalizationProfile"
+      }
+    ],
+    "ConsistentSet": [
+      {
+        "consistent_set_id": "CTI-CONS-000001",
+        "proposition_ids": [
+          "CTI-PROP-000001"
+        ],
+        "remaining_contradictions": 0,
+        "type": "ConsistentSet"
+      }
+    ],
+    "ConstraintSet": [
+      {
+        "constraint_ids": [],
+        "constraint_set_id": "CTI-CSET-000001",
+        "constraint_set_origin": "ROOT",
+        "type": "ConstraintSet"
+      }
+    ],
+    "ContextObject": [
+      {
+        "active_profile_ids": [
+          "CTI-CANON-000001",
+          "CTI-INTAKE-000001",
+          "CTI-SCORE-000001"
+        ],
+        "attributes": {},
+        "context_id": "CTI-CTX-000001",
+        "domain": "supermath_repair",
+        "scope": "GLOBAL",
+        "type": "ContextObject"
+      }
+    ],
+    "CurrentStateSnapshot": [
+      {
+        "current_state_snapshot_id": "CTI-CSTATE-000001",
+        "proposition_ids": [
+          "CTI-PROP-000001",
+          "CTI-PROP-000002",
+          "CTI-PROP-000003"
+        ],
+        "type": "CurrentStateSnapshot"
+      }
+    ],
+    "DecisionScoringProfile": [
+      {
+        "candidate_set": "RULE3_LINEAGE_CANDIDATES",
+        "component_weights": {
+          "evidence_average": 1.0,
+          "evidence_count": 0.0
+        },
+        "minimum_acceptance_threshold": 0.0,
+        "objective": "DETERMINISTIC_HYPOTHESIS_LINEAGE_SELECTION",
+        "rejection_thresholds": {},
+        "replay_seed_or_context_when_applicable": {
+          "bra_version": "2.8.0",
+          "context": "CTI.RULE3.HYPOTHESIS_TIEBREAK",
+          "index_policy": "CANONICAL_TIE_EVENT_ORDER",
+          "rng_profile": "CTI.RULE3.BRA.RNG64.HMAC-SHA256.LE64.v1",
+          "seed_64": 0
+        },
+        "score_components": [
+          "EVIDENCE_AVERAGE",
+          "EVIDENCE_COUNT"
+        ],
+        "scoring_profile_id": "CTI-SCORE-000001",
+        "scoring_version": "1.0.0",
+        "tie_break_order": [
+          "EVIDENCE_AVERAGE",
+          "EVIDENCE_COUNT",
+          "BRA64"
+        ],
+        "type": "DecisionScoringProfile"
+      }
+    ],
+    "DeducedSet": [
+      {
+        "deduced_set_id": "CTI-DED-000001",
+        "proposition_ids": [
+          "CTI-PROP-000001",
+          "CTI-PROP-000002",
+          "CTI-PROP-000003"
+        ],
+        "type": "DeducedSet"
+      }
+    ],
+    "EvidenceNode": [
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 1.0,
+        "data": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":1.0,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":1.0}",
+        "evidence_id": "CTI-EVID-000001",
+        "proposition_key": "supermath.repair.construction",
+        "provenance_ids": [],
+        "raw_origin_record_id": "CTI-RAW-000001",
+        "record_status": "ACTIVE",
+        "reliability_score": 1.0,
+        "scope": "GLOBAL",
+        "source_ref": {
+          "source_id": "CTI-RAW-000001",
+          "source_kind": "RAW_INPUT_RECORD",
+          "type": "SourceRef"
+        },
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "EvidenceNode"
+      },
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "KEEP_ONLY_FIVE_FIXED_TEMPLATES",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 0.64,
+        "data": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"KEEP_ONLY_FIVE_FIXED_TEMPLATES\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":0.64,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":0.7}",
+        "evidence_id": "CTI-EVID-000002",
+        "proposition_key": "supermath.repair.construction",
+        "provenance_ids": [],
+        "raw_origin_record_id": "CTI-RAW-000002",
+        "record_status": "ACTIVE",
+        "reliability_score": 0.7,
+        "scope": "GLOBAL",
+        "source_ref": {
+          "source_id": "CTI-RAW-000002",
+          "source_kind": "RAW_INPUT_RECORD",
+          "type": "SourceRef"
+        },
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "EvidenceNode"
+      },
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "UNBOUNDED_SYMBOLIC_SEARCH",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 0.35,
+        "data": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"UNBOUNDED_SYMBOLIC_SEARCH\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":0.35,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":0.4}",
+        "evidence_id": "CTI-EVID-000003",
+        "proposition_key": "supermath.repair.construction",
+        "provenance_ids": [],
+        "raw_origin_record_id": "CTI-RAW-000003",
+        "record_status": "ACTIVE",
+        "reliability_score": 0.4,
+        "scope": "GLOBAL",
+        "source_ref": {
+          "source_id": "CTI-RAW-000003",
+          "source_kind": "RAW_INPUT_RECORD",
+          "type": "SourceRef"
+        },
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "EvidenceNode"
+      }
+    ],
+    "EvidenceSet": [
+      {
+        "evidence_ids": [
+          "CTI-EVID-000001",
+          "CTI-EVID-000002",
+          "CTI-EVID-000003"
+        ],
+        "evidence_set_id": "CTI-ESET-000001",
+        "type": "EvidenceSet"
+      }
+    ],
+    "GenerationRule": [
+      {
+        "construction_family": "STRUCTURED_HYPOTHESIS_EMISSION",
+        "generation_rule_id": "CTI-GEN-000001",
+        "name": "EXACT_EVIDENCE_RESTATEMENT_RULE",
+        "priority": 1,
+        "type": "GenerationRule"
+      },
+      {
+        "construction_family": "STRUCTURED_HYPOTHESIS_EMISSION",
+        "generation_rule_id": "CTI-GEN-000002",
+        "name": "CONSTRAINT_SATISFYING_TARGET_PROJECTION_RULE",
+        "priority": 2,
+        "type": "GenerationRule"
+      },
+      {
+        "construction_family": "STRUCTURED_HYPOTHESIS_EMISSION",
+        "generation_rule_id": "CTI-GEN-000003",
+        "name": "DEPENDENCY_COMPLETING_REFINEMENT_RULE",
+        "priority": 3,
+        "type": "GenerationRule"
+      }
+    ],
+    "GoalSpec": [
+      {
+        "goal_id": "CTI-GOAL-000001",
+        "goal_kind": "STATE_TARGET",
+        "goal_scope": "GLOBAL",
+        "goal_statement": "Which construction-engine repair should be applied to Supermath?",
+        "success_interpretation_labels": [
+          "GOAL_SATISFIED"
+        ],
+        "success_policy": "TARGET_STATE_MATCH",
+        "target_proposition_spec_ids": [
+          "CTI-TPS-000001"
+        ],
+        "type": "GoalSpec"
+      }
+    ],
+    "HypothesisNode": [
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000001",
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "ca": 1.0,
+        "candidate_ordinal": 1,
+        "constraint_ids": [],
+        "constraint_status": "VALID",
+        "cs": 1.0,
+        "dependency_relations": [],
+        "evaluation_status": "EVALUATED",
+        "evidence_semantic_digests": [
+          "2a1c786864786a3dd18cdc56879ed9b8be0d3c3eba690f0afaf4fc3bb4b4cf3f"
+        ],
+        "ew": 1.0,
+        "generation_rule_id": "CTI-GEN-000001",
+        "hypothesis_id": "CTI-HYP-000001",
+        "interpretation_labels": [
+          "SUPPORTED"
+        ],
+        "problem_id": "CTI-PROB-000002",
+        "proposition_key": "supermath.repair.construction",
+        "retention_status": "ACTIVE",
+        "revision": 1,
+        "scope": "GLOBAL",
+        "score": 1.0,
+        "statement": "Retain observed proposition supermath.repair.construction=BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+        "supporting_evidence_ids": [
+          "CTI-EVID-000001"
+        ],
+        "target_ids": [
+          "CTI-PROP-000004"
+        ],
+        "type": "HypothesisNode"
+      },
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000002",
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "KEEP_ONLY_FIVE_FIXED_TEMPLATES",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "ca": 0.44799999999999995,
+        "candidate_ordinal": 2,
+        "constraint_ids": [],
+        "constraint_status": "VALID",
+        "cs": 1.0,
+        "dependency_relations": [],
+        "evaluation_status": "EVALUATED",
+        "evidence_semantic_digests": [
+          "44f336f14b5f1bbfa344ac749d6be4454e71e488769adb3fdc70fa3f80a71e7d"
+        ],
+        "ew": 0.44799999999999995,
+        "generation_rule_id": "CTI-GEN-000001",
+        "hypothesis_id": "CTI-HYP-000002",
+        "interpretation_labels": [
+          "SUPPORTED"
+        ],
+        "problem_id": "CTI-PROB-000002",
+        "proposition_key": "supermath.repair.construction",
+        "retention_status": "ACTIVE",
+        "revision": 1,
+        "scope": "GLOBAL",
+        "score": 0.6688000000000001,
+        "statement": "Retain observed proposition supermath.repair.construction=KEEP_ONLY_FIVE_FIXED_TEMPLATES",
+        "supporting_evidence_ids": [
+          "CTI-EVID-000002"
+        ],
+        "target_ids": [
+          "CTI-PROP-000004"
+        ],
+        "type": "HypothesisNode"
+      },
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000003",
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "UNBOUNDED_SYMBOLIC_SEARCH",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "ca": 0.13999999999999999,
+        "candidate_ordinal": 3,
+        "constraint_ids": [],
+        "constraint_status": "VALID",
+        "cs": 1.0,
+        "dependency_relations": [],
+        "evaluation_status": "EVALUATED",
+        "evidence_semantic_digests": [
+          "15fff4e2580d90c901114ab5f61dd9177313c01e605954bb0d51ee5dadd57431"
+        ],
+        "ew": 0.13999999999999999,
+        "generation_rule_id": "CTI-GEN-000001",
+        "hypothesis_id": "CTI-HYP-000003",
+        "interpretation_labels": [
+          "SUPPORTED"
+        ],
+        "problem_id": "CTI-PROB-000002",
+        "proposition_key": "supermath.repair.construction",
+        "retention_status": "ACTIVE",
+        "revision": 1,
+        "scope": "GLOBAL",
+        "score": 0.484,
+        "statement": "Retain observed proposition supermath.repair.construction=UNBOUNDED_SYMBOLIC_SEARCH",
+        "supporting_evidence_ids": [
+          "CTI-EVID-000003"
+        ],
+        "target_ids": [
+          "CTI-PROP-000004"
+        ],
+        "type": "HypothesisNode"
+      },
+      {
+        "applicable_constraint_set_id": "CTI-ACSET-000004",
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "ca": 1.0,
+        "candidate_ordinal": 4,
+        "constraint_ids": [],
+        "constraint_status": "VALID",
+        "cs": 1.0,
+        "dependency_relations": [],
+        "evaluation_status": "EVALUATED",
+        "evidence_semantic_digests": [
+          "2a1c786864786a3dd18cdc56879ed9b8be0d3c3eba690f0afaf4fc3bb4b4cf3f"
+        ],
+        "ew": 1.0,
+        "generation_rule_id": "CTI-GEN-000002",
+        "hypothesis_id": "CTI-HYP-000004",
+        "interpretation_labels": [
+          "SUPPORTED"
+        ],
+        "problem_id": "CTI-PROB-000002",
+        "proposition_key": "supermath.repair.construction",
+        "retention_status": "ACTIVE",
+        "revision": 1,
+        "scope": "GLOBAL",
+        "score": 1.0,
+        "statement": "Project target proposition supermath.repair.construction=BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+        "supporting_evidence_ids": [
+          "CTI-EVID-000001"
+        ],
+        "target_ids": [
+          "CTI-PROP-000004"
+        ],
+        "type": "HypothesisNode"
+      }
+    ],
+    "HypothesisSet": [
+      {
+        "hypothesis_ids": [
+          "CTI-HYP-000004",
+          "CTI-HYP-000001",
+          "CTI-HYP-000002",
+          "CTI-HYP-000003"
+        ],
+        "hypothesis_set_id": "CTI-HSET-000001",
+        "type": "HypothesisSet"
+      }
+    ],
+    "InferenceRule": [
+      {
+        "conclusion_family": "PROPOSITION_EMISSION",
+        "inference_rule_id": "CTI-INF-000001",
+        "name": "DIRECT_PROPAGATION_RULE",
+        "premise_family": "PROPOSITION_MATCH",
+        "priority": 1,
+        "type": "InferenceRule"
+      },
+      {
+        "conclusion_family": "PROPOSITION_EMISSION",
+        "inference_rule_id": "CTI-INF-000002",
+        "name": "GOAL_RELEVANT_COMBINATION_RULE",
+        "premise_family": "PROPOSITION_MATCH",
+        "priority": 2,
+        "type": "InferenceRule"
+      },
+      {
+        "conclusion_family": "PROPOSITION_EMISSION",
+        "inference_rule_id": "CTI-INF-000003",
+        "name": "CONSTRAINT_SAFE_COMPLETION_RULE",
+        "premise_family": "PROPOSITION_MATCH",
+        "priority": 3,
+        "type": "InferenceRule"
+      }
+    ],
+    "IntakeProfile": [
+      {
+        "allows_confidence_override": true,
+        "allows_record_status_override": false,
+        "allows_reliability_override": true,
+        "intake_profile_id": "CTI-INTAKE-000001",
+        "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1",
+        "type": "IntakeProfile"
+      }
+    ],
+    "ProblemDefinition": [
+      {
+        "constraint_set_id": "CTI-CSET-000001",
+        "context_id": "CTI-CTX-000001",
+        "current_state_id": "CTI-STATE-000003",
+        "problem_id": "CTI-PROB-000001",
+        "target_state_id": "CTI-STATE-000004",
+        "type": "ProblemDefinition"
+      }
+    ],
+    "ProblemGraph": [
+      {
+        "edge_ids": [],
+        "graph_revision": "76f042960f32021b78c95fc1d04373ca281ef65592aadd055b45ff032455a93c",
+        "node_ids": [
+          "CTI-PROB-000002"
+        ],
+        "problem_graph_id": "CTI-PGRAPH-000001",
+        "root_problem_id": "CTI-PROB-000002",
+        "type": "ProblemGraph"
+      }
+    ],
+    "ProblemNode": [
+      {
+        "constraint_ids": [],
+        "current_state_id": "CTI-STATE-000003",
+        "description": "Resolve the canonical current-to-target state gap",
+        "evidence_ids": [
+          "CTI-EVID-000001",
+          "CTI-EVID-000002",
+          "CTI-EVID-000003"
+        ],
+        "parent_problem_id": "",
+        "problem_id": "CTI-PROB-000002",
+        "problem_kind": "STATE_GAP",
+        "proposition": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "proposition_key": "supermath.repair.construction",
+        "scope": "GLOBAL",
+        "target_object_ids": [
+          "CTI-PROP-000004"
+        ],
+        "target_state_id": "CTI-STATE-000004",
+        "type": "ProblemNode"
+      }
+    ],
+    "PropositionRecord": [
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 1.0,
+        "dependency_depth": 0,
+        "proposition_id": "CTI-PROP-000001",
+        "proposition_key": "supermath.repair.construction",
+        "record_status": "ACTIVE",
+        "reliability_score": 1.0,
+        "scope": "GLOBAL",
+        "source_id": "CTI-EVID-000001",
+        "source_kind": "EVIDENCE_NODE",
+        "statement": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":1.0,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":1.0}",
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "PropositionRecord"
+      },
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "KEEP_ONLY_FIVE_FIXED_TEMPLATES",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 0.64,
+        "dependency_depth": 0,
+        "proposition_id": "CTI-PROP-000002",
+        "proposition_key": "supermath.repair.construction",
+        "record_status": "RETRACTED",
+        "reliability_score": 0.7,
+        "scope": "GLOBAL",
+        "source_id": "CTI-EVID-000002",
+        "source_kind": "EVIDENCE_NODE",
+        "statement": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"KEEP_ONLY_FIVE_FIXED_TEMPLATES\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":0.64,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":0.7}",
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "PropositionRecord"
+      },
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "UNBOUNDED_SYMBOLIC_SEARCH",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 0.35,
+        "dependency_depth": 0,
+        "proposition_id": "CTI-PROP-000003",
+        "proposition_key": "supermath.repair.construction",
+        "record_status": "RETRACTED",
+        "reliability_score": 0.4,
+        "scope": "GLOBAL",
+        "source_id": "CTI-EVID-000003",
+        "source_kind": "EVIDENCE_NODE",
+        "statement": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"UNBOUNDED_SYMBOLIC_SEARCH\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":0.35,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":0.4}",
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "PropositionRecord"
+      },
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "confidence": 1.0,
+        "dependency_depth": 0,
+        "proposition_id": "CTI-PROP-000004",
+        "proposition_key": "supermath.repair.construction",
+        "record_status": "ACTIVE",
+        "reliability_score": 1.0,
+        "scope": "GLOBAL",
+        "source_id": "CTI-TPS-000001",
+        "source_kind": "DEDUCTION",
+        "statement": "Target supermath.repair.construction=BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+        "timestamp": "0001-01-01T00:00:00Z",
+        "type": "PropositionRecord"
+      }
+    ],
+    "RawInputRecord": [
+      {
+        "content_type": "application/cti-proposition+json",
+        "observed_at": "0001-01-01T00:00:00Z",
+        "payload": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":1.0,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":1.0}",
+        "raw_record_id": "CTI-RAW-000001",
+        "source_label": "GENERALIZED_DETERMINISTIC_CONSTRUCTION",
+        "type": "RawInputRecord"
+      },
+      {
+        "content_type": "application/cti-proposition+json",
+        "observed_at": "0001-01-01T00:00:00Z",
+        "payload": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"KEEP_ONLY_FIVE_FIXED_TEMPLATES\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":0.64,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":0.7}",
+        "raw_record_id": "CTI-RAW-000002",
+        "source_label": "AUDITED_LIMITATION_REMAINS",
+        "type": "RawInputRecord"
+      },
+      {
+        "content_type": "application/cti-proposition+json",
+        "observed_at": "0001-01-01T00:00:00Z",
+        "payload": "{\"asserted_value\":{\"type\":\"CTIValue\",\"value\":\"UNBOUNDED_SYMBOLIC_SEARCH\",\"value_kind\":\"ENUM_TOKEN\"},\"confidence\":0.35,\"proposition_key\":\"supermath.repair.construction\",\"reliability_score\":0.4}",
+        "raw_record_id": "CTI-RAW-000003",
+        "source_label": "UNSAFE_AND_NONTERMINATING",
+        "type": "RawInputRecord"
+      }
+    ],
+    "RawInputSet": [
+      {
+        "raw_input_set_id": "CTI-RSET-000001",
+        "record_ids": [
+          "CTI-RAW-000001",
+          "CTI-RAW-000002",
+          "CTI-RAW-000003"
+        ],
+        "type": "RawInputSet"
+      }
+    ],
+    "ReasoningChain": [
+      {
+        "reasoning_chain_hash": "797a1f4f02ae6a38d2610f997f42e5f2c0757f7ee1aa8b466154780a4cedfd20",
+        "reasoning_chain_id": "CTI-RCHAIN-000001",
+        "step_ids": [
+          "CTI-STEP-000001",
+          "CTI-STEP-000002",
+          "CTI-STEP-000003",
+          "CTI-STEP-000004",
+          "CTI-STEP-000005",
+          "CTI-STEP-000006",
+          "CTI-STEP-000007",
+          "CTI-STEP-000008",
+          "CTI-STEP-000009",
+          "CTI-STEP-000010"
+        ],
+        "type": "ReasoningChain"
+      }
+    ],
+    "ReasoningStep": [
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-SIN-000001"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000001"
+        ],
+        "input_state_ids": [],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "Canonical input acquired"
+        },
+        "operation": "ACQUIRE",
+        "output_state_id": "CTI-STATE-000001",
+        "premise_ids": [],
+        "sequence_index": 1,
+        "step_id": "CTI-STEP-000001",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-ESET-000001",
+          "CTI-EVID-000001",
+          "CTI-EVID-000002",
+          "CTI-EVID-000003"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000002"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000001"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "Raw records normalized into typed evidence"
+        },
+        "operation": "NORMALIZE",
+        "output_state_id": "CTI-STATE-000002",
+        "premise_ids": [],
+        "sequence_index": 2,
+        "step_id": "CTI-STEP-000002",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-CSTATE-000001",
+          "CTI-PROB-000001",
+          "CTI-PROP-000001",
+          "CTI-PROP-000002",
+          "CTI-PROP-000003",
+          "CTI-PROP-000004",
+          "CTI-TSTATE-000001"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000003",
+          "CTI-STATE-000004",
+          "CTI-STATE-000005"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000002"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "Current and target states formalized"
+        },
+        "operation": "FORMALIZE",
+        "output_state_id": "CTI-STATE-000005",
+        "premise_ids": [],
+        "sequence_index": 3,
+        "step_id": "CTI-STEP-000003",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-PGRAPH-000001",
+          "CTI-PROB-000002"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000006"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000005"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "Acyclic problem graph created with exact proposition-key evidence bindings"
+        },
+        "operation": "DECOMPOSE",
+        "output_state_id": "CTI-STATE-000006",
+        "premise_ids": [],
+        "sequence_index": 4,
+        "step_id": "CTI-STEP-000004",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-GEN-000001",
+          "CTI-GEN-000002",
+          "CTI-GEN-000003",
+          "CTI-HSET-000001",
+          "CTI-HYP-000001",
+          "CTI-HYP-000002",
+          "CTI-HYP-000003",
+          "CTI-HYP-000004",
+          "CTI-INF-000001",
+          "CTI-INF-000002",
+          "CTI-INF-000003"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000007"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000006"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "CTI-GEN-000003",
+          "summary": "Graph-driven rules emitted evidence-bound hypotheses and deterministic BRA receipts"
+        },
+        "operation": "GENERATE",
+        "output_state_id": "CTI-STATE-000007",
+        "premise_ids": [],
+        "sequence_index": 5,
+        "step_id": "CTI-STEP-000005",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-HYP-000001",
+          "CTI-HYP-000002",
+          "CTI-HYP-000003",
+          "CTI-HYP-000004"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000008"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000007"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "EW, CS, CA, and closed weighted score computed"
+        },
+        "operation": "EVALUATE",
+        "output_state_id": "CTI-STATE-000008",
+        "premise_ids": [],
+        "sequence_index": 6,
+        "step_id": "CTI-STEP-000006",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-DED-000001",
+          "CTI-PROP-000001",
+          "CTI-PROP-000002",
+          "CTI-PROP-000003"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000009"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000008"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "CTI-INF-000001",
+          "summary": "Closed inference rules propagated valid structured hypotheses"
+        },
+        "operation": "DEDUCE",
+        "output_state_id": "CTI-STATE-000009",
+        "premise_ids": [],
+        "sequence_index": 7,
+        "step_id": "CTI-STEP-000007",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-CONS-000001",
+          "CTI-PROP-000001"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000010"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000009"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "Structured proposition contradictions resolved by deterministic total order"
+        },
+        "operation": "RESOLVE_CONTRADICTIONS",
+        "output_state_id": "CTI-STATE-000010",
+        "premise_ids": [],
+        "sequence_index": 8,
+        "step_id": "CTI-STEP-000008",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-HYP-000001",
+          "CTI-HYP-000004",
+          "CTI-SSET-000001"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000011"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000010"
+        ],
+        "justification": {
+          "justification_kind": "RULE_APPLICATION",
+          "rule_id": "",
+          "summary": "Single goal-relevant winner selected by the normative total order"
+        },
+        "operation": "CONVERGE",
+        "output_state_id": "CTI-STATE-000011",
+        "premise_ids": [],
+        "sequence_index": 9,
+        "step_id": "CTI-STEP-000009",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      },
+      {
+        "consumed_external_response_ids": [],
+        "emitted_error_ids": [],
+        "emitted_record_ids": [
+          "CTI-VRES-000001"
+        ],
+        "emitted_request_ids": [],
+        "emitted_state_ids": [
+          "CTI-STATE-000012"
+        ],
+        "input_state_ids": [
+          "CTI-STATE-000011"
+        ],
+        "justification": {
+          "justification_kind": "VALIDATION_RESULT",
+          "rule_id": "",
+          "summary": "Canonical validation sequence executed"
+        },
+        "operation": "VALIDATE",
+        "output_state_id": "CTI-STATE-000012",
+        "premise_ids": [],
+        "sequence_index": 10,
+        "step_id": "CTI-STEP-000010",
+        "step_status": "ACTIVE",
+        "supersedes_step_id": "",
+        "type": "ReasoningStep"
+      }
+    ],
+    "SolutionSet": [
+      {
+        "convergence_mode": "SINGLE_WINNER",
+        "ordered_valid_hypothesis_ids": [
+          "CTI-HYP-000004",
+          "CTI-HYP-000001"
+        ],
+        "solution_set_id": "CTI-SSET-000001",
+        "type": "SolutionSet",
+        "winner_hypothesis_id": "CTI-HYP-000004"
+      }
+    ],
+    "State": [
+      {
+        "derived_from_step_id": "CTI-STEP-000001",
+        "payload_container_id": "CTI-SIN-000001",
+        "payload_container_type": "CTISolveInputEnvelope",
+        "state_hash": "49f38a275683e2c22ef9af731f79ca83353f7341b5f45135bd2f84dd53b5c9de",
+        "state_id": "CTI-STATE-000001",
+        "state_kind": "RAW",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000002",
+        "payload_container_id": "CTI-ESET-000001",
+        "payload_container_type": "EvidenceSet",
+        "state_hash": "40c3a89d26edaebb9c3cb63557eac8e64d80f55cdb0085d956956677915951c8",
+        "state_id": "CTI-STATE-000002",
+        "state_kind": "EVIDENCE",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000000",
+        "payload_container_id": "CTI-CSTATE-000001",
+        "payload_container_type": "CurrentStateSnapshot",
+        "state_hash": "0f399f8e22862e17624123984009a974a3efc63f32ba26bfb693b2c91d955c0c",
+        "state_id": "CTI-STATE-000003",
+        "state_kind": "FORMALIZED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000000",
+        "payload_container_id": "CTI-TSTATE-000001",
+        "payload_container_type": "TargetStateSnapshot",
+        "state_hash": "df82472e61ec1371a46b2fdf31715690d9f2230ef60df1992b8d07b5a7e509f5",
+        "state_id": "CTI-STATE-000004",
+        "state_kind": "FORMALIZED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000003",
+        "payload_container_id": "CTI-PROB-000001",
+        "payload_container_type": "ProblemDefinition",
+        "state_hash": "344bb4c1b00c53f485c517c005b3410d66cd1a603aa29ca63c4bb2d7de50ba14",
+        "state_id": "CTI-STATE-000005",
+        "state_kind": "FORMALIZED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000004",
+        "payload_container_id": "CTI-PGRAPH-000001",
+        "payload_container_type": "ProblemGraph",
+        "state_hash": "cf08e97cc6a7ba8f20d47eec5c179deac85ead814b2bd6dc80c643f2a89ccf85",
+        "state_id": "CTI-STATE-000006",
+        "state_kind": "DECOMPOSED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000005",
+        "payload_container_id": "CTI-HSET-000001",
+        "payload_container_type": "HypothesisSet",
+        "state_hash": "4e56b3c46f135f1e1168bcbe9d31c7c96c6095526801c327c238f7dfbe140382",
+        "state_id": "CTI-STATE-000007",
+        "state_kind": "GENERATED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000006",
+        "payload_container_id": "CTI-HSET-000001",
+        "payload_container_type": "HypothesisSet",
+        "state_hash": "c37e3d23a206ab9a465f714190f878a829f9e9bfc48311940e985adaa3b43487",
+        "state_id": "CTI-STATE-000008",
+        "state_kind": "EVALUATED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000007",
+        "payload_container_id": "CTI-DED-000001",
+        "payload_container_type": "DeducedSet",
+        "state_hash": "b72c06250a28e3192b44721c398484722f835088f92218e99d7526fa06a5f708",
+        "state_id": "CTI-STATE-000009",
+        "state_kind": "DEDUCED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000008",
+        "payload_container_id": "CTI-CONS-000001",
+        "payload_container_type": "ConsistentSet",
+        "state_hash": "076442cd4225153729779b6b25be996b725d9c9755e957df45bac360920868c4",
+        "state_id": "CTI-STATE-000010",
+        "state_kind": "RESOLVED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000009",
+        "payload_container_id": "CTI-SSET-000001",
+        "payload_container_type": "SolutionSet",
+        "state_hash": "f85c72002725080f0af400cfc44843561a9f441a3956d401c8f9e725dd692f11",
+        "state_id": "CTI-STATE-000011",
+        "state_kind": "CONVERGED",
+        "type": "State"
+      },
+      {
+        "derived_from_step_id": "CTI-STEP-000010",
+        "payload_container_id": "CTI-VRES-000001",
+        "payload_container_type": "CTIValidationResult",
+        "state_hash": "a0eb51d477dba3453636d28fa252a17c005f107ffb8c0afc3e188c089a28c293",
+        "state_id": "CTI-STATE-000012",
+        "state_kind": "VALIDATED",
+        "type": "State"
+      }
+    ],
+    "TargetPropositionSpec": [
+      {
+        "asserted_value": {
+          "type": "CTIValue",
+          "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+          "value_kind": "ENUM_TOKEN"
+        },
+        "proposition_key": "supermath.repair.construction",
+        "scope": "GLOBAL",
+        "target_proposition_spec_id": "CTI-TPS-000001",
+        "type": "TargetPropositionSpec"
+      }
+    ],
+    "TargetStateSnapshot": [
+      {
+        "proposition_ids": [
+          "CTI-PROP-000004"
+        ],
+        "target_state_snapshot_id": "CTI-TSTATE-000001",
+        "type": "TargetStateSnapshot"
+      }
+    ],
+    "ValidationCheck": [
+      {
+        "check_id": "CTI-CHECK-000001",
+        "check_kind": "SCHEMA_CONFORMANCE",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000002",
+        "check_kind": "IDENTIFIER_UNIQUENESS",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000003",
+        "check_kind": "REFERENCE_INTEGRITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000004",
+        "check_kind": "CANONICAL_ORDERING",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000005",
+        "check_kind": "GRAPH_ACYCLICITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000006",
+        "check_kind": "GRAPH_REACHABILITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000007",
+        "check_kind": "SCORE_REPRODUCIBILITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000008",
+        "check_kind": "CONSTRAINT_SATISFACTION",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000009",
+        "check_kind": "FINAL_CONTRADICTION_ZERO",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000010",
+        "check_kind": "REASONING_COMPLETENESS",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000011",
+        "check_kind": "TERMINATION_COMPLETION",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000012",
+        "check_kind": "STATE_HASH_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000013",
+        "check_kind": "CHAIN_HASH_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000014",
+        "check_kind": "CANONICALIZATION_PROFILE_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000015",
+        "check_kind": "STATUS_COMPATIBILITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000016",
+        "check_kind": "PROFILE_COMPATIBILITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000017",
+        "check_kind": "RULE3_GRAPH_DIGEST_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000018",
+        "check_kind": "RULE3_LINEAGE_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000019",
+        "check_kind": "RULE3_BRA_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000020",
+        "check_kind": "RULE3_EVIDENCE_BINDING_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      },
+      {
+        "check_id": "CTI-CHECK-000021",
+        "check_kind": "RULE3_REGENERATION_VALIDITY",
+        "details": {
+          "detail_kind": "DETERMINISTIC_CHECK",
+          "evidence_ids": [],
+          "message": ""
+        },
+        "status": "PASS",
+        "target_ids": [],
+        "type": "ValidationCheck"
+      }
+    ]
+  },
+  "solution_summary": {
+    "asserted_value": {
+      "type": "CTIValue",
+      "value": "BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+      "value_kind": "ENUM_TOKEN"
+    },
+    "ca": 1.0,
+    "cs": 1.0,
+    "ew": 1.0,
+    "interpretation_labels": [
+      "SUPPORTED"
+    ],
+    "proposition_key": "supermath.repair.construction",
+    "score": 1.0,
+    "statement": "Project target proposition supermath.repair.construction=BOUNDED_OPERATOR_GRAMMAR_SYNTHESIS_WITH_TEMPLATE_COMPATIBILITY",
+    "winner_hypothesis_id": "CTI-HYP-000004"
+  },
+  "solve_output": {
+    "final_state_id": "CTI-STATE-000012",
+    "reasoning_chain_id": "CTI-RCHAIN-000001",
+    "run_id": "CTI-RUN-000001",
+    "schema_id": "CTI-SCHEMA-000001",
+    "solution_set_id": "CTI-SSET-000001",
+    "type": "CTISolveOutput",
+    "validation_result_id": "CTI-VRES-000001"
+  },
+  "standard_id": "STD-CTI-001",
+  "standard_version": "3.2.1",
+  "type": "CTISolveOutputBundle"
+}

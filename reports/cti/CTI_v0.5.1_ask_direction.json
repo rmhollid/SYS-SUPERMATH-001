@@ -1,0 +1,16 @@
+{
+  "continuation_authority": "NONE",
+  "decision_authority": "USER",
+  "directed_action": "Authorize a separate dependency-alignment cycle to qualify CTI v12.0.0 for new repair evidence, preserving historical CTI v3.2.1 evidence.",
+  "directed_scope": null,
+  "directed_version_path": null,
+  "direction_digest": "562e8d877b181966030af09efdd46e97f3a5a4540018df81de1696a06830d8c7",
+  "direction_status": "USER_DIRECTION_RECORDED",
+  "execution_authority": "NONE",
+  "gate_digest": "d8256cd534f1e326535aeac7ef3ffca70fac32a3ac0c951e8485f5d6c0b1ce84",
+  "gate_id": "ASK-GATE-528D9855151EF408",
+  "interface_id": "IFACE_ASK_RECORD_USER_DIRECTION",
+  "mutation_authority": "NONE",
+  "selected_label": "Option 1",
+  "selected_option": 1
+}

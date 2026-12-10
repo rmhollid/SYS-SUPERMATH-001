@@ -1,0 +1,345 @@
+{
+  "errors": [],
+  "execution_authorized": false,
+  "known_normative_gaps": [],
+  "mode": "working-tree",
+  "mutation_authorized": false,
+  "self_test": {
+    "deterministic": true,
+    "implementation_version": "9.0.0",
+    "legacy_compatibility": false,
+    "package_version": "12.0.0",
+    "standard_version": "12.0.0",
+    "status": "PASS",
+    "vectors": [
+      {
+        "actual": "DENIED",
+        "expected": "DENIED",
+        "name": "negative_authority",
+        "pass": true,
+        "valid": true
+      },
+      {
+        "actual": "ALLOWED",
+        "expected": "ALLOWED",
+        "name": "positive_authority",
+        "pass": true,
+        "valid": true
+      },
+      {
+        "name": "irrelevant_evidence_rejected",
+        "pass": true
+      },
+      {
+        "name": "external_input_wait_state",
+        "pass": true
+      },
+      {
+        "name": "external_response_binding",
+        "pass": true
+      },
+      {
+        "name": "external_response_resume_append_only",
+        "pass": true
+      },
+      {
+        "name": "invalid_external_key_rejected",
+        "pass": true
+      },
+      {
+        "name": "question_adapter_weight_profile",
+        "pass": true
+      },
+      {
+        "name": "rule3_graph_generation_and_digest",
+        "pass": true
+      },
+      {
+        "name": "bra64_deterministic_replay",
+        "pass": true
+      },
+      {
+        "name": "unsupported_bra_version_rejected",
+        "pass": true
+      },
+      {
+        "name": "affected_path_regeneration",
+        "pass": true
+      },
+      {
+        "name": "unresolved_assumption_blocks_convergence",
+        "pass": true
+      },
+      {
+        "name": "fixed_point_inference_multi_pass",
+        "pass": true
+      },
+      {
+        "name": "approval_queue_pending_blocks_convergence",
+        "pass": true
+      },
+      {
+        "name": "decision_threshold_098_rejects_weak_winner",
+        "pass": true
+      },
+      {
+        "name": "decision_threshold_098_accepts_fixed_point_deduction_support",
+        "pass": true
+      },
+      {
+        "name": "epistemic_scores_never_equal_one",
+        "pass": true
+      },
+      {
+        "name": "target_definition_not_deduction_provenance",
+        "pass": true
+      },
+      {
+        "name": "inference_constraints_all_static_families",
+        "pass": true
+      },
+      {
+        "name": "score_reproducibility_recomputes_evidence",
+        "pass": true
+      },
+      {
+        "name": "winner_dependency_retraction_blocks_convergence",
+        "pass": true
+      },
+      {
+        "name": "semantic_identity_formalization",
+        "pass": true
+      },
+      {
+        "name": "semantic_classification_distinct",
+        "pass": true
+      },
+      {
+        "name": "semantic_candidate_satisfaction",
+        "pass": true
+      },
+      {
+        "name": "semantic_fluent_irrelevance_rejected",
+        "pass": true
+      },
+      {
+        "name": "semantic_trailing_material_rejected",
+        "pass": true
+      },
+      {
+        "name": "semantic_partial_candidate_unresolved",
+        "pass": true
+      },
+      {
+        "name": "semantic_unresolved_reference_fail_closed",
+        "pass": true
+      },
+      {
+        "name": "semantic_unsupported_wh_fail_closed",
+        "pass": true
+      },
+      {
+        "name": "examine_builds_understanding",
+        "pass": true
+      },
+      {
+        "name": "examine_deterministic",
+        "pass": true
+      },
+      {
+        "name": "examine_authority_neutral",
+        "pass": true
+      },
+      {
+        "name": "engineering_requirement_semantics",
+        "pass": true
+      },
+      {
+        "name": "engineering_prohibition_and_unknown_entity",
+        "pass": true
+      },
+      {
+        "name": "engineering_directionality_preserved",
+        "pass": true
+      },
+      {
+        "name": "information_completion_unknown_value",
+        "pass": true
+      },
+      {
+        "name": "information_completion_missing_evidence",
+        "pass": true
+      },
+      {
+        "name": "information_completion_conflict",
+        "pass": true
+      },
+      {
+        "name": "status_reports_active_release",
+        "pass": true
+      },
+      {
+        "name": "examine_sentence_segmentation",
+        "pass": true
+      },
+      {
+        "name": "examine_requirement_prefix_preservation",
+        "pass": true
+      },
+      {
+        "name": "engineering_quantified_requirement_semantics",
+        "pass": true
+      },
+      {
+        "name": "engineering_fail_closed_semantics",
+        "pass": true
+      },
+      {
+        "name": "engineering_modal_negation_preserved",
+        "pass": true
+      },
+      {
+        "name": "engineering_modal_subject_predicate_separation",
+        "pass": true
+      },
+      {
+        "name": "engineering_copular_property_semantics",
+        "pass": true
+      },
+      {
+        "name": "engineering_relative_clause_event_decomposition",
+        "pass": true
+      },
+      {
+        "name": "engineering_postposed_conditional_scope_preserved",
+        "pass": true
+      },
+      {
+        "name": "engineering_unresolved_reference_fail_closed",
+        "pass": true
+      },
+      {
+        "name": "examine_unresolved_reference_propagation",
+        "pass": true
+      },
+      {
+        "name": "examine_semantic_limit_explicit",
+        "pass": true
+      },
+      {
+        "name": "examine_semantic_unit_identity_unique",
+        "pass": true
+      },
+      {
+        "name": "contextual_reference_single_antecedent",
+        "pass": true
+      },
+      {
+        "name": "contextual_reference_ambiguity_preserved",
+        "pass": true
+      },
+      {
+        "name": "contextual_causal_event_decomposition",
+        "pass": true
+      },
+      {
+        "name": "contextual_entity_identity_classification_separated",
+        "pass": true
+      },
+      {
+        "name": "contextual_document_semantic_graph",
+        "pass": true
+      },
+      {
+        "name": "contextual_stage_records_execution_backed",
+        "pass": true
+      },
+      {
+        "name": "contextual_support_vector_scope",
+        "pass": true
+      },
+      {
+        "name": "contextual_source_span_unique",
+        "pass": true
+      },
+      {
+        "name": "contextual_modal_opaque_scope",
+        "pass": true
+      },
+      {
+        "name": "contextual_determiner_semantics",
+        "pass": true
+      },
+      {
+        "name": "contextual_relative_shared_identity",
+        "pass": true
+      },
+      {
+        "name": "contextual_temporal_before_after",
+        "pass": true
+      },
+      {
+        "name": "contextual_passive_role_normalization",
+        "pass": true
+      },
+      {
+        "name": "contextual_candidate_limit_fail_visible",
+        "pass": true
+      },
+      {
+        "name": "contextual_plural_entity_set_reference",
+        "pass": true
+      },
+      {
+        "name": "canonical_examine_independent_validation",
+        "pass": true
+      },
+      {
+        "name": "cognitive_bridge_permission_checked",
+        "pass": true
+      },
+      {
+        "name": "cognitive_bridge_incomplete_fail_closed",
+        "pass": true
+      },
+      {
+        "name": "cognitive_bridge_multi_requirement_checked",
+        "pass": true
+      },
+      {
+        "name": "cognitive_bridge_compound_fail_closed",
+        "pass": true
+      },
+      {
+        "name": "compliance_bridge_native_three_premise",
+        "pass": true
+      },
+      {
+        "name": "compliance_bridge_missing_evidence_awaits",
+        "pass": true
+      },
+      {
+        "name": "numeric_observation_13.7",
+        "pass": true
+      },
+      {
+        "name": "numeric_observation_19.25",
+        "pass": true
+      },
+      {
+        "name": "numeric_observation_conflict",
+        "pass": true
+      },
+      {
+        "name": "numeric_observation_unit_mismatch",
+        "pass": true
+      },
+      {
+        "name": "numeric_observation_partial",
+        "pass": true
+      }
+    ]
+  },
+  "status": "PASS",
+  "warnings": []
+}

@@ -1,0 +1,29 @@
+{
+  "baseline_sha256": "d24374b43fcba56c1dfb524933ce15546e3ff9d16c1cf27f73c22990dde58216",
+  "observed_duplicate_engine_bindings": [
+    {
+      "path": "prg/supermath_runtime_v0.5.4.py",
+      "sha256": "e9431dabc11e23f41c90dd22dd18225209be71c7010d8a410023cecfa31e8fac",
+      "binding_paths": [
+        "def construction(root):return load(root/'prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py','construction_v022')",
+        "def compiler(root):return load(root/'prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py','compiler_v013')",
+        "def evaluator(root):return load(root/'prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py','evaluator_v013')",
+        "def adaptive(root):return load(root/'prg/engines/supermath_adaptive_search_v0.1.0.py','adaptive_v010')",
+        "def scaled(root):return load(root/'prg/engines/supermath_scaled_search_v0.1.1.py','scaled_v011')"
+      ]
+    },
+    {
+      "path": "prg/batch/supermath_batch_runner_v0.3.7.py",
+      "sha256": "66353bc6bcd23f58baccd37b9a982e31733fa2c634c58038e1ea045925962e06",
+      "binding_paths": [
+        "job=admission(raw);construction=load(root/\"prg/engines/cpog_construction/supermath_construction_engine_v0.2.2.py\",\"construction_v022\");compiler=load(root/\"prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.3.py\",\"tokenizer_compiler_v013\");evaluator=load(root/\"prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.3.py\",\"tokenizer_evaluator_v013\")"
+      ]
+    }
+  ],
+  "hook_boundary": {
+    "path": "prg/hooks/supermath_ai_hook_contract_v0.1.3.py",
+    "sha256": "b63e2aae2838f5dfd64d579e9655e90912d163940b3db85bd6072989918bf619",
+    "observation": "admission only; no mathematical dispatch"
+  },
+  "scope": "Shared fixed operation table for current runtime and existing batch operations; retain input limits, result envelopes, batch order and admission, hook authority, algorithm bytes and direct adapters."
+}

@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.5.4
+DATE: 2026-12-09
+STATUS: REVIEW
+CHANGE scaled-search iterator to a lexicographic odometer with bounded axis-state allocation. KEEP numerical selection semantics, input budgets, strict admission and history.

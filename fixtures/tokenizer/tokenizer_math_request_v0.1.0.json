@@ -1,0 +1,124 @@
+{
+  "format": "supermath-tokenizer-request/v1",
+  "governance": {
+    "external_execution": false,
+    "protected_action": false,
+    "theorem_claim": false,
+    "training_execution": false
+  },
+  "problem": {
+    "assumptions": [
+      "Measures are normalized to [0,1]."
+    ],
+    "candidate_limit": 5,
+    "constraints": [
+      {
+        "id": "exact_decode",
+        "kind": "hard",
+        "statement": "Exact byte reconstruction"
+      },
+      {
+        "id": "finite_vocabulary",
+        "kind": "hard",
+        "statement": "Vocabulary remains bounded"
+      },
+      {
+        "id": "deterministic_replay",
+        "kind": "hard",
+        "statement": "Identical inputs replay identically"
+      },
+      {
+        "id": "training_cost",
+        "kind": "soft",
+        "penalty_weight": 1,
+        "statement": "Prefer lower measured training cost"
+      }
+    ],
+    "domain": "reversible hierarchical tokenization",
+    "format": "supermath-problem/v1",
+    "goal": "Construct candidate token-promotion objectives preserving exact bytes and lineage.",
+    "governance": {
+      "external_execution": false,
+      "protected_action": false,
+      "theorem_claim": false
+    },
+    "measures": [
+      {
+        "description": "Observed corpus frequency",
+        "direction": "maximize",
+        "id": "frequency",
+        "normalization": "unit_interval",
+        "priority": 1,
+        "weight": 2
+      },
+      {
+        "description": "Bytes saved",
+        "direction": "maximize",
+        "id": "compression_gain",
+        "normalization": "unit_interval",
+        "priority": 2,
+        "weight": 3
+      },
+      {
+        "description": "Boundary persistence",
+        "direction": "maximize",
+        "id": "boundary_stability",
+        "normalization": "unit_interval",
+        "priority": 3,
+        "weight": 2
+      },
+      {
+        "description": "Cross-document continuity proxy",
+        "direction": "maximize",
+        "id": "semantic_continuity",
+        "normalization": "unit_interval",
+        "priority": 4,
+        "weight": 2
+      },
+      {
+        "description": "Exact decode error",
+        "direction": "minimize",
+        "id": "reconstruction_error",
+        "normalization": "unit_interval",
+        "priority": 0,
+        "weight": 5
+      },
+      {
+        "description": "Context ambiguity",
+        "direction": "minimize",
+        "id": "ambiguity_cost",
+        "normalization": "unit_interval",
+        "priority": 5,
+        "weight": 1
+      }
+    ],
+    "primitives": [
+      "utf8_byte",
+      "unicode_codepoint",
+      "candidate_span",
+      "context_window",
+      "semantic_anchor"
+    ],
+    "problem_id": "STSF-TOKENIZER-MATH-001",
+    "profiles": [
+      "weighted_sum",
+      "gated_weighted_sum",
+      "lexicographic",
+      "pareto",
+      "robust_floor"
+    ]
+  },
+  "request_id": "STSF-TOKENIZER-BLUEPRINT-001",
+  "settings": {
+    "base_alphabet": "utf8_bytes",
+    "context_window_bytes": 64,
+    "lineage_policy": "content_addressed_recursive",
+    "max_span_bytes": 16,
+    "normalization_policy": "raw_utf8_bytes",
+    "reserved_token_count": 16,
+    "segmentation_profile": "dynamic_programming",
+    "tie_break_policy": "anchor_length_bytes",
+    "update_policy": "append_retire",
+    "vocabulary_limit": 32768
+  }
+}

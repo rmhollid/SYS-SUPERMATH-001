@@ -1,0 +1,25 @@
+{
+  "format": "supermath-construction-behavior-vectors/v1",
+  "vectors": [
+    {
+      "expected_candidate_count": 5,
+      "expected_status": "PASS",
+      "id": "VALID_TOKENIZER",
+      "input": "fixtures/construction/tokenizer_problem_v0.1.0.json"
+    },
+    {
+      "expected_status": "FAIL",
+      "id": "REJECT_THEOREM_CLAIM",
+      "mutation": {
+        "governance.theorem_claim": true
+      }
+    },
+    {
+      "expected_status": "FAIL",
+      "id": "REJECT_DUPLICATE_MEASURE",
+      "mutation": {
+        "measures[1].id": "frequency"
+      }
+    }
+  ]
+}

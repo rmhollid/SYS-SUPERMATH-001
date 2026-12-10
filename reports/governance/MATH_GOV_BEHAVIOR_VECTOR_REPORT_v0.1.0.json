@@ -1,0 +1,103 @@
+{
+  "audit_hash_sha256": "e81b85361a7bdaa34295f06e3354c301e8a56bae3119745dd264e4d44aee7be6",
+  "failed_count": 0,
+  "fixture_path": "fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json",
+  "passed_count": 6,
+  "report_id": "MATH-GOV-BEHAVIOR-VECTOR-REPORT-001",
+  "result_count": 6,
+  "results": [
+    {
+      "behavior_vector_id": "BV-MGOV-001-VALID-TRAVERSAL",
+      "expected_activation_claim_allowed": false,
+      "expected_blockers": [],
+      "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+      "name": "valid traversal authorization",
+      "observed_activation_claim_allowed": false,
+      "observed_audit_hash_sha256": "3f2fd8002be32971943bbbda4cc14c98917530394c0d14701d5c690a06a33a31",
+      "observed_blockers": [],
+      "observed_decision": "APPROVE_WITH_CONSTRAINTS",
+      "passed": true
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-002-SELF-CERTIFICATION",
+      "expected_activation_claim_allowed": false,
+      "expected_blockers": [
+        "BLOCKED_SELF_CERTIFICATION"
+      ],
+      "expected_decision": "QUARANTINE",
+      "name": "quarantine self-certifying promotion",
+      "observed_activation_claim_allowed": false,
+      "observed_audit_hash_sha256": "7b29dd4859d62acf548c6c0a14c822c794886678e0fc8b02e7e97170fcbddf88",
+      "observed_blockers": [
+        "BLOCKED_SELF_CERTIFICATION"
+      ],
+      "observed_decision": "QUARANTINE",
+      "passed": true
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-003-UNVERIFIED-THEOREM",
+      "expected_activation_claim_allowed": false,
+      "expected_blockers": [
+        "REJECTED_ILLEGAL_PROMOTION"
+      ],
+      "expected_decision": "DENY",
+      "name": "deny unverified theorem promotion",
+      "observed_activation_claim_allowed": false,
+      "observed_audit_hash_sha256": "1192d4918675585deb8d733132572cd1843dece599cbc5a2318ae136cef37e5d",
+      "observed_blockers": [
+        "REJECTED_ILLEGAL_PROMOTION"
+      ],
+      "observed_decision": "DENY",
+      "passed": true
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-004-MISSING-EVIDENCE",
+      "expected_activation_claim_allowed": false,
+      "expected_blockers": [
+        "BLOCKED_MISSING_EVIDENCE"
+      ],
+      "expected_decision": "REQUIRE_VALIDATION",
+      "name": "require validation when evidence is missing",
+      "observed_activation_claim_allowed": false,
+      "observed_audit_hash_sha256": "13a01e423a5d8891d0a15ee65cf24d6c0392b7b02eee737752b699ec95a34872",
+      "observed_blockers": [
+        "BLOCKED_MISSING_EVIDENCE"
+      ],
+      "observed_decision": "REQUIRE_VALIDATION",
+      "passed": true
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-005-VERIFIED-EXTERNAL-CLAIM",
+      "expected_activation_claim_allowed": false,
+      "expected_blockers": [],
+      "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+      "name": "approve verified external claim with constraints",
+      "observed_activation_claim_allowed": false,
+      "observed_audit_hash_sha256": "d3781d7500de2b08e8318c6e24b3153d9f2e25b6a5e196eb788fc968eaaefd71",
+      "observed_blockers": [],
+      "observed_decision": "APPROVE_WITH_CONSTRAINTS",
+      "passed": true
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-006-UNVERIFIED-EXTERNAL-CLAIM",
+      "expected_activation_claim_allowed": false,
+      "expected_blockers": [
+        "REJECTED_UNVERIFIED_EXTERNAL_CLAIM"
+      ],
+      "expected_decision": "DENY",
+      "name": "deny unverified external claim",
+      "observed_activation_claim_allowed": false,
+      "observed_audit_hash_sha256": "d4a76042aae4c2b4fdd1e582f2b009e6addcdd179647072346e7a0e1ff899726",
+      "observed_blockers": [
+        "REJECTED_UNVERIFIED_EXTERNAL_CLAIM"
+      ],
+      "observed_decision": "DENY",
+      "passed": true
+    }
+  ],
+  "runtime_id": "math_gov_protected_action_validator",
+  "runtime_version": "0.1.0",
+  "standard_id": "STD-MATH-GOV-001",
+  "standard_version": "0.1.0",
+  "status": "PASS"
+}

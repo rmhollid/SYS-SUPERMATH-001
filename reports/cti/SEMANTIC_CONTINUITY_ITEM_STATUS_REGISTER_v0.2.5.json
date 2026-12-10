@@ -1,0 +1,184 @@
+{
+  "audit_hash_sha256": "1afaf574bcb478dd8cb87680b071a15d42896888f06bc168d1d84ea3f0fdfa14",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.2.5",
+  "records": [
+    {
+      "certification_boundary": "Draft standard exists; not theorem/proof certified.",
+      "cti_status": "COMPLETE_APPLIED",
+      "evidence_artifact": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+      "item_id": "SEMCONT-ITEM-001",
+      "must_not_claim": "external mathematical truth certification",
+      "next_action_required": false,
+      "title": "Generate STD-MATH-SEMANTIC-CONTINUITY-001 artifact"
+    },
+    {
+      "certification_boundary": "Package incremented to v0.2.3 for semantic-continuity artifact; v0.2.4 adds status register.",
+      "cti_status": "COMPLETE_APPLIED",
+      "evidence_artifact": "CHANGELOG_v0.2.3.txt",
+      "item_id": "SEMCONT-ITEM-002",
+      "must_not_claim": "external mathematical truth certification",
+      "next_action_required": false,
+      "title": "Increment Supermath package after semantic-continuity decisions"
+    },
+    {
+      "certification_boundary": "Machine-readable transition table exists; runtime transition enforcement remains separate unless bound by validator.",
+      "cti_status": "COMPLETE_APPLIED_MACHINE_READABLE",
+      "evidence_artifact": "validation/continuity/SemanticGovernanceTransitionTable_v0.1.0.json",
+      "item_id": "SEMCONT-ITEM-003",
+      "must_not_claim": "external mathematical truth certification",
+      "next_action_required": false,
+      "title": "Write semantic-governance state machine into standard"
+    },
+    {
+      "certification_boundary": "Schema exists; field validation is minimal and not certification-grade.",
+      "cti_status": "PARTIAL_APPLIED_SCHEMA_ONLY",
+      "evidence_artifact": "schemas/continuity/InvariantAnchorRecord.schema.json",
+      "item_id": "SEMCONT-ITEM-004",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Create invariant-anchor data model schema fields and serialization"
+    },
+    {
+      "certification_boundary": "Algorithms included as draft normative text; deeper runtime vectors pending.",
+      "cti_status": "COMPLETE_DRAFT_TEXT",
+      "evidence_artifact": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+      "item_id": "SEMCONT-ITEM-005",
+      "must_not_claim": "external mathematical truth certification",
+      "next_action_required": false,
+      "title": "Formalize fracture/reconstruction algorithms"
+    },
+    {
+      "certification_boundary": "Model basis exists; reinforcement failure condition remains open.",
+      "cti_status": "PARTIAL_DRAFT_MODEL",
+      "evidence_artifact": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+      "item_id": "SEMCONT-ITEM-006",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Complete recursive reinterpretation pressure model"
+    },
+    {
+      "certification_boundary": "Decision pending; do not assume final wording.",
+      "cti_status": "OPEN_DECISION_REQUIRED",
+      "evidence_artifact": "validation/cti/MATH_SEMANTIC_CONTINUITY_DECISION_LOG_v0.1.0.json",
+      "item_id": "SEMCONT-ITEM-007",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Select reinforcement failure condition"
+    },
+    {
+      "certification_boundary": "No dedicated event/audit schema yet.",
+      "cti_status": "OPEN_NOT_CREATED",
+      "evidence_artifact": null,
+      "item_id": "SEMCONT-ITEM-008",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Define semantic continuity audit/event records"
+    },
+    {
+      "certification_boundary": "InvariantAnchorRecord exists; event/audit and state-transition schemas remain open.",
+      "cti_status": "PARTIAL_APPLIED",
+      "evidence_artifact": "schemas/continuity/InvariantAnchorRecord.schema.json",
+      "item_id": "SEMCONT-ITEM-009",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Create semantic continuity schemas"
+    },
+    {
+      "certification_boundary": "Validator exists and self-tests, but coverage is not certification-grade.",
+      "cti_status": "PARTIAL_APPLIED_STUB",
+      "evidence_artifact": "prg/continuity/semantic_continuity_validator_v0.1.0.py",
+      "item_id": "SEMCONT-ITEM-010",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Create semantic continuity runtime validator"
+    },
+    {
+      "certification_boundary": "No dedicated behavior vectors for continuity validator yet.",
+      "cti_status": "OPEN_NOT_CREATED",
+      "evidence_artifact": null,
+      "item_id": "SEMCONT-ITEM-011",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Create semantic continuity behavior-vector fixtures"
+    },
+    {
+      "certification_boundary": "CI checks existence/self-test; schema semantics and behavior vectors still pending.",
+      "cti_status": "PARTIAL_APPLIED",
+      "evidence_artifact": "reports/ci/SUPERMATH_CI_REPORT_v0.2.3.json",
+      "item_id": "SEMCONT-ITEM-012",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Update CI to validate semantic-continuity artifacts"
+    },
+    {
+      "certification_boundary": "Draft exists; further HLANG binding can still improve it.",
+      "cti_status": "COMPLETE_APPLIED",
+      "evidence_artifact": "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+      "item_id": "SEMCONT-ITEM-013",
+      "must_not_claim": "external mathematical truth certification",
+      "next_action_required": false,
+      "title": "Create STD-MATHLANG-001"
+    },
+    {
+      "certification_boundary": "AI hook contract exists, but semantic continuity envelope binding is not wired.",
+      "cti_status": "OPEN_NOT_INTEGRATED",
+      "evidence_artifact": "schemas/ai/AIHookRequest.schema.json",
+      "item_id": "SEMCONT-ITEM-014",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Make AI hooks use semantic continuity envelopes"
+    },
+    {
+      "certification_boundary": "CLI/GUI scaffolds exist but lack dedicated inspection workflows.",
+      "cti_status": "OPEN_NOT_INTEGRATED",
+      "evidence_artifact": "prg/cli/supermath_cli_v0.1.0.py",
+      "item_id": "SEMCONT-ITEM-015",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Expose semantic continuity inspection in CLI/GUI"
+    },
+    {
+      "certification_boundary": "Prime Boundary exists; semantic continuity binding not yet encoded.",
+      "cti_status": "OPEN_NOT_INTEGRATED",
+      "evidence_artifact": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+      "item_id": "SEMCONT-ITEM-016",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Bind Prime Boundary to semantic continuity"
+    },
+    {
+      "certification_boundary": "Math Gov exists; semantic-continuity protected-action mapping remains open.",
+      "cti_status": "OPEN_NOT_INTEGRATED",
+      "evidence_artifact": "spec/governance/STD-MATH-GOV-001_v0.1.0.txt",
+      "item_id": "SEMCONT-ITEM-017",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Integrate Math Gov protected actions with semantic continuity"
+    },
+    {
+      "certification_boundary": "Indexes were updated in v0.2.3; v0.2.4 adds explicit status register and manifest.",
+      "cti_status": "PARTIAL_APPLIED",
+      "evidence_artifact": "indexes/ARTIFACT_INDEX_v0.2.3.json",
+      "item_id": "SEMCONT-ITEM-018",
+      "must_not_claim": "complete functional certification",
+      "next_action_required": true,
+      "title": "Update package manifest/dependency graph links for semantic-continuity standard"
+    }
+  ],
+  "register_id": "CTI-SEMANTIC-CONTINUITY-STATUS-REGISTER-001",
+  "source_list": "remaining semantic continuity issue list from conversation",
+  "status_policy": "Statuses distinguish complete draft artifacts from partial scaffolds and open implementation work. No item grants proof, theorem, or production certification unless separately validated.",
+  "summary": {
+    "COMPLETE_APPLIED": 3,
+    "COMPLETE_APPLIED_MACHINE_READABLE": 1,
+    "COMPLETE_DRAFT_TEXT": 1,
+    "OPEN_DECISION_REQUIRED": 1,
+    "OPEN_NOT_CREATED": 2,
+    "OPEN_NOT_INTEGRATED": 4,
+    "PARTIAL_APPLIED": 3,
+    "PARTIAL_APPLIED_SCHEMA_ONLY": 1,
+    "PARTIAL_APPLIED_STUB": 1,
+    "PARTIAL_DRAFT_MODEL": 1
+  }
+}

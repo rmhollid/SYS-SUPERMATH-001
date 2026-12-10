@@ -1,0 +1,9 @@
+STD-SUPERMATH-001_v0.1.3 scaffold map
+
+Added in v0.1.3:
+- schemas/governance/ProtectedMathematicalAction.schema.json
+- validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt
+- spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt binding note
+
+Purpose:
+Add schema-first validator rules for protected mathematical actions under STD-MATH-GOV-001.

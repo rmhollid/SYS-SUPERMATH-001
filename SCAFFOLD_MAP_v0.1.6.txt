@@ -1,0 +1,14 @@
+# STD-SUPERMATH-001 v0.1.6 Scaffold Map
+
+Added operational surfaces:
+- prg/cli/supermath_cli_v0.1.0.py
+- prg/gui/supermath_gui_stub_v0.1.0.py
+- prg/hooks/supermath_ai_hook_contract_v0.1.0.py
+- prg/batch/supermath_batch_runner_stub_v0.1.0.py
+- schemas/interfaces/SupermathOperationalSurface.schema.json
+- schemas/interfaces/SupermathBatchJob.schema.json
+- fixtures/batch/sample_batch_job_v0.1.0.json
+- validation/ops/OPERATIONAL_SURFACE_VALIDATION_v0.1.0.txt
+- reports/ops/*.json
+
+All surfaces are staged/dry-run/proposal-only unless governed execution is later approved.
