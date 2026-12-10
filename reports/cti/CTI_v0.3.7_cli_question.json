@@ -1,0 +1,40 @@
+{
+  "domain": "software_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "observed_at": "2026-07-23T00:00:00Z",
+      "proposition_key": "repair.cli.design",
+      "reliability_score": 1.0,
+      "source_label": "CONFIRMED_DEFECT_EVIDENCE_AND_NATIVE_DESIGN_REVIEW",
+      "value": "MUTUALLY_EXCLUSIVE_MODES_WITH_ENFORCED_TIMEOUT"
+    },
+    {
+      "confidence": 0.78,
+      "observed_at": "2026-07-23T00:00:00Z",
+      "proposition_key": "repair.cli.design",
+      "reliability_score": 1.0,
+      "source_label": "CONFIRMED_DEFECT_EVIDENCE_AND_NATIVE_DESIGN_REVIEW",
+      "value": "DOCUMENTED_PRECEDENCE"
+    },
+    {
+      "confidence": 0.35,
+      "observed_at": "2026-07-23T00:00:00Z",
+      "proposition_key": "repair.cli.design",
+      "reliability_score": 1.0,
+      "source_label": "CONFIRMED_DEFECT_EVIDENCE_AND_NATIVE_DESIGN_REVIEW",
+      "value": "WATCHDOG_WITHOUT_MODE_REJECTION"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which repair design should resolve the confirmed Supermath cli defects while preserving unaffected behavior?",
+  "target": {
+    "proposition_key": "repair.cli.design",
+    "value": "MUTUALLY_EXCLUSIVE_MODES_WITH_ENFORCED_TIMEOUT"
+  }
+}

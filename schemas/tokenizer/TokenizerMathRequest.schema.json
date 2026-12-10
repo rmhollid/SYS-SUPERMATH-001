@@ -1,0 +1,106 @@
+{
+  "$id": "TokenizerMathRequest.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "supermath-tokenizer-request/v1"
+    },
+    "governance": {
+      "additionalProperties": false,
+      "properties": {
+        "external_execution": {
+          "const": false
+        },
+        "protected_action": {
+          "const": false
+        },
+        "theorem_claim": {
+          "const": false
+        },
+        "training_execution": {
+          "const": false
+        }
+      },
+      "required": [
+        "protected_action",
+        "theorem_claim",
+        "external_execution",
+        "training_execution"
+      ],
+      "type": "object"
+    },
+    "problem": {
+      "$ref": "../construction/MathematicalProblemRecord.schema.json"
+    },
+    "request_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "type": "string"
+    },
+    "settings": {
+      "additionalProperties": false,
+      "properties": {
+        "base_alphabet": {
+          "const": "utf8_bytes"
+        },
+        "context_window_bytes": {
+          "maximum": 8192,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "lineage_policy": {
+          "const": "content_addressed_recursive"
+        },
+        "max_span_bytes": {
+          "maximum": 64,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "normalization_policy": {
+          "const": "raw_utf8_bytes"
+        },
+        "reserved_token_count": {
+          "maximum": 4096,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "segmentation_profile": {
+          "const": "dynamic_programming"
+        },
+        "tie_break_policy": {
+          "const": "anchor_length_bytes"
+        },
+        "update_policy": {
+          "const": "append_retire"
+        },
+        "vocabulary_limit": {
+          "maximum": 1000000,
+          "minimum": 512,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "base_alphabet",
+        "max_span_bytes",
+        "vocabulary_limit",
+        "reserved_token_count",
+        "context_window_bytes",
+        "normalization_policy",
+        "segmentation_profile",
+        "tie_break_policy",
+        "lineage_policy",
+        "update_policy"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "format",
+    "request_id",
+    "problem",
+    "settings",
+    "governance"
+  ],
+  "type": "object"
+}

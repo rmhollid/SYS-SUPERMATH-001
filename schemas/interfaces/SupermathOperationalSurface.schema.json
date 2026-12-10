@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SupermathOperationalSurface",
+  "type": "object",
+  "required": ["surface_id", "surface_type", "authority_scope", "protected_actions_allowed"],
+  "properties": {
+    "surface_id": {"type":"string"},
+    "surface_type": {"enum":["CLI","GUI","AI_HOOK","BATCH_RUNNER"]},
+    "authority_scope": {"enum":["OBSERVATION_ONLY","PROPOSAL_ONLY","DRY_RUN_ONLY","GOVERNED_EXECUTION"]},
+    "protected_actions_allowed": {"type":"boolean"},
+    "required_governance_standard": {"type":"string"},
+    "entrypoint": {"type":"string"}
+  }
+}

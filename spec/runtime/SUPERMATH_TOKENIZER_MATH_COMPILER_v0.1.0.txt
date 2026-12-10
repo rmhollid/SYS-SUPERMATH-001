@@ -1,0 +1,52 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_TOKENIZER_MATH_COMPILER"
+CATEGORY: "STSF_PROGRAM_STANDARD"
+IDENTIFIER: "PRG-SUPERMATH-TOKENIZER-MATH-001"
+VERSION: "0.1.0"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-11"
+COMPATIBILITY: "STSF==7.8.23"
+
+# 2. PURPOSE_SCOPE
+Defines the deterministic proposal-only domain compiler that transforms one validated Supermath tokenizer request into complete tokenizer mathematical blueprints.
+
+# 3. DEFINITIONS
+REQUEST: A nested generic mathematical problem plus closed tokenizer settings. BLUEPRINT: One complete tokenizer architecture derived from one generic construction profile. BASE ALPHABET: The permanent 256 raw-byte tokens. ANCHOR: Content-addressed lineage identity. RUNTIME ID: A compact operational label that may differ between vocabulary releases.
+
+# 4. SYSTEM_OVERVIEW
+VALIDATE_REQUEST -> CONSTRUCT_GENERIC_CANDIDATES -> BIND_BYTE_ALPHABET -> FORM_SPAN_SET -> BIND_EVIDENCE -> GATE_FEASIBILITY -> COMPILE_PROFILE_ORDER -> BUILD_VOCABULARY_RULE -> BUILD_ANCHOR_RULE -> BUILD_SEGMENTATION -> BUILD_DECODE -> BUILD_EVOLUTION -> HASH -> EMIT.
+
+# 5. ARCHITECTURE
+One standard-library Python entrypoint imports the versioned package-owned construction engine, validates a closed request, emits five profile-specific blueprints, provides self-test and CLI surfaces, and never performs corpus or training execution.
+
+# 6. INTERFACE_DEFINITIONS
+--request PATH compiles blueprints. --validate-only validates and normalizes the request. --self-test runs bounded behavior checks. --root PATH binds the package root. --out PATH writes the same JSON emitted to standard output.
+
+# 7. DATA_MODELS
+Input conforms to TokenizerMathRequest.schema.json. Output conforms to TokenizerMathBlueprintSet.schema.json. Every blueprint contains twelve mathematical objects, invariants, algorithm steps, complexity bounds, measurement requirements, validation boundaries, identifiers, and hashes.
+
+# 8. ALGORITHMIC_FORMALISM
+B0={byte(v)|v in 0..255}. S_L(C) contains contiguous spans of length two through L. F(span) is the product of hard-constraint indicators. Each generic candidate defines a profile order prec_p completed by ascending semantic anchor, byte length, and byte payload. V_p is reserved tokens union B0 union the first bounded feasible spans under prec_p. DP_p encodes by lexicographically minimizing token count, rank sum, and anchor sequence. decode concatenates stored bytes. Evolution preserves anchors and does not reuse retired IDs.
+
+# 9. DEPENDENCIES
+Python standard library only plus package-owned supermath_construction_engine_v0.1.0.py. Conceptual authorities are CPOG, BRA, Decode, Math Governance, Semantic Continuity, and the parent Supermath package standard.
+
+# 10. CONSTRAINTS
+Only raw UTF-8 byte alphabet, bounded dynamic-programming segmentation, content-addressed lineage, deterministic anchor-length-byte tie-break, and append-retire evolution are admitted in this version. Vocabulary capacity must exceed reserved count plus 256. Training, theorem, external execution, and protected actions must be false.
+
+# 11. FAILURE_MODES
+Malformed JSON, unknown field, invalid identifier, nested problem failure, unsupported policy, invalid integer bound, vocabulary capacity failure, span-context inconsistency, missing construction engine, unsupported candidate profile, output write failure, or replay mismatch.
+
+# 12. SECURITY_CONSIDERATIONS
+No caller code import, expression evaluation, shell invocation, network access, corpus read, model training, generated-code execution, or hidden randomness is permitted. Inputs and formulas remain inert JSON data.
+
+# 13. VALIDATION_CRITERIA
+The canonical fixture emits five unique deterministic blueprints. Every blueprint contains exactly twelve required mathematical objects including exact decode and semantic anchor. Invalid vocabulary capacity and enabled training execution fail closed. Two canonical executions emit byte-identical JSON.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep mathematical objects explicit and operationally explained. Do not collapse semantic anchor identity into numeric token ID. Add measurement and training components only as separately governed versioned runtimes consuming emitted blueprints.
+
+# 15. VERSIONING_POLICY
+Any interface, policy, formula, admitted setting, or semantic change increments this compiler version and the parent package version.

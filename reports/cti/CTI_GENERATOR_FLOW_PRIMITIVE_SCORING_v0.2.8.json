@@ -1,0 +1,23 @@
+{
+  "audit_hash_sha256": "7d72c8383eedb1f5401320e8f36c2e09d973b63c47352b8b7660e925c3a07217",
+  "boundary": "Inclusion certifies package record shape and governance requirements only. It does not certify exact global evolution.",
+  "candidate": "GENERATOR_FLOW_PRIMITIVE",
+  "criteria": {
+    "boundedness_control": 0.9,
+    "governance_fit": 0.92,
+    "mathematical_legibility": 0.94,
+    "misuse_resistance": 0.9,
+    "semantic_continuity_fit": 0.89
+  },
+  "decision": "INCLUDE_AS_PRIMITIVE",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.2.8",
+  "rejected_alternatives": [
+    "Add only as informal note",
+    "Promote to top-level theorem",
+    "Add runtime solver without record schema"
+  ],
+  "report_id": "CTI_GENERATOR_FLOW_PRIMITIVE_SCORING",
+  "score": 0.91,
+  "selected_solution": "Add as governed primitive record, not theorem and not exact global solver."
+}

@@ -1,0 +1,142 @@
+{
+  "entrypoint_count": 19,
+  "entrypoints": {
+    "adaptive_search": {
+      "path": "prg/engines/adaptive_search_strict_entry_v0.1.0.py",
+      "structured_status_required": true,
+      "test": [
+        "--self-test"
+      ]
+    },
+    "ai_batch_governance": {
+      "path": "prg/governance/ai_batch_governance_validator_v0.1.3.py",
+      "structured_status_required": true,
+      "test": [
+        "--self-test"
+      ]
+    },
+    "ai_hook": {
+      "path": "prg/hooks/supermath_ai_hook_contract_v0.1.3.py",
+      "structured_status_required": true,
+      "test": [
+        "--root",
+        ".",
+        "--self-test"
+      ]
+    },
+    "batch": {
+      "path": "prg/batch/supermath_batch_runner_v0.3.7.py",
+      "structured_status_required": true,
+      "test": [
+        "--self-test"
+      ]
+    },
+    "ci": {
+      "path": "prg/ci/supermath_ci_runner_v0.5.4.py",
+      "test_mode": "current_process_identity_only"
+    },
+    "cli": {
+      "path": "prg/cli/supermath_cli_v0.5.4.py",
+      "structured_status_required": false,
+      "test": [
+        "--help"
+      ]
+    },
+    "construction": {
+      "path": "prg/engines/cpog_construction/construction_strict_entry_v0.1.0.py",
+      "structured_status_required": true,
+      "test": [
+        "--self-test"
+      ]
+    },
+    "generator_flow": {
+      "path": "prg/primitives/generator_flow_primitive_validator_v0.1.1.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "gui_status": {
+      "path": "prg/gui/supermath_gui_v0.3.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "math_governance": {
+      "path": "prg/governance/math_gov_protected_action_validator_v0.1.1.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "mathlang": {
+      "path": "prg/language/mathlang_qualifier_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "negative_verification": {
+      "path": "prg/validation/supermath_negative_verification_v0.3.7.py",
+      "structured_status_required": true,
+      "test": [
+        "--root",
+        "."
+      ]
+    },
+    "prime_boundary": {
+      "path": "prg/root/prime_boundary_core_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "runtime": {
+      "path": "prg/supermath_runtime_v0.5.4.py",
+      "structured_status_required": true,
+      "test": [
+        "--root",
+        ".",
+        "--self-test"
+      ]
+    },
+    "scaled_search": {
+      "path": "prg/engines/scaled_search_strict_entry_v0.1.1.py",
+      "structured_status_required": true,
+      "test": [
+        "--self-test"
+      ]
+    },
+    "schema_validator": {
+      "path": "prg/validation/supermath_schema_validator_v0.1.2.py",
+      "structured_status_required": true,
+      "test": [
+        "--root",
+        ".",
+        "--self-test"
+      ]
+    },
+    "semantic_continuity": {
+      "path": "prg/continuity/semantic_continuity_validator_v0.1.1.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "tokenizer_compiler": {
+      "path": "prg/engines/tokenizer_math/tokenizer_compiler_strict_entry_v0.1.0.py",
+      "structured_status_required": true,
+      "test": [
+        "--root",
+        ".",
+        "--self-test"
+      ]
+    },
+    "tokenizer_evaluator": {
+      "path": "prg/engines/tokenizer_eval/tokenizer_evaluator_strict_entry_v0.1.0.py",
+      "structured_status_required": true,
+      "test": [
+        "--root",
+        ".",
+        "--self-test"
+      ]
+    }
+  },
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.5.4"
+}

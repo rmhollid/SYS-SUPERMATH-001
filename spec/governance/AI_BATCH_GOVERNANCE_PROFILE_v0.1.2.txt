@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "AI_BATCH_GOVERNANCE_PROFILE"
+CATEGORY: "STSF_GOVERNANCE_PROFILE"
+IDENTIFIER: "AI-BATCH-GOVERNANCE-PROFILE"
+VERSION: "0.1.2"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines strict proposal-only AI-hook and batch admission for Supermath runtime tasks.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, execution, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+REQUEST OR BATCH JOB -> CLOSED VALIDATION -> RISK AND AUTHORITY GATE -> LOCAL PROPOSAL OPERATION OR REJECTION -> AUDIT.
+
+# 5. ARCHITECTURE
+The hook and batch runner route only declared local proposal and validation operations and perform no external action.
+
+# 6. INTERFACE_DEFINITIONS
+Inputs are closed finite records; outputs are deterministic response or batch reports with error envelopes.
+
+# 7. DATA_MODELS
+Identifiers, exact booleans, proposal-only scope, R0 or R1 risk, unique batch task IDs, operation-specific payloads, bounded tasks, and audit hashes are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+AI requests are admitted only under an action allowlist. Batch tasks are validated as a complete closed job, processed in order, and stop on first failure while retaining prior task evidence.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23 and STD-MATH-GOV-001 v0.1.1.
+
+# 10. CONSTRAINTS
+No network, repository mutation, production promotion, protected action, external tool request, or external execution is permitted.
+
+# 11. FAILURE_MODES
+ERR_AI_HOOK_INPUT, ERR_AI_HOOK_AUTHORITY, ERR_BATCH_SCHEMA, ERR_BATCH_DUPLICATE_TASK, ERR_BATCH_OPERATION, ERR_BATCH_AUTHORITY.
+
+# 12. SECURITY_CONSIDERATIONS
+Caller strings remain data and are never executed; standard input is closed and empty input fails deterministically.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation, schema validation, hook self-test, governance self-test, batch self-test, closed-standard-input test, and partial-failure audit pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep operations allowlisted, payloads operation-specific, and report each rejection without discarding prior completed task evidence.
+
+# 15. VERSIONING_POLICY
+Version 0.1.2 supersedes 0.1.1 by binding strict hook governance, deterministic batch admission, and partial failure evidence.

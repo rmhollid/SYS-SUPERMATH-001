@@ -1,0 +1,16 @@
+{
+  "baseline": "0.5.6",
+  "observations": [
+    "CLI subprocess calls close standard input and accept file paths. No persistent serial session is indexed.",
+    "The AI hook stages proposals only.",
+    "The common router has exactly eight fixed mathematical operations, with existing numerical limits.",
+    "Add one local UTF-8 newline-delimited JSON session with closed request envelope, request identifier, bounded frames, sequential response and no execution or mutation authority. Keep AI hook and batch unchanged."
+  ],
+  "source_hashes": {
+    "indexes/RUNTIME_ENTRYPOINT_MAP_v0.5.6.json": "067ec4ae4666b7c728790ff48b37faee8d74e175a171c18456f06f6d24d96bcb",
+    "prg/cli/supermath_cli_v0.5.6.py": "07d08173248d794cae3743a4ecd80d428b85115e2b7e769fd4c19d90c917bcc5",
+    "prg/routing/supermath_program_router_v0.1.0.py": "9ab2172db631ae30d494abb181184e7fa31a6a52b5529c2dcff90c4d0f313ffc",
+    "prg/validation/supermath_strict_json_v0.1.0.py": "0aa2004b7bbe54f3def1b2651d8736ac0422a4f637ec09e4dc712eec95b14641",
+    "spec/STD-SUPERMATH-001_v0.5.6.txt": "203601340f87152835e0c8209332ff7e6e1f822eacf2bc2a7232c4941d6d7a78"
+  }
+}

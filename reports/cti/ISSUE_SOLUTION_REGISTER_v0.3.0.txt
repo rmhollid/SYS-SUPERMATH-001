@@ -1,0 +1,6 @@
+SM-030-001 HIGH APPLIED: CI can pass without validating all active spec documents -> Enumerate all active spec txt docs and require 15 sections or explicit classification; convert AI batch profile to 15-section document.
+SM-030-002 HIGH APPLIED: GUI default path fails in headless/runtime environments -> Add DISPLAY detection and governed JSON GUI_UNAVAILABLE fallback without traceback.
+SM-030-003 MEDIUM APPLIED: Generator-flow schema is too permissive -> Require operator_bound_estimate, close additionalProperties, and use controlled exactness/certification fields.
+SM-030-004 MEDIUM APPLIED: Example audit hash is placeholder-shaped -> Replace zero placeholder with deterministic hash over example record minus audit field.
+SM-030-005 MEDIUM APPLIED: Validation profile requirements are not enforced by machine tests -> Add primitive validator and negative behavior vectors for overstep, missing replay, missing approximation order, exactness overclaim, and placeholder hash.
+SM-030-006 LOW APPLIED: Old active indexes/reports may confuse authority -> Declare current authoritative artifacts in MANIFEST.json and add CI authority pointer check.

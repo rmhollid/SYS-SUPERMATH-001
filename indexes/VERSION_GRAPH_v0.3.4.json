@@ -1,0 +1,17 @@
+{
+  "archive_root": "STD-SUPERMATH-001_v0.3.4",
+  "current_components": {
+    "batch": "0.3.4",
+    "ci": "0.3.4",
+    "cli": "0.3.4",
+    "construction_engine": "0.2.0",
+    "runtime": "0.3.4",
+    "schema_validator": "0.1.0",
+    "tokenizer_corpus_evaluator": "0.1.1",
+    "tokenizer_math_compiler": "0.1.1"
+  },
+  "current_version": "0.3.4",
+  "history_preservation": "Historical artifacts are retained; v0.3.4 indexes are authoritative for current resolution.",
+  "package_id": "STD-SUPERMATH-001",
+  "supersedes": "0.3.3"
+}

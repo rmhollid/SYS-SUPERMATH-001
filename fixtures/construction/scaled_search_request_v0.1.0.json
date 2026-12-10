@@ -1,0 +1,43 @@
+{
+  "axes": [
+    {
+      "kind": "real",
+      "lower": -10,
+      "name": "x",
+      "points": 100001,
+      "upper": 10
+    },
+    {
+      "kind": "integer",
+      "lower": 0,
+      "name": "y",
+      "points": 1000001,
+      "upper": 1000000
+    }
+  ],
+  "budget": 256,
+  "constraints": [
+    {
+      "name": "limit",
+      "scale": 1
+    }
+  ],
+  "format": "supermath-scaled-search-request/v1",
+  "objectives": [
+    {
+      "direction": "minimize",
+      "name": "loss",
+      "scale": 100,
+      "weight": 1
+    },
+    {
+      "direction": "maximize",
+      "name": "benefit",
+      "scale": 100,
+      "weight": 1
+    }
+  ],
+  "observations": [],
+  "pool_size": 128,
+  "strategy": "balanced"
+}

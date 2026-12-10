@@ -1,0 +1,7 @@
+ISSUE_SOLUTION_REGISTER v0.2.8
+
+ADDED ISSUE: SM-028-GENERATOR-FLOW-PRIMITIVE
+STATUS: APPLIED
+CTI_SCORE: 0.91
+SOLUTION: Add GENERATOR_FLOW_PRIMITIVE as a governed SuperMath primitive with boundedness, approximation order, semantic drift measurement, and replay emission.
+BOUNDARY: No exact global evolution certification is claimed.

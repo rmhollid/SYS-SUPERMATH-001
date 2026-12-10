@@ -1,0 +1,99 @@
+{
+  "entrypoint_count": 16,
+  "entrypoints": {
+    "ai_batch_governance": {
+      "path": "prg/governance/ai_batch_governance_validator_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "ai_hook": {
+      "path": "prg/hooks/supermath_ai_hook_contract_v0.1.0.py",
+      "stdin_json": {}
+    },
+    "batch": {
+      "path": "prg/batch/supermath_batch_runner_v0.3.4.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "ci": {
+      "path": "prg/ci/supermath_ci_runner_v0.3.4.py",
+      "test_mode": "self_reference_excluded"
+    },
+    "cli": {
+      "path": "prg/cli/supermath_cli_v0.3.4.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "construction": {
+      "path": "prg/engines/cpog_construction/supermath_construction_engine_v0.2.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "generator_flow": {
+      "path": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "gui_status": {
+      "path": "prg/gui/supermath_gui_v0.3.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "math_governance": {
+      "path": "prg/governance/math_gov_protected_action_validator_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "mathlang": {
+      "path": "prg/language/mathlang_qualifier_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "prime_boundary": {
+      "path": "prg/root/prime_boundary_core_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "runtime": {
+      "path": "prg/supermath_runtime_v0.3.4.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "schema_validator": {
+      "path": "prg/validation/supermath_schema_validator_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "semantic_continuity": {
+      "path": "prg/continuity/semantic_continuity_validator_v0.1.0.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "tokenizer_compiler": {
+      "path": "prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.1.py",
+      "test": [
+        "--help"
+      ]
+    },
+    "tokenizer_evaluator": {
+      "path": "prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.1.py",
+      "test": [
+        "--help"
+      ]
+    }
+  },
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.4"
+}

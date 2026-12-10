@@ -1,0 +1,42 @@
+{
+  "audit_hash_sha256": "df09e221227ef78ed2d0e31a73520836303bca6270f318fac89e9e6a84b6c69d",
+  "checks": [
+    {
+      "check_id": "TOK-EVAL-DETERMINISTIC-REPLAY",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-FIVE-PROFILES",
+      "profile_count": 5,
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-EXACT-DECODE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-NONEMPTY-VOCABULARIES",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-WINNER-BOUND",
+      "status": "PASS",
+      "winner": "TOK-BP-04-0E17A1BFC40F"
+    },
+    {
+      "check_id": "TOK-EVAL-DUPLICATE-DOCUMENT-REJECTED",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-PRODUCTION-PROMOTION-REJECTED",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-CORPUS-BOUND-ENFORCED",
+      "status": "PASS"
+    }
+  ],
+  "evaluator_id": "supermath_tokenizer_corpus_evaluator",
+  "evaluator_version": "0.1.0",
+  "self_test_status": "PASS"
+}

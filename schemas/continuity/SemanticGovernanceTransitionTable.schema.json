@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SemanticGovernanceTransitionTable",
+  "type": "object",
+  "required": ["table_id", "standard_id", "standard_version", "states", "transitions", "prohibited_transitions", "validation_rules"],
+  "properties": {
+    "table_id": {"type": "string"},
+    "standard_id": {"const": "STD-MATH-SEMANTIC-CONTINUITY-001"},
+    "standard_version": {"type": "string"},
+    "table_version": {"type": "string"},
+    "status": {"type": "string"},
+    "purpose": {"type": "string"},
+    "closure_rule": {"type": "string"},
+    "states": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["state_id", "state_class", "meaning"], "properties": {"state_id": {"type":"string"}, "state_class": {"type":"string"}, "meaning": {"type":"string"}, "promotion_allowed": {"type":"boolean"}, "semantic_collapse_allowed": {"type":"boolean"}, "terminal": {"type":"boolean"}}}},
+    "transitions": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["transition_id", "from_state", "to_state", "transition_type", "trigger", "required_evidence", "governance_effect"], "properties": {"transition_id": {"type":"string"}, "from_state": {"type":"string"}, "to_state": {"type":"string"}, "transition_type": {"type":"string"}, "trigger": {"type":"string"}, "required_evidence": {"type":"array", "items":{"type":"string"}}, "governance_effect": {"type":"string"}}}},
+    "prohibited_transitions": {"type": "array", "items": {"type": "object", "required": ["prohibited_id", "from_state", "to_state", "reason"]}},
+    "validation_rules": {"type":"array", "items":{"type":"string"}}
+  }
+}

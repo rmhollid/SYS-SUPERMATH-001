@@ -1,0 +1,21 @@
+SUPERMATH TOKENIZER MATHEMATICS COMPILER VALIDATION PROFILE
+VERSION: 0.1.0
+STATUS: ACTIVE
+TARGET: PRG-SUPERMATH-TOKENIZER-MATH-001_v0.1.0
+
+REQUIRED CHECKS
+1. Request schema and runtime reject unknown top-level, settings, and governance fields.
+2. Nested MathematicalProblemRecord passes the current construction-engine validator.
+3. Only the raw UTF-8 byte alphabet and declared policies are accepted.
+4. Vocabulary capacity exceeds reserved tokens plus all 256 byte tokens.
+5. Maximum span length does not exceed the context window.
+6. Five generic profiles compile into five unique blueprints.
+7. Every blueprint contains all twelve mathematical objects.
+8. Exact decode, semantic anchor, ID assignment, segmentation, and vocabulary evolution are present.
+9. Identical requests emit byte-identical blueprint sets.
+10. Training execution and all other protected actions fail closed.
+11. No corpus measurement, tokenizer training, candidate promotion, or theorem claim occurs.
+12. Fresh-extraction package CI passes.
+
+ACCEPTANCE
+All required checks PASS with deterministic hashes and no undeclared DVA path changes.

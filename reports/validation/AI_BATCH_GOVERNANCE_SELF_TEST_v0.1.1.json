@@ -1,0 +1,44 @@
+{
+  "audit_hash_sha256": "f3396ca52fc214ca60be2a32f7831077728cfabc56a65248845992015623ab6b",
+  "results": [
+    {
+      "case": "ai_pass",
+      "expected": "PASS",
+      "got": "PASS",
+      "passed": true
+    },
+    {
+      "case": "ai_unknown",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "ai_proof_block",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "batch_pass",
+      "expected": "PASS",
+      "got": "PASS",
+      "passed": true
+    },
+    {
+      "case": "batch_bool_bound",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    },
+    {
+      "case": "batch_unknown",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "passed": true
+    }
+  ],
+  "self_test_status": "PASS",
+  "validator_id": "ai_batch_governance_validator",
+  "validator_version": "0.1.1"
+}

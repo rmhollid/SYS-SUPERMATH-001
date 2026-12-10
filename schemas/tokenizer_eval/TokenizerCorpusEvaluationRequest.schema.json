@@ -1,0 +1,142 @@
+{
+  "$id": "TokenizerCorpusEvaluationRequest.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "corpus": {
+      "additionalProperties": false,
+      "properties": {
+        "corpus_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+          "type": "string"
+        },
+        "documents": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "document_id": {
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              },
+              "text": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "document_id",
+              "text"
+            ],
+            "type": "object"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "type": "array"
+        },
+        "encoding": {
+          "const": "utf-8"
+        },
+        "ordering": {
+          "const": "listed"
+        },
+        "representativeness_claim": {
+          "const": false
+        }
+      },
+      "required": [
+        "corpus_id",
+        "encoding",
+        "ordering",
+        "representativeness_claim",
+        "documents"
+      ],
+      "type": "object"
+    },
+    "evaluation_id": {
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "format": {
+      "const": "supermath-tokenizer-evaluation-request/v1"
+    },
+    "governance": {
+      "additionalProperties": false,
+      "properties": {
+        "external_corpus": {
+          "const": false
+        },
+        "optimality_claim": {
+          "const": false
+        },
+        "production_promotion": {
+          "const": false
+        },
+        "theorem_claim": {
+          "const": false
+        }
+      },
+      "required": [
+        "external_corpus",
+        "production_promotion",
+        "optimality_claim",
+        "theorem_claim"
+      ],
+      "type": "object"
+    },
+    "settings": {
+      "additionalProperties": false,
+      "properties": {
+        "context_width": {
+          "maximum": 8,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "evaluation_profile": {
+          "const": "bounded_comparative"
+        },
+        "max_candidate_spans": {
+          "maximum": 1024,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "max_corpus_bytes": {
+          "maximum": 10000000,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "min_occurrences": {
+          "maximum": 1000000,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "promotion_limit": {
+          "maximum": 100000,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "min_occurrences",
+        "promotion_limit",
+        "max_candidate_spans",
+        "max_corpus_bytes",
+        "context_width",
+        "evaluation_profile"
+      ],
+      "type": "object"
+    },
+    "tokenizer_request": {
+      "$ref": "../tokenizer/TokenizerMathRequest.schema.json"
+    }
+  },
+  "required": [
+    "format",
+    "evaluation_id",
+    "tokenizer_request",
+    "corpus",
+    "settings",
+    "governance"
+  ],
+  "title": "TokenizerCorpusEvaluationRequest",
+  "type": "object"
+}

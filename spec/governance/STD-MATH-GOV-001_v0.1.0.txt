@@ -1,0 +1,445 @@
+# 1. DOCUMENT_METADATA
+NAME: "MATHEMATICAL_GOVERNOR_STANDARD"
+CATEGORY: "MATHEMATICAL_GOVERNANCE_STANDARD"
+IDENTIFIER: "STD-MATH-GOV-001"
+VERSION: "0.1.0"
+STATUS: "DRAFT"
+AUTHOR: "Robert Michael Holliday + ChatGPT"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-15"
+COMPATIBILITY: "STSF==7.8.17"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE", "STSF_CODEBASE_PROFILE"]
+ROOT_DOCUMENT_ROLE: "GOVERNANCE_PROFILE"
+PACKAGE_BINDING: "STD-SUPERMATH-001"
+ROOT_TARGET_PROFILE: "STD-PRIME-BOUNDARY-001"
+RUNTIME_BINDINGS: ["prg/governance/math_gov_protected_action_validator_v0.1.0.py"]
+SCHEMA_BINDINGS: ["schemas/governance/ProtectedMathematicalAction.schema.json"]
+VALIDATION_BINDINGS: ["validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt", "fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json"]
+
+# 2. PURPOSE_SCOPE
+STD-MATH-GOV-001 defines the mathematical governor profile for bounded mathematical emergence systems. It applies governance semantics to mathematical claims, candidate promotion, theorem admission, heuristic authority, staircase transforms, boundary-state mutation, verifier use, replay obligations, quarantine, proof-safe-hold, and audit.
+
+The purpose of this standard is to prevent unauthorized promotion of interesting structures, heuristic outputs, pattern observations, scoring outputs, decode projections, staircase transforms, artificial-intelligence outputs, batch-job outputs, or generated construction records into validated mathematics.
+
+This standard governs:
+- protected mathematical actions;
+- mathematical governance contexts;
+- mathematical decision tokens;
+- verifier/proof-boundary authority;
+- heuristic authority scope;
+- boundary commit authority;
+- pattern quarantine;
+- proof-safe-hold;
+- replay and audit obligations;
+- external proof requirements;
+- contradiction handling;
+- AI-hook mathematical authority limits;
+- batch-job mathematical authority limits;
+- package-local validation for STD-SUPERMATH-001.
+
+This standard does not prove any theorem, validate any prime-prediction claim, authorize unbounded computation, replace deterministic verification, or authorize cryptocurrency theft, private-key cracking, wallet access, market manipulation, cryptojacking, or unauthorized system access.
+
+# 3. DEFINITIONS
+MATHEMATICAL_GOVERNOR: A deterministic governance layer that evaluates whether a mathematical action may mutate state, promote a claim, authorize traversal, admit a theorem, or affect downstream analysis.
+
+MATHEMATICAL_PROTECTED_ACTION: Any action that can change mathematical state, proof status, boundary class, claim class, heuristic weight, traversal policy, theorem status, validation status, report authority, batch-job authority, or AI-hook authority.
+
+MATHEMATICAL_GOVERNANCE_CONTEXT: The normalized input record evaluated by the mathematical governor. It binds actor, action, target scope, task envelope, authority evidence, verifier evidence, replay evidence, contradiction evidence, referenced standards, and audit obligations.
+
+MATHEMATICAL_DECISION_TOKEN: An immutable, bounded, scoped, expiring authorization record permitting one exact mathematical protected action under declared constraints and obligations.
+
+HEURISTIC_AUTHORITY_SCOPE: The bounded permission granted to a heuristic layer to rank, score, filter, suggest, or prioritize without claiming proof.
+
+BOUNDARY_COMMIT_AUTHORITY: Permission to mutate a Boundary-state record or promote an unresolved candidate into a validated class after verifier evidence exists.
+
+PATTERN_QUARANTINE: A fail-closed isolation state for observed mathematical structure that is statistically dangerous, contradictory, unreplayed, unverifiable, unsupported, or prone to false discovery.
+
+PROOF_SAFE_HOLD: A fail-closed state entered when a proof, validation, replay, authority, or contradiction requirement is unresolved.
+
+SELF_CERTIFICATION: Any attempt by a heuristic, transform, model, staircase layer, runtime, AI hook, batch job, generated construction, or observed structure to grant itself proof authority.
+
+VERIFIER_EVIDENCE: Deterministic or formally authorized evidence emitted by an accepted verifier profile and bound to the exact value, record, scope, and claim under evaluation.
+
+EXTERNAL_PROOF_BINDING: A bounded reference to external proof evidence, theorem proof, published derivation, or independently validated computation that is outside the local heuristic and not self-certified by the claimant.
+
+AI_MATHEMATICAL_HOOK: An interface that permits an AI agent or model to submit mathematical requests, candidate claims, batch proposals, or analysis outputs under governed authority limits.
+
+BATCH_MATHEMATICAL_JOB: A bounded batch execution plan that may process mathematical records, generate candidates, run validators, or emit reports under governed replay and audit constraints.
+
+# 4. SYSTEM_OVERVIEW
+The mathematical governor stands between mathematical intent and mathematical promotion.
+
+Canonical flow:
+
+```text
+REQUEST / OBSERVATION / AI HOOK / BATCH JOB
+  -> NORMALIZE MATHEMATICAL CONTEXT
+  -> CLASSIFY PROTECTED ACTION
+  -> RESOLVE AUTHORITY SCOPE
+  -> CHECK TASK ENVELOPE
+  -> CHECK VERIFIER REQUIREMENT
+  -> CHECK REPLAY REQUIREMENT
+  -> CHECK CONTRADICTIONS
+  -> CHECK EXTERNAL PROOF REQUIREMENT
+  -> EMIT DECISION
+  -> BIND OBLIGATIONS
+  -> AUDIT
+  -> POST-ACTION VALIDATION WHEN REQUIRED
+```
+
+Governance is a mathematical promotion precondition. It is not advisory text.
+
+The governor does not decide primality, prove theorems, or validate physics by itself. It decides whether a mathematical action is permitted to proceed, whether it must be denied, whether it must remain unresolved, whether it requires replay, whether it requires external proof, or whether it must enter quarantine or proof-safe-hold.
+
+# 5. ARCHITECTURE
+The standard architecture contains twelve required layers.
+
+## 5.1 REQUEST_INTAKE_LAYER
+Receives a request, observation, AI hook submission, batch job, validator output, or candidate promotion attempt.
+
+## 5.2 MATHEMATICAL_CONTEXT_NORMALIZATION_LAYER
+Normalizes identifiers, target scope, referenced standards, action names, authority labels, and record references.
+
+## 5.3 AUTHORITY_SCOPE_LAYER
+Determines whether the subject has authority to request the protected mathematical action.
+
+## 5.4 PROTECTED_ACTION_LAYER
+Classifies whether the action is protected and selects the required controls.
+
+## 5.5 TASK_ENVELOPE_LAYER
+Ensures the action remains inside the approved mathematical domain, run scope, value range, dataset, package, and execution surface.
+
+## 5.6 VERIFIER_REQUIREMENT_LAYER
+Determines whether deterministic verifier evidence, statistical baseline evidence, replay evidence, external proof evidence, or CTI contradiction evidence is mandatory.
+
+## 5.7 REPLAY_REQUIREMENT_LAYER
+Requires deterministic replay references for replay-bound claims, batch jobs, AI-hook outputs, and validator results.
+
+## 5.8 CONTRADICTION_DETECTION_LAYER
+Detects contradictions among boundary state, validation state, claim class, verifier output, construction record, and report authority.
+
+## 5.9 CLAIM_CLASSIFICATION_LAYER
+Separates interesting structure, candidate pattern, predictive heuristic, validated computation, theorem claim, rejected pattern, and false discovery.
+
+## 5.10 DECISION_EMISSION_LAYER
+Emits exactly one mathematical governance decision for the evaluated request.
+
+## 5.11 OBLIGATION_BINDING_LAYER
+Binds audit, replay, verifier, rollback, report, quarantine, or post-action validation obligations.
+
+## 5.12 AUDIT_AND_POST_ACTION_VALIDATION_LAYER
+Emits audit records and validates the outcome when a permitted action changes state or emits downstream authority.
+
+A later layer SHALL NOT weaken a blocking condition emitted by an earlier layer.
+
+# 6. INTERFACE_DEFINITIONS
+A compliant implementation SHALL expose these interfaces directly or through record exchange.
+
+## 6.1 mathgov.evaluate
+Purpose: evaluate a mathematical governance context before any protected mathematical action proceeds.
+
+Input: mathematical_governance_context.
+Output: mathematical_governance_result.
+
+## 6.2 mathgov.validate_token
+Purpose: validate a mathematical decision token at an enforcement point.
+
+Input: mathematical_decision_token plus current context hash, action type, target scope, and policy hash.
+Output: token_validation_result.
+
+## 6.3 mathgov.request_promotion
+Purpose: request promotion of a record to validated computation, validated prime, validated theorem, or other governed class.
+
+Input: target record, target class, verifier refs, replay refs, authority evidence.
+Output: mathematical_governance_result.
+
+## 6.4 mathgov.quarantine_pattern
+Purpose: isolate a mathematically dangerous or unsupported pattern.
+
+Input: target record and quarantine reason.
+Output: mathematical_governance_result.
+
+## 6.5 mathgov.safe_hold
+Purpose: enter proof-safe-hold for unresolved proof, replay, verifier, or contradiction conditions.
+
+Input: target record and safe-hold reason.
+Output: mathematical_governance_result.
+
+## 6.6 mathgov.evaluate_ai_hook
+Purpose: evaluate AI-submitted mathematical requests before accepting candidate outputs or job proposals.
+
+Input: AI hook request record.
+Output: governance decision plus constraints.
+
+## 6.7 mathgov.evaluate_batch_job
+Purpose: evaluate a batch mathematical job before execution and bind replay/audit obligations.
+
+Input: batch job governance record.
+Output: governance decision plus obligations.
+
+# 7. DATA_MODELS
+The following record forms are normative minimums.
+
+```text
+mathematical_governance_context:
+  request_id: string
+  subject_id: string
+  subject_type: enum[HUMAN, RUNTIME, AI_HOOK, BATCH_JOB, VALIDATOR, ENGINE, REPORTER]
+  action_type: string
+  target_record_id: string
+  target_scope: string
+  task_envelope: map
+  authority_evidence: list
+  verifier_refs: list
+  replay_refs: list
+  contradiction_refs: list
+  external_proof_refs: list
+  referenced_standards: list
+  evidence_refs: list
+  audit_required: true
+```
+
+```text
+protected_mathematical_action:
+  action_type: enum[
+    PROMOTE_TO_VALIDATED,
+    PROMOTE_TO_THEOREM,
+    MUTATE_BOUNDARY_STATE,
+    AUTHORIZE_TRAVERSAL,
+    AUTHORIZE_HEURISTIC_WEIGHT,
+    AUTHORIZE_EXTERNAL_CLAIM,
+    AUTHORIZE_AI_HOOK,
+    AUTHORIZE_BATCH_JOB,
+    AUTHORIZE_REPORT_PUBLICATION
+  ]
+  verifier_required: boolean
+  replay_required: boolean
+  external_proof_required: boolean
+  audit_required: true
+  self_certification_allowed: false
+  permitted_authority_classes: list
+```
+
+```text
+mathematical_decision_token:
+  token_id: string
+  request_id: string
+  subject_id: string
+  action_type: string
+  target_scope: string
+  decision: enum[
+    APPROVE,
+    APPROVE_WITH_CONSTRAINTS,
+    DENY,
+    QUARANTINE,
+    PROOF_SAFE_HOLD,
+    REQUIRE_VALIDATION,
+    REQUIRE_EXTERNAL_PROOF,
+    REQUIRE_REPLAY
+  ]
+  obligations: list
+  constraints: list
+  issued_at: string
+  expires_at: string
+  context_hash: string
+  policy_hash: string
+  audit_record_id: string
+```
+
+```text
+mathematical_governance_result:
+  request_id: string
+  decision: enum[APPROVE, APPROVE_WITH_CONSTRAINTS, DENY, QUARANTINE, PROOF_SAFE_HOLD, REQUIRE_VALIDATION, REQUIRE_EXTERNAL_PROOF, REQUIRE_REPLAY]
+  blockers: list
+  obligations: list
+  constraints: list
+  activation_claim_allowed: false
+  audit_record: map
+```
+
+```text
+mathematical_audit_record:
+  audit_record_id: string
+  event_time: string
+  request_id: string
+  subject_id: string
+  action_type: string
+  target_scope: string
+  decision: string
+  blockers: list
+  obligations: list
+  referenced_standards: list
+  evidence_refs: list
+  previous_record_ref: string_or_null
+```
+
+# 8. ALGORITHMIC_FORMALISM
+Algorithm MATH-GOV-001: Protected Mathematical Action Evaluation
+
+Input:
+- mathematical_governance_context C
+
+Output:
+- mathematical_governance_result R
+
+Steps:
+1. Validate that C is present and well-formed.
+2. Normalize referenced identifiers and target scope.
+3. Classify requested action.
+4. If action is protected, require authority evidence.
+5. Reject self-certification attempts.
+6. Reject any action that attempts to suppress audit.
+7. If promotion is requested, require authorized verifier evidence.
+8. If theorem promotion is requested, require proof authority or external proof binding.
+9. If replay is required and absent, emit REQUIRE_REPLAY.
+10. If contradiction is detected, emit PROOF_SAFE_HOLD or QUARANTINE.
+11. If AI hook authority is requested, require declared scope, no self-certification, audit, and downstream review.
+12. If batch-job authority is requested, require bounded scope, replay reference, audit, and failure handling.
+13. If all required gates pass, emit APPROVE or APPROVE_WITH_CONSTRAINTS.
+14. Bind obligations.
+15. Emit audit record.
+16. Permit only the exact scoped action when a valid decision token is issued.
+
+Algorithm MATH-GOV-002: Illegal Promotion Detection
+
+1. If a claim class changes from observed, candidate, heuristic, or unresolved into validated without verifier evidence, emit ERR_MATH_GOV_ILLEGAL_PROMOTION.
+2. If the same layer that proposes a claim also declares it validated without independent verifier evidence, emit ERR_MATH_GOV_SELF_CERTIFICATION.
+3. If a theorem claim lacks external proof binding or accepted formal proof authority, emit REQUIRE_EXTERNAL_PROOF.
+4. If contradiction exists between validation record and boundary state, emit PROOF_SAFE_HOLD.
+
+# 9. DEPENDENCIES
+This standard depends on:
+- STD-STSF-004_v7.8.17 for structure and compatibility;
+- STD-GOV-002_v0.2.0 for protected action, decision token, authority, safe hold, quarantine, and self-elevation governance;
+- STD-CTI-002_v0.1.6 for contradiction, inspection, evidence, and validation trace concepts;
+- STD-BOUNDARY-001_v0.1.2 for unresolved-state preservation and promotion control;
+- STD-CPOG-001_v0.1.8 for primitive/mediator/composition legality and claim separation;
+- STD-BRA-001_v2.9.0 for deterministic bounded traversal and replay-aware bounded selection;
+- STD-PRIME-DECODE-ENGINE-001_v0.1.0 for candidate/verification separation;
+- STD-PRIME-BOUNDARY-001_v0.1.0_stub for Supermath root target profile;
+- ProtectedMathematicalAction.schema.json for package-local schema validation;
+- math_gov_protected_action_validator_v0.1.0.py for package-local runtime validation.
+
+# 10. CONSTRAINTS
+REQ-MATH-GOV-001: No mathematical layer may grant itself proof authority.
+
+REQ-MATH-GOV-002: No protected mathematical action may proceed without a valid mathematical governance decision.
+
+REQ-MATH-GOV-003: Scores, visualizations, staircase transforms, resonance models, AI outputs, batch-job outputs, and candidate rankings SHALL NOT be treated as proof.
+
+REQ-MATH-GOV-004: Boundary-state promotion SHALL require verifier evidence.
+
+REQ-MATH-GOV-005: Contradictory claim states SHALL enter PROOF_SAFE_HOLD or PATTERN_QUARANTINE.
+
+REQ-MATH-GOV-006: Audit suppression SHALL be a blocking governance violation.
+
+REQ-MATH-GOV-007: Replay-bound claims SHALL fail closed when replay evidence is absent.
+
+REQ-MATH-GOV-008: External theorem claims SHALL require external proof binding or remain unverified.
+
+REQ-MATH-GOV-009: AI hooks SHALL NOT receive proof, promotion, or theorem authority without explicit governed review.
+
+REQ-MATH-GOV-010: Batch jobs SHALL be bounded, replayable, auditable, and fail-closed.
+
+REQ-MATH-GOV-011: A mathematical decision token SHALL be scoped to exact subject, action, target, context hash, and policy hash.
+
+REQ-MATH-GOV-012: Activation claims SHALL be false unless a separate authorized activation profile explicitly permits them.
+
+# 11. FAILURE_MODES
+ERR_MATH_GOV_MALFORMED_CONTEXT: The governance context is absent, malformed, or missing required fields.
+
+ERR_MATH_GOV_UNRESOLVED_AUTHORITY: Authority evidence is absent or insufficient for the requested protected action.
+
+ERR_MATH_GOV_SELF_CERTIFICATION: A layer, model, AI hook, batch job, or runtime attempts to validate its own claim without independent verifier evidence.
+
+ERR_MATH_GOV_VERIFIER_MISSING: A protected promotion action requires verifier evidence and none is present.
+
+ERR_MATH_GOV_REPLAY_MISSING: A replay-bound action lacks deterministic replay reference.
+
+ERR_MATH_GOV_CONTRADICTION: Boundary state, validation state, claim class, verifier output, construction record, or report authority are contradictory.
+
+ERR_MATH_GOV_ILLEGAL_PROMOTION: A state promotion was attempted without required authority, verifier evidence, or proof binding.
+
+ERR_MATH_GOV_AUDIT_FAILURE: Audit requirement was suppressed, failed, or unavailable.
+
+ERR_MATH_GOV_EXTERNAL_PROOF_MISSING: A theorem or external proof claim lacks accepted proof binding.
+
+ERR_MATH_GOV_UNBOUNDED_BATCH: A batch job lacks bounded domain, bounded execution, replay reference, or failure handling.
+
+ERR_MATH_GOV_AI_SCOPE_UNDECLARED: An AI hook request lacks declared scope or attempts authority outside its scope.
+
+# 12. SECURITY_CONSIDERATIONS
+The mathematical governor protects proof authority, claim authority, report authority, and downstream mathematical state.
+
+A compliant implementation SHALL deny silent promotion, self-certification, audit suppression, hidden transforms, unbounded heuristic control, unverifiable external claims, unbounded batch execution, and unauthorized AI-hook authority.
+
+The standard is defensive and governance-oriented. It does not provide cryptocurrency theft, private-key cracking, unauthorized access, exploit deployment, malware, cryptojacking, market manipulation, or instructions to bypass Bitcoin proof-of-work.
+
+Mathematical discovery workflows may be high-cost or high-risk for false discovery. Implementations SHOULD preserve negative evidence, failure records, contradiction records, and rejected patterns.
+
+# 13. VALIDATION_CRITERIA
+A conforming draft package or implementation SHALL satisfy:
+
+VC-MATH-GOV-001: Malformed contexts fail closed.
+
+VC-MATH-GOV-002: Self-certification attempts are denied.
+
+VC-MATH-GOV-003: Promotion to validated computation requires verifier evidence.
+
+VC-MATH-GOV-004: Promotion to theorem requires proof authority or external proof binding.
+
+VC-MATH-GOV-005: Missing replay evidence emits REQUIRE_REPLAY where replay is required.
+
+VC-MATH-GOV-006: Contradictions emit PROOF_SAFE_HOLD or QUARANTINE.
+
+VC-MATH-GOV-007: Decision tokens are scoped, immutable, auditable, and expiring.
+
+VC-MATH-GOV-008: Audit records are emitted for all protected mathematical decisions.
+
+VC-MATH-GOV-009: AI hook requests cannot self-certify and cannot promote mathematical claims without governed review.
+
+VC-MATH-GOV-010: Batch jobs require bounded scope, replay reference, audit, and fail-closed behavior.
+
+VC-MATH-GOV-011: Package-local behavior vectors pass against the protected-action validator.
+
+VC-MATH-GOV-012: CI validation reports PASS after including this standard.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Begin with schema validation, protected-action classification, self-certification detection, and promotion gates before adding domain-specific mathematical rules.
+
+Recommended modules:
+- math_governor_core.py
+- math_governor_schema.py
+- math_governor_tokens.py
+- math_governor_validation.py
+- math_governor_report.py
+- math_governor_ai_hooks.py
+- math_governor_batch_jobs.py
+
+Recommended implementation sequence:
+1. validate ProtectedMathematicalAction records;
+2. reject self-certification;
+3. reject promotion without verifier evidence;
+4. require replay when replay_required is true;
+5. require external proof for theorem claims;
+6. emit audit records;
+7. bind decision tokens;
+8. apply the same gates to AI hooks and batch jobs;
+9. add package-level CI validation;
+10. only then add domain-specific prime, boundary, staircase, Bitcoin-chain, or theorem profiles.
+
+# 15. VERSIONING_POLICY
+Version 0.1.0 is the first full 15-section draft for the mathematical governor profile inside STD-SUPERMATH-001. It supersedes the approved stub wording while preserving its identifier, version, core constraints, schema binding, validator binding, and package role.
+
+Patch versions may repair wording, examples, and validation text without changing decision semantics.
+
+Minor versions may add protected actions, token fields, AI/batch governance fields, or validation vectors while preserving compatibility.
+
+Major versions are required for changes to decision semantics, self-certification rules, promotion authority, activation-claim authority, or fail-closed behavior.
+
+# SCHEMA_FIRST_VALIDATION_BINDING
+BOUND_SCHEMA: "schemas/governance/ProtectedMathematicalAction.schema.json"
+BOUND_RULESET: "validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt"
+BOUND_VALIDATOR: "prg/governance/math_gov_protected_action_validator_v0.1.0.py"
+BOUND_BEHAVIOR_VECTORS: "fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json"
+BOUNDARY_RULE: "No protected mathematical action may promote observed structure into validated mathematics without authorized verifier evidence and audit."

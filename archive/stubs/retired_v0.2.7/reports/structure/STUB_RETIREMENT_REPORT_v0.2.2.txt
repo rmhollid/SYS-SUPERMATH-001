@@ -1,0 +1,23 @@
+# STUB_RETIREMENT_REPORT_v0.2.2
+
+PACKAGE: STD-SUPERMATH-001
+PACKAGE_VERSION: 0.2.2
+STATUS: PASS
+
+ACTIONS:
+1. Archived obsolete Prime Boundary stub:
+   archive/stubs/spec/root/STD-PRIME-BOUNDARY-001_v0.1.0_stub.txt
+
+2. Promoted mislabeled Math Gov draft from stub filename to active filename:
+   spec/governance/STD-MATH-GOV-001_v0.1.0.txt
+
+3. Preserved original Math Gov stub-named file as historical archive evidence:
+   archive/stubs/spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt
+
+RATIONALE:
+- spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt is the active 15-section root draft.
+- spec/root/STD-PRIME-BOUNDARY-001_v0.1.0_stub.txt was superseded by the active root draft and should not remain in active spec paths.
+- spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt had 15 STSF sections and STATUS DRAFT, so the issue was filename/path classification rather than content incompleteness.
+
+CERTIFICATION_BOUNDARY:
+This repair is structural cleanup only. It does not certify runtime completeness or promote scaffolded modules to functional status.

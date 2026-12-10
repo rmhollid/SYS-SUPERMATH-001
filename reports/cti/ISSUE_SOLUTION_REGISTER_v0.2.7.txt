@@ -1,0 +1,5 @@
+SM-REVIEW-001 | MAJOR | score=0.8875 | APPLIED | MANIFEST.sha256 name ambiguity
+SM-REVIEW-002 | MAJOR | score=0.8985 | APPLIED | Package version and main standard version drift
+SM-REVIEW-003 | CRITICAL | score=0.899 | APPLIED | CI false pass accepts zero-section stub standard
+SM-REVIEW-004 | MAJOR | score=0.8775 | APPLIED | Active runtime and report files retain stub naming
+SM-REVIEW-005 | MAJOR | score=0.863 | APPLIED | Certification limits need explicit current release binding

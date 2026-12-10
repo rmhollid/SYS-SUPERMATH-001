@@ -1,0 +1,12 @@
+STD-SUPERMATH-001 v0.1.9 SCAFFOLD MAP
+
+Governance expansion added:
+- spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt
+  Role: full 15-section mathematical governor standard draft.
+
+Existing bound validation surfaces retained:
+- schemas/governance/ProtectedMathematicalAction.schema.json
+- validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt
+- prg/governance/math_gov_protected_action_validator_v0.1.0.py
+- fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json
+- prg/ci/supermath_ci_runner_v0.1.0.py

@@ -1,0 +1,59 @@
+{
+  "reports": [
+    {
+      "path": "reports/CTI_INSPECTION_STUB_v0.1.0.txt",
+      "sha256": "f378fd1c6da1ed67937e70ad34b94be0d8d385d2a4acd33ac6b671e172033ba9",
+      "size_bytes": 319
+    },
+    {
+      "path": "reports/ci/SUPERMATH_CI_REPORT_v0.1.0.json",
+      "sha256": "20332d85b679826e1c3fee8d54b56e8d03f251840d4bdc4abaa83f32ed1b950a",
+      "size_bytes": 5576
+    },
+    {
+      "path": "reports/ci/SUPERMATH_CI_REPORT_v0.1.9.json",
+      "sha256": "517ab99133791b44574e360ceea401fe44d6c0ea8cf5d3c2a94992424176ce8c",
+      "size_bytes": 5576
+    },
+    {
+      "path": "reports/ci/SUPERMATH_CI_REPORT_v0.2.0.json",
+      "sha256": "10b498ea05f693d11dbd686de314e968fb5bc98e15465ca9ce1c6f045bd84b03",
+      "size_bytes": 7981
+    },
+    {
+      "path": "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+      "sha256": "dd636b1c754f5ea34bb958c6c840fe88332dc3d4b90cefd5e4d546fda4c355ab",
+      "size_bytes": 91895
+    },
+    {
+      "path": "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.txt",
+      "sha256": "dd98d69e51bf082242f9840efcc3043689f203a699f8f7d1b8da30b5f49b5427",
+      "size_bytes": 57515
+    },
+    {
+      "path": "reports/governance/AI_BATCH_GOVERNANCE_VALIDATOR_SELF_TEST_v0.1.0.json",
+      "sha256": "9687c45c938b7a2d383f39d430e8474199c4121c45bf3fd4bb48eae75c598b52",
+      "size_bytes": 496
+    },
+    {
+      "path": "reports/governance/MATH_GOV_BEHAVIOR_VECTOR_REPORT_v0.1.0.json",
+      "sha256": "60efb144bc3616b2d883147c26f8f5f4086c5a873e7b4253dfe1b708d2000340",
+      "size_bytes": 3900
+    },
+    {
+      "path": "reports/ops/AI_HOOK_REPORT_v0.1.0.json",
+      "sha256": "3fedb65d43dae1d0e05885bf50f1b0cea0d461aa0d1fe0625e6ca3a441736878",
+      "size_bytes": 392
+    },
+    {
+      "path": "reports/ops/BATCH_DRY_RUN_REPORT_v0.1.0.json",
+      "sha256": "0d01d54903189a3a98a527d37705f1f0312d0c25e9b8966e0e97fd984e571cc5",
+      "size_bytes": 337
+    },
+    {
+      "path": "reports/ops/CLI_VALIDATE_REPORT_v0.1.0.json",
+      "sha256": "d814399c2ceca8b59e5aed6f71ec5ae79dd07123c0116eb2db4e186b67877726",
+      "size_bytes": 515
+    }
+  ]
+}

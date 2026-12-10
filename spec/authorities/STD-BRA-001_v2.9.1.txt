@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "BOUNDED_RANGE_ALGORITHM_STANDARD"
+CATEGORY: "STSF_ALGORITHM_STANDARD"
+IDENTIFIER: "STD-BRA-001"
+VERSION: "2.9.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines deterministic bounded selection and tie resolution over finite admitted sets.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+FINITE_INPUT -> BOUND_CHECK -> CANONICAL_ORDER -> DETERMINISTIC_SELECTION -> REPLAY_EVIDENCE.
+
+# 5. ARCHITECTURE
+BRA is a subordinate deterministic selection primitive used by Supermath for finite candidate ordering and replay.
+
+# 6. INTERFACE_DEFINITIONS
+The interface accepts a finite sequence, explicit bound, and canonical key and returns a bounded ordered selection record.
+
+# 7. DATA_MODELS
+Input bound, canonical key, selected identifiers, rejected identifiers, and replay hash are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+For admitted set S and limit L, BRA returns the first min(|S|,L) elements under the declared total order; ties are resolved by canonical content hash.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23.
+
+# 10. CONSTRAINTS
+Inputs MUST be finite and within declared bounds. Randomness, implicit environmental order, and silent truncation are prohibited.
+
+# 11. FAILURE_MODES
+ERR_BRA_BOUND, ERR_BRA_ORDER, ERR_BRA_DUPLICATE, ERR_BRA_REPLAY.
+
+# 12. SECURITY_CONSIDERATIONS
+No external state, network input, or caller code execution is permitted.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and deterministic replay vectors pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Use explicit limits and stable keys. Record all truncation and tie outcomes.
+
+# 15. VERSIONING_POLICY
+Version 2.9.1 supersedes 2.9.0 by normalizing current STSF metadata and exact bounded semantics.

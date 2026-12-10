@@ -1,0 +1,454 @@
+# 1. DOCUMENT_METADATA
+NAME: "COGNITIVE_TECHNICAL_INTERPRETATION_STANDARD"
+CATEGORY: "COGNITIVE_TECHNICAL_STANDARD"
+IDENTIFIER: "STD-CTI-002"
+VERSION: "0.1.6"
+STATUS: "DRAFT"
+AUTHOR: "Robert Michael Holliday + ChatGPT"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-10"
+COMPATIBILITY: "STSF==7.8.17"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+CANONICAL_REPOSITORY_LAYOUT: ["./standards/", "./schemas/", "./validation/", "./fixtures/", "./packages/"]
+CANONICAL_CURRENT_STATE_ARTIFACTS: ["STD-CTI-002_v0.1.6.txt"]
+
+# 2. PURPOSE_SCOPE
+STD-CTI-002 defines the canonical STSF-native reconstruction of Cognitive Technical Interpretation. It preserves the intent of earlier CTI artifacts while expressing CTI inside the parent STSF section structure.
+
+CTI is a bounded interpretation and validation method for converting raw claims, files, observations, media signals, program artifacts, user instructions, and tool results into explicit evidence, normalized propositions, scored conclusions, contradiction records, validation records, and repair guidance.
+
+This version preserves the compatibility repair from v0.1.1, preserves the CTIValidationResult formalization from v0.1.2, preserves the CTI/BRA arbitration gates plus BRAReviewRecord consumption from v0.1.3, preserves immutable version lineage records from v0.1.4, and preserves active validation reference normalization from v0.1.5, and adds the full authority and authorization model in v0.1.6. The expansion remains inside the fifteen canonical STSF sections and does not create CTI-specific top-level sections.
+
+This standard governs CTI run lifecycle, evidence handling, proposition formation, score computation, contradiction detection, BRA arbitration boundaries, validation result structure, media profile binding, dependency control, failure classification, and local-first artifact handling.
+
+This standard does not define a specific artificial intelligence model, runtime implementation, speech recognizer, video recognizer, media renderer, repository hosting service, cloud service, or user interface.
+
+# 3. DEFINITIONS
+CTI: Cognitive Technical Interpretation; a deterministic, auditable method for interpreting inputs through evidence records, proposition records, scoring, contradiction checks, arbitration gates, and validation results.
+
+CTIRun: A bounded execution of CTI over declared inputs, dependencies, constraints, profile selections, validation targets, and output requirements.
+
+CTIInputRecord: A structured record for one input accepted into a CTIRun. It binds the input to type, source, local path or value reference, hash when available, trust boundary, authorization status, and validation status.
+
+InputArtifact: A local file, text block, tool result, media item, code file, schema, fixture, validation result, or other bounded source material accepted into a CTIRun.
+
+EvidenceRecord: A structured record that binds an observation to source, provenance, confidence, uncertainty, extraction method, validation status, and supporting or contradicting propositions.
+
+EvidenceSet: A deterministically ordered set of EvidenceRecord objects used by a CTIRun.
+
+PropositionRecord: A normalized claim candidate derived from one or more EvidenceRecord objects.
+
+PropositionSet: A deterministically ordered set of PropositionRecord objects.
+
+ScoreVector: A bounded scoring record containing confidence, source reliability, evidence sufficiency, consistency, risk, uncertainty penalty, and final score.
+
+ContradictionSurface: A set of propositions or evidence records that cannot all be true under the active constraints.
+
+ContradictionRecord: A structured record describing the contradiction surface, involved records, conflict type, confidence, unresolved status, and repair or arbitration requirement.
+
+BRAReviewRecord: A bounded arbitration output from BRA containing issue_id, gate_id, candidate_set, ranking, selected_candidate, rationale_hash, confidence, dissent_flags, and validation_status.
+
+BRAInvocationGate: A deterministic condition that permits CTI to request BRA arbitration. Allowed gates are unresolved contradiction, competing valid interpretations, score tie within tolerance, policy conflict, dependency conflict, repair strategy selection, and validator disagreement.
+
+BRAConsumptionDecision: A CTI decision record stating whether a BRAReviewRecord is accepted, rejected, deferred, or converted into repair guidance.
+
+InterpretationResult: A CTI output containing accepted propositions, rejected propositions, unresolved propositions, scores, warnings, blockers, contradiction records, and repair guidance.
+
+CTIValidationResult: A validation record that states whether a CTIRun output satisfies the active standard, profile, constraints, dependencies, evidence requirements, and output requirements.
+
+Profile: A subordinate CTI extension domain such as media, code, repository, audio, video, safety, runtime validation, schema validation, or artifact packaging.
+
+Media Profile: A subordinate CTI profile for audio, video, and synchronized audiovisual input and output. Media profile content SHALL remain subordinate to STD-CTI-002 canonical sections.
+
+RepairGuidance: Bounded instructions describing how to correct, complete, normalize, or revalidate nonconforming CTI artifacts.
+
+BehaviorVector: A validation scenario with declared input, expected output, required records, expected classification, and pass or fail condition.
+
+Local-First Artifact: A file or generated artifact stored and validated in the local workspace before any optional repository or remote publication step.
+
+VersionLineageRecord: An immutable version traceability record containing version_id, supersedes_version, issue_targets, validator_state, canonical_hash_when_available, semantic_change_category, artifact_path, and adoption_status.
+
+AuthorityRecord: A structured record identifying an authority source permitted to approve, deny, limit, or revoke CTI operations for a declared scope.
+
+AuthorizationRecord: A structured record binding an operation request to authority, subject, scope, permission state, expiry, and validation status.
+
+OperationPermissionRecord: A deterministic permission record describing which CTI operation is permitted, denied, conditional, expired, revoked, or not evaluated.
+
+SensitiveOperationRecord: A record identifying operations requiring elevated authorization, including identity assertion, biometric handling, synthetic voice, likeness simulation, private-location handling, repository action, remote execution, publication, and redistribution.
+
+AuthorizationDecisionRecord: A CTI decision record stating whether the requested operation is AUTHORIZED, AUTHORIZED_WITH_CONSTRAINTS, DENIED, EXPIRED, REVOKED, UNVERIFIABLE, or NOT_EVALUATED.
+
+# 4. SYSTEM_OVERVIEW
+STD-CTI-002 defines CTI as a validator-first interpretation pipeline. A CTIRun receives bounded inputs, records provenance, extracts evidence, normalizes propositions, applies constraints, scores confidence, detects contradictions, invokes BRA only when required, emits validation results, and produces repair guidance when required.
+
+The required CTI lifecycle is:
+RAW_INPUT -> NORMALIZED_INPUT -> EVIDENCE_SET -> PROPOSITION_SET -> SCORING -> CONTRADICTION_REVIEW -> OPTIONAL_BRA_REVIEW -> VALIDATION_RESULT -> OUTPUT_RECORD.
+
+The system has six primary operating layers: intake, evidence, proposition, interpretation, arbitration, and validation. Intake admits only declared inputs. Evidence records preserve source binding. Proposition records normalize interpretation surfaces. Interpretation applies scoring and contradiction handling. Arbitration resolves bounded ambiguity when CTI cannot safely choose. Validation determines whether the result is acceptable, repairable, blocking, or unverifiable.
+
+Extension profiles are permitted only as subordinate structures. A profile MAY define additional data models, interfaces, scoring rules, validation criteria, fixtures, or failure modes, but it SHALL NOT replace the STSF section model.
+
+The default operating mode is local-first. Repository synchronization, publication, package generation, and remote execution are optional downstream operations and SHALL NOT be assumed.
+
+# 5. ARCHITECTURE
+The CTI architecture is composed of bounded components. Each component SHALL emit explicit records or explicit non-claims.
+
+Intake Component: accepts declared inputs and emits CTIInputRecord objects. It SHALL reject undeclared or unauthorized inputs.
+
+Authorization Controller: evaluates AuthorityRecord, AuthorizationRecord, OperationPermissionRecord, SensitiveOperationRecord, and AuthorizationDecisionRecord objects before CTI intake, profile activation, media processing, repository action, remote execution, publication, or generated output validation. It SHALL block operations whose authorization state is DENIED, EXPIRED, REVOKED, UNVERIFIABLE for required authorization, or NOT_EVALUATED when evaluation is mandatory.
+
+Normalization Component: converts accepted inputs into canonical local references, hashes, type labels, and trust boundaries. It SHALL NOT discard original source references.
+
+Evidence Component: derives EvidenceRecord objects from normalized inputs. Each EvidenceRecord SHALL reference at least one CTIInputRecord or parent EvidenceRecord.
+
+Proposition Component: converts evidence into PropositionRecord objects. It SHALL preserve which evidence supports, refutes, or only contextualizes each proposition.
+
+Scoring Component: computes ScoreVector objects. It SHALL keep individual score factors visible and SHALL NOT collapse scores into an unexplained scalar.
+
+Contradiction Component: detects incompatible proposition or evidence combinations and emits ContradictionRecord objects.
+
+BRA Arbitration Component: MAY be invoked only through defined arbitration gates. It SHALL return BRAReviewRecord objects and SHALL NOT silently overwrite CTI evidence, propositions, or scores. CTI SHALL consume BRA output only through explicit BRAConsumptionDecision logic.
+
+BRA Gate Controller: evaluates arbitration gates after contradiction review and before final validation. It SHALL emit gate_id, gate_kind, triggering_record_ids, candidate_set, tolerance_profile, and gate_status. It SHALL NOT invoke BRA when all propositions resolve under deterministic CTI rules.
+
+BRA Consumption Controller: receives BRAReviewRecord objects, verifies issue_id and gate_id binding, checks candidate coverage, checks rationale_hash presence, checks confidence thresholds, records dissent_flags, and emits BRAConsumptionDecision records used by CTIValidationResult.
+
+Validation Component: emits CTIValidationResult objects. It SHALL classify run status using allowed classifications and SHALL record warnings, blocking errors, non-claims, and repair guidance.
+
+Profile Manager: activates subordinate profiles and loads their additional data models, interfaces, constraints, failure modes, and validation criteria without changing the STSF top-level section model.
+
+Media Subsystem Profile: when activated, extends CTI intake, evidence, proposition, scoring, and validation for audio, video, and synchronized audiovisual artifacts. It includes MediaArtifact, MediaSegment, AudioFeatureRecord, VideoFeatureRecord, AVFusionRecord, MediaOutputPlan, GeneratedMediaArtifact, and MediaOutputValidationResult records.
+
+Local Artifact Manager: stores standards, schemas, validation outputs, fixtures, and packages under local paths. It SHALL treat remote repository operations as optional and externally authorized.
+
+# 6. INTERFACE_DEFINITIONS
+IFACE_CTI_START_RUN SHALL receive run_id, standard_id, standard_version, active_profiles, dependency_set, constraint_set, local_artifact_root, and requested_outputs. It SHALL emit a CTIRun record.
+
+IFACE_CTI_REGISTER_INPUT SHALL receive an input artifact and emit a CTIInputRecord. It SHALL include input_id, input_kind, source_ref, local_ref, hash_sha256 when available, trust_boundary, authorization_status, and validation_status.
+
+IFACE_CTI_NORMALIZE_INPUT SHALL receive CTIInputRecord objects and emit normalized input references. It SHALL preserve input identity and source traceability.
+
+IFACE_CTI_EXTRACT_EVIDENCE SHALL receive normalized input references and emit EvidenceRecord objects. It SHALL include evidence_id, source_input_ids, observation_type, observation_value, extraction_method, confidence, uncertainty_flags, and validation_status.
+
+IFACE_CTI_FORM_PROPOSITIONS SHALL receive EvidenceRecord objects and emit PropositionRecord objects. It SHALL include proposition_id, proposition_text, normalized_subject, normalized_predicate, normalized_object, support_evidence_ids, refuting_evidence_ids, and proposition_status.
+
+IFACE_CTI_SCORE SHALL receive PropositionRecord and EvidenceRecord objects and emit ScoreVector objects. It SHALL include all component scores and final_score.
+
+IFACE_CTI_DETECT_CONTRADICTIONS SHALL receive PropositionRecord and ScoreVector objects and emit ContradictionRecord objects when conflicts exist.
+
+IFACE_CTI_REQUEST_BRA_REVIEW SHALL receive a ContradictionRecord, tie condition, policy conflict, or repair decision set and emit a BRAReviewRecord. It SHALL be used only when a BRA invocation gate is satisfied.
+
+IFACE_CTI_AUTHORIZE_OPERATION SHALL receive run_id, requested_operation, subject_ref, target_ref, active_profile, sensitivity_flags, declared_authority_ref, and requested_scope. It SHALL emit AuthorizationDecisionRecord and SHALL bind the decision to the CTIRun before the operation proceeds.
+
+IFACE_CTI_VALIDATE_RESULT SHALL receive CTIRun, EvidenceSet, PropositionSet, ScoreVector records, ContradictionRecord records, optional BRAReviewRecord records, and output requirements. It SHALL emit CTIValidationResult.
+
+IFACE_CTI_REPAIR_GUIDANCE SHALL receive a CTIValidationResult with FAIL_REPAIRABLE, FAIL_BLOCKING, or UNVERIFIABLE status and emit RepairGuidance.
+
+IFACE_CTI_MEDIA_INTAKE SHALL be available only when a media profile is active. It SHALL emit MediaArtifact and MediaSegment records.
+
+IFACE_CTI_MEDIA_OUTPUT_PLAN SHALL be available only when a media profile is active. It SHALL emit MediaOutputPlan records before any generated media artifact is accepted as conformant.
+
+IFACE_CTI_MEDIA_VALIDATE_OUTPUT SHALL be available only when a media profile is active. It SHALL emit MediaOutputValidationResult records for generated audio, video, or audiovisual artifacts.
+
+# 7. DATA_MODELS
+CTIRun SHALL include run_id, standard_id, standard_version, active_profiles, dependency_set, constraint_set, input_ids, local_artifact_root, started_at, completed_at when available, run_status, and validation_result_id when available.
+
+CTIInputRecord SHALL include input_id, input_kind, source_ref, local_ref, hash_sha256 when available, byte_size when available, content_type when available, trust_boundary, authorization_status, received_at, normalized_status, and validation_status.
+
+EvidenceRecord SHALL include evidence_id, source_input_ids, parent_evidence_ids, observation_type, observation_value, extraction_method, extraction_profile, confidence, source_reliability, uncertainty_flags, validation_status, and linked_proposition_ids.
+
+PropositionRecord SHALL include proposition_id, proposition_text, normalized_subject, normalized_predicate, normalized_object, support_evidence_ids, refuting_evidence_ids, context_evidence_ids, proposition_status, and validation_status.
+
+ScoreVector SHALL include score_id, proposition_id, evidence_sufficiency, source_reliability, cross_evidence_consistency, constraint_alignment, uncertainty_penalty, risk_penalty, final_score, scoring_profile, and validation_status.
+
+ContradictionRecord SHALL include contradiction_id, involved_proposition_ids, involved_evidence_ids, contradiction_kind, conflict_description, confidence, resolution_status, bra_required, repair_required, and validation_status.
+
+BRAInvocationGate SHALL include gate_id, run_id, gate_kind, triggering_record_ids, candidate_set, score_tolerance, policy_context_ids, dependency_context_ids, repair_context_ids, gate_status, and validation_status.
+
+BRAReviewRecord SHALL include review_id, issue_id, gate_id, candidate_set, ranking, selected_candidate, rationale_hash, confidence, dissent_flags, reviewer_profile, created_at, and validation_status.
+
+BRAConsumptionDecision SHALL include consumption_id, run_id, gate_id, review_id, accepted_candidate_id when applicable, rejected_candidate_ids, decision_status, selected_candidate_status, rationale_status, confidence_status, dissent_status, validation_effect, repair_guidance_ids, warnings, blocking_errors, and validation_status.
+
+AuthorityRecord SHALL include authority_id, authority_kind, authority_source, authority_scope, authority_subject_ref, authority_target_ref when applicable, jurisdiction_or_domain when applicable, authority_status, issued_at, expires_at when applicable, revocation_ref when applicable, evidence_ref_ids, and validation_status. authority_kind SHALL be one of USER, OWNER, GOVERNANCE_BODY, VALIDATOR, STANDARD_AUTHORITY, CERTIFICATION_AUTHORITY, POLICY_ENGINE, LOCAL_OPERATOR, or EXTERNAL_AUTHORITY. authority_status SHALL be one of ACTIVE, LIMITED, EXPIRED, REVOKED, UNVERIFIABLE, or NOT_EVALUATED.
+
+AuthorizationRecord SHALL include authorization_id, run_id, authority_id, requested_operation, requested_operation_kind, subject_ref, target_ref, scope_ref, sensitivity_flags, permission_record_ids, decision_id, authorization_status, issued_at, expires_at when applicable, and validation_status. authorization_status SHALL be one of AUTHORIZED, AUTHORIZED_WITH_CONSTRAINTS, DENIED, EXPIRED, REVOKED, UNVERIFIABLE, or NOT_EVALUATED.
+
+OperationPermissionRecord SHALL include permission_id, authorization_id, operation_kind, allowed_action_set, denied_action_set, constraint_ids, required_evidence_ids, expiry_policy, delegation_allowed, redistribution_allowed, remote_execution_allowed, publication_allowed, and permission_status. permission_status SHALL be one of PERMITTED, PERMITTED_WITH_CONSTRAINTS, DENIED, EXPIRED, REVOKED, CONDITIONAL, UNVERIFIABLE, or NOT_EVALUATED.
+
+SensitiveOperationRecord SHALL include sensitive_operation_id, run_id, operation_kind, sensitivity_kind_set, subject_ref, target_ref, profile_ref when applicable, required_authorization_kinds, required_permission_ids, boundary_state_category when unresolved, escalation_required, and validation_status. sensitivity_kind_set MAY include IDENTITY_SENSITIVE, BIOMETRIC_SENSITIVE, PRIVATE_LOCATION_SENSITIVE, SYNTHETIC_VOICE_SENSITIVE, SYNTHETIC_LIKENESS_SENSITIVE, PRIVATE_REPOSITORY_SENSITIVE, SECRET_OR_CREDENTIAL_SENSITIVE, REMOTE_EXECUTION_SENSITIVE, PUBLICATION_SENSITIVE, or REDISTRIBUTION_SENSITIVE.
+
+AuthorizationDecisionRecord SHALL include decision_id, run_id, authorization_id, sensitive_operation_id when applicable, decision_status, decision_reason, approving_authority_id when applicable, denying_authority_id when applicable, constraint_ids, boundary_state_category when unresolved, warnings, blocking_errors, decided_at, and validation_status. decision_status SHALL be one of AUTHORIZED, AUTHORIZED_WITH_CONSTRAINTS, DENIED, EXPIRED, REVOKED, UNVERIFIABLE, or NOT_EVALUATED.
+
+BRAInvocationGate.gate_kind SHALL be one of UNRESOLVED_CONTRADICTION, COMPETING_VALID_INTERPRETATIONS, SCORE_TIE_WITHIN_TOLERANCE, POLICY_CONFLICT, DEPENDENCY_CONFLICT, REPAIR_STRATEGY_SELECTION, or VALIDATOR_DISAGREEMENT. BRAInvocationGate.gate_status SHALL be one of ACTIVE, INACTIVE, BLOCKED, or NOT_EVALUATED.
+
+BRAConsumptionDecision.decision_status SHALL be one of ACCEPTED, REJECTED, DEFERRED, REPAIR_REQUIRED, or NOT_EVALUATED. BRAConsumptionDecision.validation_effect SHALL be one of RESOLVES_CONTRADICTION, SELECTS_CANDIDATE, REQUIRES_REPAIR, PRESERVES_UNRESOLVED_STATUS, FAILS_VALIDATION, or NO_EFFECT.
+
+InterpretationResult SHALL include result_id, run_id, accepted_proposition_ids, rejected_proposition_ids, unresolved_proposition_ids, score_ids, contradiction_ids, bra_review_ids, bra_consumption_decision_ids, warnings, blocking_errors, repair_guidance_ids, and result_status.
+
+CTIValidationResult SHALL include validation_id, run_id, standard_id, standard_version, validation_target_id, validation_target_kind, input_hashes, evidence_status, proposition_status, score_summary, contradiction_status, dependency_status, profile_status, media_extension_status, bra_review_status, authorization_status, artifact_status, final_classification, warnings, blocking_errors, repair_guidance_ids, non_claims, validator_name when available, validator_version when available, validation_timestamp, and canonical_hash when available.
+
+CTIValidationResult.validation_id SHALL use the prefix CTI-VAL. CTIValidationResult.run_id SHALL reference exactly one CTIRun. CTIValidationResult.standard_id SHALL match the active standard identifier. CTIValidationResult.standard_version SHALL match the active standard version. CTIValidationResult.validation_target_kind SHALL be one of STANDARD_DOCUMENT, PROFILE_DOCUMENT, SCHEMA_ARTIFACT, FIXTURE_SET, RUNTIME_RUN, MEDIA_ARTIFACT, GENERATED_OUTPUT, TOOL_RESULT, or PACKAGE_ARTIFACT.
+
+CTIValidationResult.input_hashes SHALL be a deterministic list of hash records. Each hash record SHALL include input_id, hash_algorithm, hash_value, hash_status, and source_ref. hash_status SHALL be one of VERIFIED, MISSING_ALLOWED, MISSING_BLOCKING, MISMATCH, or NOT_APPLICABLE.
+
+CTIValidationResult.evidence_status SHALL be one of COMPLETE, COMPLETE_WITH_WARNINGS, PARTIAL, MISSING_REQUIRED_EVIDENCE, CONTRADICTORY, or NOT_EVALUATED. CTIValidationResult.proposition_status SHALL be one of RESOLVED, RESOLVED_WITH_WARNINGS, PARTIAL, UNRESOLVED, CONTRADICTORY, or NOT_EVALUATED. CTIValidationResult.contradiction_status SHALL be one of NONE_DETECTED, DETECTED_RESOLVED, DETECTED_UNRESOLVED, BRA_REQUIRED, REPAIR_REQUIRED, or NOT_EVALUATED.
+
+CTIValidationResult.dependency_status SHALL be one of SATISFIED, SATISFIED_WITH_WARNINGS, MISSING_OPTIONAL, MISSING_REQUIRED, VERSION_MISMATCH, or NOT_EVALUATED. CTIValidationResult.profile_status SHALL be one of NO_PROFILE_ACTIVE, PROFILE_ACTIVE_VALID, PROFILE_ACTIVE_WITH_WARNINGS, PROFILE_INVALID, PROFILE_MISSING_REQUIRED_ARTIFACTS, or NOT_EVALUATED.
+
+CTIValidationResult.media_extension_status SHALL be one of NOT_ACTIVE, ACTIVE_VALIDATED, ACTIVE_WITH_WARNINGS, ACTIVE_UNVALIDATED, ACTIVE_FAILED, or NOT_EVALUATED. CTIValidationResult.bra_review_status SHALL be one of NOT_REQUIRED, GATE_ACTIVE_REVIEW_PRESENT, GATE_ACTIVE_REVIEW_MISSING, REVIEW_CONSUMED_VALID, REVIEW_CONSUMED_WITH_WARNINGS, REVIEW_REJECTED, PRESENT_INVALID, or NOT_EVALUATED. CTIValidationResult.authorization_status SHALL be one of NOT_REQUIRED, AUTHORIZED, AUTHORIZED_WITH_CONSTRAINTS, DENIED, EXPIRED, REVOKED, UNVERIFIABLE, or NOT_EVALUATED. CTIValidationResult.artifact_status SHALL be one of COMPLETE, COMPLETE_WITH_WARNINGS, MISSING_OPTIONAL, MISSING_REQUIRED, HASH_MISMATCH, or NOT_EVALUATED.
+
+CTIValidationResult.score_summary SHALL include score_count, minimum_score, maximum_score, mean_score when computable, threshold_profile, threshold_pass_count, threshold_fail_count, and scoring_status. scoring_status SHALL be one of PASS, PASS_WITH_WARNINGS, FAIL_THRESHOLD, INSUFFICIENT_DATA, or NOT_EVALUATED.
+
+Allowed CTIValidationResult.final_classification values are PASS, PASS_WITH_WARNINGS, FAIL_REPAIRABLE, FAIL_BLOCKING, UNVERIFIABLE, and NOT_EVALUATED.
+
+CTIValidationResult.final_classification SHALL be FAIL_BLOCKING when required evidence is missing, required dependencies are missing, a blocking hash mismatch exists, a required BRA review is missing, required authorization is denied, expired, revoked, or unverifiable, or a safety constraint fails. CTIValidationResult.final_classification SHALL be UNVERIFIABLE when the validator cannot determine the outcome from available evidence. CTIValidationResult.final_classification SHALL be PASS only when no blocking errors remain and all required validation targets are evaluated.
+
+CTIValidationResult.warnings SHALL contain non-blocking issues only. CTIValidationResult.blocking_errors SHALL contain every issue that prevents PASS or PASS_WITH_WARNINGS. CTIValidationResult.non_claims SHALL explicitly list behavior, runtime, media, repository, or production claims not proven by the validation run.
+
+MediaArtifact SHALL include artifact_id, artifact_kind, media_kind, source_type, local_ref, hash_sha256 when available, duration_ms when available, trust_boundary, authorization_status, and validation_status.
+
+MediaSegment SHALL include segment_id, artifact_id, start_ms, end_ms, modality, confidence_score, quality_score, uncertainty_flags, and validation_status.
+
+AudioFeatureRecord SHALL include feature_record_id, artifact_id, segment_id, sample_rate_hz, channel_count, speech_presence_score, transcript_segments, speaker_segments, non_speech_event_segments, confidence_by_segment, and warnings.
+
+VideoFeatureRecord SHALL include feature_record_id, artifact_id, segment_id, frame_rate, resolution_width, resolution_height, frame_count, scene_segments, detected_objects, detected_people, detected_actions, ocr_regions, motion_tracks, confidence_by_frame_or_segment, and warnings.
+
+AVFusionRecord SHALL include fusion_record_id, audio_artifact_id, video_artifact_id, audio_segment_ids, video_segment_ids, sync_anchor_points, measured_drift_ms, max_allowed_drift_ms, cross_modal_agreement_score, contradiction_segments, final_fusion_confidence, and validation_status.
+
+MediaOutputPlan SHALL include plan_id, run_id, output_kind, intended_purpose, modality_set, duration_target_ms, content_constraints, safety_constraints, provenance_constraints, rendering_constraints, validation_requirements, approval_required, and plan_status.
+
+GeneratedMediaArtifact SHALL include artifact_id, source_plan_id, source_instruction_id, artifact_kind, local_ref, container_format, codec_profile, duration_ms when available, byte_size when available, hash_sha256, render_status, validation_status, warnings, and blocking_errors.
+
+MediaOutputValidationResult SHALL include validation_id, artifact_id, plan_id, instruction_id, hash_verified, duration_verified, codec_verified, format_verified, content_alignment_score, timing_alignment_score, modality_quality_score, safety_constraint_result, provenance_integrity_result, contradiction_result, final_status, warnings, and blocking_errors.
+
+# 8. ALGORITHMIC_FORMALISM
+CTI SHALL apply the required lifecycle in deterministic order: RAW_INPUT, NORMALIZED_INPUT, EVIDENCE_SET, PROPOSITION_SET, SCORING, CONTRADICTION_REVIEW, OPTIONAL_BRA_REVIEW, VALIDATION_RESULT, OUTPUT_RECORD.
+
+Evidence sufficiency SHALL be scored from 0.0 through 1.0. Source reliability SHALL be scored from 0.0 through 1.0. Cross-evidence consistency SHALL be scored from 0.0 through 1.0. Constraint alignment SHALL be scored from 0.0 through 1.0. Uncertainty penalty and risk penalty SHALL each be bounded from 0.0 through 1.0.
+
+The default final score formula is: final_score = evidence_sufficiency * 0.30 + source_reliability * 0.20 + cross_evidence_consistency * 0.20 + constraint_alignment * 0.20 - uncertainty_penalty * 0.05 - risk_penalty * 0.05.
+
+A proposition SHALL NOT be accepted if it has no support_evidence_ids. A proposition SHALL be unresolved when required evidence is missing and no fallback rule is active. A proposition SHALL be rejected when refuting evidence outweighs supporting evidence under the active scoring profile.
+
+Contradiction detection SHALL compare accepted and unresolved propositions for incompatible subjects, predicates, objects, timestamps, identities, artifact references, source claims, or validation statuses.
+
+BRA SHALL be invoked only when at least one invocation gate is active: unresolved contradiction, competing valid interpretations, score tie within tolerance, policy conflict, dependency conflict, repair strategy selection, or validator disagreement. BRA output SHALL be consumed as BRAReviewRecord and SHALL NOT erase the original CTI records.
+
+BRA gate evaluation SHALL occur after contradiction review and before CTIValidationResult finalization. If no gate is active, bra_review_status SHALL be NOT_REQUIRED. If a gate is active and no BRAReviewRecord is present, bra_review_status SHALL be GATE_ACTIVE_REVIEW_MISSING and final_classification SHALL NOT be PASS.
+
+BRA review consumption SHALL check that the BRAReviewRecord covers the full candidate_set declared by the active gate. If the selected_candidate is outside the gate candidate_set, the review SHALL be rejected. If rationale_hash is missing, the review SHALL be rejected or converted to REPAIR_REQUIRED according to the active validation profile. If dissent_flags are present, CTI SHALL preserve them in warnings unless they identify a blocking contradiction.
+
+BRAReviewRecord confidence SHALL NOT replace CTI scores. CTI SHALL use BRA output to select among candidate interpretations, to require repair, or to preserve unresolved status. CTIValidationResult SHALL record the effect through bra_review_status, warnings, blocking_errors, and repair_guidance_ids.
+
+Authorization evaluation SHALL occur before any operation that changes trust boundary, activates a sensitive profile, processes sensitive media, performs repository or remote action, publishes artifacts, redistributes artifacts, asserts identity, handles biometrics, clones or simulates voice, simulates likeness, or executes generated instructions.
+
+If required authorization is missing, denied, expired, revoked, or unverifiable, CTI SHALL emit AuthorizationDecisionRecord with a blocking status, SHALL set CTIValidationResult.authorization_status to the corresponding blocking state, and SHALL NOT classify the affected operation as PASS.
+
+Authorization preservation SHALL NOT imply execution permission. Boundary-state authorization material MAY be preserved for review, but it SHALL NOT promote an operation into the validated domain without an AuthorityRecord and AuthorizationDecisionRecord that satisfy the active operation requirements.
+
+Media input scoring SHALL treat audio, video, and audiovisual fusion as evidence sources. Media-derived evidence SHALL remain confidence-scored and segment-bound. Media output validation SHALL require a MediaOutputPlan, GeneratedMediaArtifact hash, and MediaOutputValidationResult before output conformance may be claimed.
+
+# 9. DEPENDENCIES
+STD-CTI-002_v0.1.6 depends on STD-STSF-004 == 7.8.17 for parent standard structure and compatibility claim.
+
+STD-CTI-002_v0.1.6 depends on STD-VALID-001 == 7.8.22 for local parent validation execution.
+
+STD-CTI-002_v0.1.6 depends on STD-BRA-001 == 2.9.0 when BRA arbitration is invoked. BRA is not required for CTIRun cases that resolve without arbitration gates.
+
+STD-CTI-001 >= 3.1.0 is a historical source dependency only. It is not a runtime dependency and SHALL NOT override STD-CTI-002 canonical structure.
+
+Media profile dependencies, including audio and video profile standards, are optional profile dependencies until pinned by a profile-specific validation package.
+
+All dependencies SHALL be declared with identifier, version constraint, role, required_or_optional status, and validation evidence when production readiness is claimed.
+
+# 10. CONSTRAINTS
+CTI SHALL preserve the fifteen canonical STSF top-level sections. Profile-specific expansion SHALL NOT create additional top-level sections.
+
+CTI SHALL remain local-first unless the user explicitly authorizes repository, cloud, remote-system, or publication actions.
+
+CTI SHALL NOT claim runtime functionality from file presence, import success, schema presence, fixture presence, or package presence alone.
+
+CTI SHALL NOT treat generated media, generated code, generated reports, or generated validation artifacts as conformant without validation records.
+
+CTI SHALL NOT silently choose between contradictory interpretations when a contradiction surface remains unresolved.
+
+CTI SHALL NOT consume BRA output unless an active BRAInvocationGate exists and the BRAReviewRecord references that gate.
+
+CTI SHALL NOT let BRA erase source evidence, original propositions, contradiction surfaces, score vectors, or failed validation records.
+
+CTI SHALL NOT invoke BRA except through a declared arbitration gate.
+
+CTI SHALL NOT process media requiring authorization unless authorization_status is sufficient for the requested operation.
+
+CTI SHALL NOT assert identity, speaker identity, biometric recognition, voice cloning, likeness simulation, or surveillance conclusions unless the active profile and user authority explicitly permit the operation.
+
+CTI SHALL NOT treat user intent, file presence, prior conversation context, or generated plan text as authorization unless it is captured in an AuthorizationRecord and resolved by an AuthorizationDecisionRecord.
+
+CTI SHALL preserve unauthorized or unverifiable operation requests as boundary-state material when preservation is safe, but preservation SHALL NOT permit execution, publication, redistribution, remote action, or validation as conformant output.
+
+CTI SHALL maintain source binding, hash binding when possible, confidence scores, uncertainty flags, non-claims, and repair guidance.
+
+# 11. FAILURE_MODES
+Failure modes include missing input artifact, unreadable local file, hash mismatch, undeclared dependency, invalid metadata, non-canonical section structure, unsupported profile, undeclared profile behavior, malformed CTIInputRecord, malformed EvidenceRecord, proposition without evidence, score outside range, unresolved contradiction, missing BRA review when required, invalid BRAReviewRecord, missing CTIValidationResult, failed fixture validation, failed cross-record validation, generated media without plan, generated media without hash, generated output without validation, missing AuthorityRecord, missing AuthorizationRecord, denied operation, expired authorization, revoked authorization, unverifiable authorization, unauthorized media operation, validator unavailable, and repository operation attempted without authorization.
+
+Failures SHALL be classified as PASS, PASS_WITH_WARNINGS, FAIL_REPAIRABLE, FAIL_BLOCKING, UNVERIFIABLE, or NOT_EVALUATED. Production readiness SHALL be false when blocking validation evidence is absent.
+
+# 12. SECURITY_CONSIDERATIONS
+CTI SHALL preserve trust boundaries for user-provided, local, generated, external, and unknown sources.
+
+Sensitive media, identity-sensitive data, biometric-sensitive data, private-location data, credentials, secrets, private repository data, and private validation artifacts SHALL carry sensitivity flags through derived records.
+
+CTI SHALL NOT authorize surveillance, identity assertion, voice cloning, likeness simulation, or redistribution unless the active profile and user authority explicitly permit the operation.
+
+Sensitive operations SHALL require AuthorityRecord, AuthorizationRecord, OperationPermissionRecord when permission is granular, SensitiveOperationRecord when sensitivity flags are present, and AuthorizationDecisionRecord before execution or conformance classification.
+
+Authorization records SHALL preserve approving authority, denying authority when applicable, evidence references, expiry, revocation reference when applicable, constraints, and boundary-state category when unresolved.
+
+Local artifacts SHALL NOT be published, synchronized, uploaded, or sent to a remote system without explicit authorization. Repository use SHALL remain a separate authorized operation outside the local validation default.
+
+Validation reports SHALL distinguish confirmed evidence, inferred conclusions, unresolved warnings, blockers, and non-claims.
+
+# 13. VALIDATION_CRITERIA
+A CTI standard document SHALL pass the STSF parent validator before it is classified as structurally compliant.
+
+STD-CTI-002_v0.1.6 SHALL be considered structurally valid only if the parent validator reports STRUCTURALLY_ACCEPTED, VALID, COMPLIANT, and EXACT_VERSION for target STSF 7.8.17.
+
+A CTI artifact set SHALL include a standard file, validation output, and any active profile schemas or fixtures required by the validation target.
+
+A CTI media profile SHALL include pass and fail fixtures for every declared schema record type before claiming fixture coverage completeness.
+
+A CTI media profile SHALL include cross-record validation rules for artifact-to-segment, feature-to-segment, generated-artifact-to-plan, and output-validation-to-generated-artifact references before claiming cross-record validation readiness.
+
+A runtime implementation SHALL NOT be classified as functional until behavior vectors pass and the validation record links source, execution, output, and result evidence.
+
+Minimum CTI behavior vectors are valid evidence path, missing evidence failure, contradiction detection, score threshold failure, BRA invocation gate, invalid BRA output failure, media input uncertainty, generated media missing hash failure, unauthorized synthetic output failure, authorization denied failure, authorization expired failure, authorization unverifiable boundary preservation, and validation result completeness.
+
+CTIValidationResult SHALL be present for every CTIRun that claims validation. The final_classification SHALL be one of PASS, PASS_WITH_WARNINGS, FAIL_REPAIRABLE, FAIL_BLOCKING, UNVERIFIABLE, or NOT_EVALUATED.
+
+A CTIValidationResult completeness check SHALL verify validation_id, run_id, standard_id, standard_version, validation_target_kind, input_hashes, evidence_status, dependency_status, final_classification, warnings, blocking_errors, non_claims, and validation_timestamp.
+
+A CTIValidationResult completeness check for any sensitive or permissioned operation SHALL also verify authorization_status, AuthorizationDecisionRecord binding, AuthorityRecord binding when required, expiry state, revocation state, and operation permission state.
+
+A CTIValidationResult SHALL NOT claim PASS if any blocking_errors entry exists. A CTIValidationResult SHALL NOT claim production readiness unless behavior-vector evidence, dependency evidence, artifact hash evidence, and required profile evidence are all present. A CTIValidationResult SHALL NOT claim runtime functionality from document validation alone.
+
+A CTIValidationResult for media activity SHALL bind media_extension_status and SHALL NOT omit media status when any MediaArtifact, MediaSegment, AudioFeatureRecord, VideoFeatureRecord, AVFusionRecord, MediaOutputPlan, GeneratedMediaArtifact, or MediaOutputValidationResult participates in the run.
+
+A CTIValidationResult for authorized or sensitive operations SHALL bind authorization_status and SHALL classify DENIED, EXPIRED, REVOKED, or required UNVERIFIABLE authorization as FAIL_BLOCKING unless the operation is explicitly deferred or not evaluated.
+
+A CTIValidationResult for BRA arbitration SHALL bind bra_review_status and SHALL classify REQUIRED_MISSING as FAIL_BLOCKING when BRA was required by contradiction, tie, policy conflict, or repair-selection gate.
+
+BRA arbitration validation SHALL verify that every BRAReviewRecord references an active BRAInvocationGate, that every selected_candidate appears in the gate candidate_set, that ranking covers the candidate_set or declares an allowed partial ranking rule, that rationale_hash is present, that confidence is bounded from 0.0 through 1.0, and that dissent_flags are preserved.
+
+BRA consumption validation SHALL verify that CTI emits BRAConsumptionDecision for every consumed review and that CTIValidationResult.bra_review_status reflects the final consumption state. A required but missing BRAReviewRecord SHALL prevent PASS. A rejected BRAReviewRecord SHALL produce FAIL_REPAIRABLE or FAIL_BLOCKING according to whether repair guidance exists.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Implementations SHOULD keep CTI artifacts local until the user authorizes repository or remote actions.
+
+The default local artifact layout SHOULD be:
+./standards/
+./schemas/
+./validation/
+./fixtures/
+./packages/
+
+Implementations SHOULD store validation results beside the target document or inside ./validation/.
+
+Implementations SHOULD separate standard text, schemas, fixtures, validation results, package manifests, generated outputs, and repair drafts.
+
+Required future executable schema artifacts SHOULD include ./schemas/cti-core-schema_v0.1.6.json, ./schemas/cti-media-profile-schema_v0.1.6.json, and ./schemas/cti-validation-result-schema_v0.1.6.json.
+
+Required future validation artifacts SHOULD include ./validation/validate_document_output.json, ./validation/behavior-vector-results_v0.1.6.json, and ./validation/cross-record-validation-results_v0.1.6.json.
+
+Implementations SHOULD use deterministic identifiers for runs, inputs, evidence, propositions, scores, contradictions, BRA reviews, validation results, media artifacts, and repair guidance.
+
+Implementations SHOULD record non-claims explicitly when a file is draft-only, schema-only, fixture-only, inspection-only, or not runtime validated.
+
+Implementations SHOULD store authority and authorization artifacts under ./validation/authorization/ or ./fixtures/authorization/ when they are used as validation fixtures. Authorization fixtures SHOULD include at minimum authorized operation pass, denied operation fail, expired authorization fail, revoked authorization fail, and unverifiable authorization boundary-preservation cases.
+
+# 15. VERSIONING_POLICY
+STD-CTI-002 SHALL preserve immutable version lineage records for every local revision after v0.1.0.
+
+Each VersionLineageRecord SHALL include version_id, supersedes_version, issue_targets, validator_state, canonical_hash_when_available, semantic_change_category, artifact_path, adoption_status, and non_claims.
+
+VersionLineageRecord VLR-STD-CTI-002-000001:
+version_id: STD-CTI-002_v0.1.0
+supersedes_version: NONE
+issue_targets: initial STSF-canonical CTI reconstruction
+validator_state: TOOLKIT_VALIDATED; STRUCTURALLY_ACCEPTED; VALID; COMPLIANT; EXACT_VERSION
+canonical_hash_when_available: ee4ec197465b9cc89b8514fc4247210b17a4e35462e62e5c3d41ee0362b9fc28
+semantic_change_category: INITIAL_CANONICAL_RECONSTRUCTION
+artifact_path: ./STD-CTI-002_v0.1.0.txt
+adoption_status: SUPERSEDED_BY_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+VersionLineageRecord VLR-STD-CTI-002-000002:
+version_id: STD-CTI-002_v0.1.1
+supersedes_version: STD-CTI-002_v0.1.0
+issue_targets: compatibility repair; minimal CTI core expansion
+validator_state: TOOLKIT_VALIDATED; STRUCTURALLY_ACCEPTED; VALID; COMPLIANT; EXACT_VERSION
+canonical_hash_when_available: 328aa93fb79b3874e35a00d2352534e91faf1f6396717f1b05058473a7c96802
+semantic_change_category: COMPATIBILITY_AND_CORE_MODEL_REPAIR
+artifact_path: ./STD-CTI-002_v0.1.1.txt
+adoption_status: SUPERSEDED_BY_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+VersionLineageRecord VLR-STD-CTI-002-000003:
+version_id: STD-CTI-002_v0.1.2
+supersedes_version: STD-CTI-002_v0.1.1
+issue_targets: CTIValidationResult formalization
+validator_state: TOOLKIT_VALIDATED; STRUCTURALLY_ACCEPTED; VALID; COMPLIANT; EXACT_VERSION
+canonical_hash_when_available: c2037d3109ca67cb01dd12f57f20f751dec2021d457ac702325a32185d630ac0
+semantic_change_category: VALIDATION_RESULT_FORMALIZATION
+artifact_path: ./STD-CTI-002_v0.1.2.txt
+adoption_status: SUPERSEDED_BY_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+VersionLineageRecord VLR-STD-CTI-002-000004:
+version_id: STD-CTI-002_v0.1.3
+supersedes_version: STD-CTI-002_v0.1.2
+issue_targets: BRA arbitration gates; BRAReviewRecord consumption
+validator_state: TOOLKIT_VALIDATED; STRUCTURALLY_ACCEPTED; VALID; COMPLIANT; EXACT_VERSION
+canonical_hash_when_available: b4678bf757aa5003d8083eb7a174540f9aef7b0dede0c45d324c11ce9e1018a3
+semantic_change_category: BRA_ARBITRATION_INTEGRATION
+artifact_path: ./STD-CTI-002_v0.1.3.txt
+adoption_status: SUPERSEDED_BY_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+VersionLineageRecord VLR-STD-CTI-002-000005:
+version_id: STD-CTI-002_v0.1.4
+supersedes_version: STD-CTI-002_v0.1.3
+issue_targets: versioning policy traceability; immutable lineage records
+validator_state: PENDING_LOCAL_TOOLKIT_VALIDATION_AT_AUTHORING_TIME
+canonical_hash_when_available: PENDING
+semantic_change_category: GOVERNANCE_TRACEABILITY_REPAIR
+artifact_path: ./STD-CTI-002_v0.1.4.txt
+adoption_status: SUPERSEDED_BY_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+VersionLineageRecord VLR-STD-CTI-002-000006:
+version_id: STD-CTI-002_v0.1.5
+supersedes_version: STD-CTI-002_v0.1.4
+issue_targets: active validation reference normalization; supersedes linkage repair
+validator_state: PENDING_LOCAL_TOOLKIT_VALIDATION_AT_AUTHORING_TIME
+canonical_hash_when_available: PENDING
+semantic_change_category: VALIDATION_REFERENCE_NORMALIZATION
+artifact_path: ./STD-CTI-002_v0.1.5.txt
+adoption_status: SUPERSEDED_BY_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+VersionLineageRecord VLR-STD-CTI-002-000007:
+version_id: STD-CTI-002_v0.1.6
+supersedes_version: STD-CTI-002_v0.1.5
+issue_targets: authority and authorization model formalization
+validator_state: PENDING_LOCAL_TOOLKIT_VALIDATION_AT_AUTHORING_TIME
+canonical_hash_when_available: PENDING
+semantic_change_category: AUTHORIZATION_MODEL_FORMALIZATION
+artifact_path: ./STD-CTI-002_v0.1.6.txt
+adoption_status: CURRENT_LOCAL_DRAFT
+non_claims: not production ready; not runtime verified
+
+STD-CTI-002 preserves CTI intent while changing structure to satisfy parent STSF validation. It does not supersede historical CTI artifacts unless explicitly adopted.
+
+Future versions SHALL add executable validation runs, expanded record schemas, profile conformance matrices, media profile binding, runtime behavior vectors, cross-record validation outputs, and package artifacts.
+
+A version SHALL NOT be marked PRODUCTION_READY until parent validation, profile validation, fixture validation, cross-record validation, dependency evidence, and required behavior-vector evidence are present.

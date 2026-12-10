@@ -1,0 +1,10 @@
+STD-SUPERMATH-001_v0.1.0 validation plan
+
+Required initial checks:
+1. Root standard exists and has 15 STSF sections.
+2. Runtime stub emits JSON status.
+3. Schemas parse as JSON.
+4. Package manifest and hash list exist.
+5. Claim boundary states scaffold-only and no production mathematical claims.
+6. Future PrimeBoundaryRecord validation enforces score_is_proof=false.
+7. Future contradiction validation blocks VALIDATED_PRIME without verifier evidence.

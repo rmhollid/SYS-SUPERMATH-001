@@ -1,0 +1,134 @@
+{
+  "vector_set_id": "GENERATOR_FLOW_PRIMITIVE_BEHAVIOR_VECTORS",
+  "vectors": [
+    {
+      "expected_blockers": [],
+      "expected_status": "PASS",
+      "record": {
+        "approximation_method": "truncated_taylor",
+        "approximation_order": 4,
+        "audit_hash_sha256": "975a9b56518fff5ca169867e6bed6d508c2d6baa0ec2c1e2c38f2ddaa670808a",
+        "certification_boundary": "Example demonstrates record shape only; it does not certify exact global evolution.",
+        "exact_global_evolution_claim": false,
+        "generator_bound": 1.0,
+        "generator_representation": "matrix",
+        "operator_bound_estimate": 1.105170185,
+        "primitive_id": "GENERATOR_FLOW_PRIMITIVE",
+        "replay_record_id": "GENFLOW-REPLAY-EXAMPLE-0001",
+        "semantic_drift_metric": "declared_norm_delta",
+        "semantic_drift_value": 0.03125,
+        "state_dimension": 2,
+        "step_bound": 0.25,
+        "step_value": 0.1,
+        "validation_status": "PASS_WITH_WARNINGS",
+        "version": "0.1.0"
+      },
+      "vector_id": "GENFLOW_VALID_EXAMPLE"
+    },
+    {
+      "expected_blockers": [
+        "step_exceeds_declared_bound"
+      ],
+      "expected_status": "FAIL",
+      "record": {
+        "approximation_method": "truncated_taylor",
+        "approximation_order": 4,
+        "audit_hash_sha256": "d78b0ff986aa1837415596ad283c1ebeb9dd903a0be2e37fcc77f397e050ab05",
+        "certification_boundary": "Example demonstrates record shape only; it does not certify exact global evolution.",
+        "exact_global_evolution_claim": false,
+        "generator_bound": 1.0,
+        "generator_representation": "matrix",
+        "operator_bound_estimate": 1.105170185,
+        "primitive_id": "GENERATOR_FLOW_PRIMITIVE",
+        "replay_record_id": "GENFLOW-REPLAY-EXAMPLE-0001",
+        "semantic_drift_metric": "declared_norm_delta",
+        "semantic_drift_value": 0.03125,
+        "state_dimension": 2,
+        "step_bound": 0.25,
+        "step_value": 0.5,
+        "validation_status": "PASS_WITH_WARNINGS",
+        "version": "0.1.0"
+      },
+      "vector_id": "GENFLOW_REJECT_OVERSTEP"
+    },
+    {
+      "expected_blockers": [
+        "missing_required:replay_record_id",
+        "missing_replay_record"
+      ],
+      "expected_status": "FAIL",
+      "record": {
+        "approximation_method": "truncated_taylor",
+        "approximation_order": 4,
+        "audit_hash_sha256": "9ce301c5283567c5fbe72b26b001b4f7a27082763527edd98123d1954f3af1a7",
+        "certification_boundary": "Example demonstrates record shape only; it does not certify exact global evolution.",
+        "exact_global_evolution_claim": false,
+        "generator_bound": 1.0,
+        "generator_representation": "matrix",
+        "operator_bound_estimate": 1.105170185,
+        "primitive_id": "GENERATOR_FLOW_PRIMITIVE",
+        "semantic_drift_metric": "declared_norm_delta",
+        "semantic_drift_value": 0.03125,
+        "state_dimension": 2,
+        "step_bound": 0.25,
+        "step_value": 0.1,
+        "validation_status": "PASS_WITH_WARNINGS",
+        "version": "0.1.0"
+      },
+      "vector_id": "GENFLOW_REJECT_MISSING_REPLAY"
+    },
+    {
+      "expected_blockers": [
+        "missing_required:approximation_order",
+        "missing_or_invalid_approximation_order"
+      ],
+      "expected_status": "FAIL",
+      "record": {
+        "approximation_method": "truncated_taylor",
+        "audit_hash_sha256": "6958ce317c8da188407cbcabd91d166f2024f0838cf3459ace21cac8347b2b6b",
+        "certification_boundary": "Example demonstrates record shape only; it does not certify exact global evolution.",
+        "exact_global_evolution_claim": false,
+        "generator_bound": 1.0,
+        "generator_representation": "matrix",
+        "operator_bound_estimate": 1.105170185,
+        "primitive_id": "GENERATOR_FLOW_PRIMITIVE",
+        "replay_record_id": "GENFLOW-REPLAY-EXAMPLE-0001",
+        "semantic_drift_metric": "declared_norm_delta",
+        "semantic_drift_value": 0.03125,
+        "state_dimension": 2,
+        "step_bound": 0.25,
+        "step_value": 0.1,
+        "validation_status": "PASS_WITH_WARNINGS",
+        "version": "0.1.0"
+      },
+      "vector_id": "GENFLOW_REJECT_MISSING_APPROXIMATION_ORDER"
+    },
+    {
+      "expected_blockers": [
+        "exact_global_evolution_claim_not_certified"
+      ],
+      "expected_status": "FAIL",
+      "record": {
+        "approximation_method": "truncated_taylor",
+        "approximation_order": 4,
+        "audit_hash_sha256": "fd71b4a94eb6024e400b1021a4d1d27fcda6e701cbb33ce54bbf326da2c16ddc",
+        "certification_boundary": "Example demonstrates record shape only; it does not certify exact global evolution.",
+        "exact_global_evolution_claim": true,
+        "generator_bound": 1.0,
+        "generator_representation": "matrix",
+        "operator_bound_estimate": 1.105170185,
+        "primitive_id": "GENERATOR_FLOW_PRIMITIVE",
+        "replay_record_id": "GENFLOW-REPLAY-EXAMPLE-0001",
+        "semantic_drift_metric": "declared_norm_delta",
+        "semantic_drift_value": 0.03125,
+        "state_dimension": 2,
+        "step_bound": 0.25,
+        "step_value": 0.1,
+        "validation_status": "PASS_WITH_WARNINGS",
+        "version": "0.1.0"
+      },
+      "vector_id": "GENFLOW_REJECT_EXACTNESS_OVERCLAIM"
+    }
+  ],
+  "version": "0.1.0"
+}

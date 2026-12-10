@@ -1,0 +1,64 @@
+{
+  "edges": [
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-MATH-GOV-001"
+    },
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-MATHLANG-001"
+    },
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-MATH-SEMANTIC-CONTINUITY-001"
+    },
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-PRIME-DECODE-ENGINE-001"
+    },
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-BRA-001"
+    },
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-CPOG-001"
+    },
+    {
+      "from": "STD-PRIME-BOUNDARY-001",
+      "relation": "depends_on",
+      "to": "STD-CTI-002"
+    }
+  ],
+  "nodes": [
+    "STD-PRIME-BOUNDARY-001",
+    "STD-MATH-GOV-001",
+    "STD-MATHLANG-001",
+    "STD-MATH-SEMANTIC-CONTINUITY-001",
+    "STD-PRIME-DECODE-ENGINE-001",
+    "STD-BRA-001",
+    "STD-CPOG-001",
+    "STD-GOV-002",
+    "STD-HLANG-001",
+    "STD-VOIDMATH-001",
+    "STD-CTI-002",
+    "STD-STSF-004"
+  ],
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.2.0",
+  "primitive_dependencies": {
+    "GENERATOR_FLOW_PRIMITIVE": [
+      "STD-SUPERMATH-001",
+      "STD-MATH-SEMANTIC-CONTINUITY-001",
+      "CTI_SCORING",
+      "STSF_7.8.17"
+    ]
+  },
+  "root_standard": "STD-PRIME-BOUNDARY-001"
+}

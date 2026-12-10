@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "COMPOSITE_PRIMITIVE_ORDER_GENERATION_STANDARD"
+CATEGORY: "STSF_MATHEMATICAL_CONSTRUCTION_STANDARD"
+IDENTIFIER: "STD-CPOG-001"
+VERSION: "0.1.9"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines deterministic construction of higher-order mathematical candidates from declared primitives, mediators, operators, constraints, and bounded order-selection rules.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+PRIMITIVES -> MEDIATORS -> OPERATOR_GRAMMAR -> CANDIDATES -> LEGALITY -> ORDER -> PROPOSAL_RECORD.
+
+# 5. ARCHITECTURE
+The construction engine separates input admission, bounded operator synthesis, canonical candidate profiles, derivation evidence, and replay binding.
+
+# 6. INTERFACE_DEFINITIONS
+Inputs are closed MathematicalProblemRecord objects. Outputs are MathematicalCandidateSet proposal records.
+
+# 7. DATA_MODELS
+Primitive, mediator, operator-node, derivation-step, candidate, constraint, replay, and audit-hash records are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+Candidate generation is a bounded deterministic enumeration over an admitted operator grammar of depth at most three and candidate count at most sixteen; canonical profiles remain available as compatibility constructions.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23 and STD-MATH-GOV-001 v0.1.1.
+
+# 10. CONSTRAINTS
+No expression evaluation, unbounded search, theorem claim, hidden operator insertion, or protected action is permitted.
+
+# 11. FAILURE_MODES
+ERR_CPOG_INPUT, ERR_CPOG_BOUND, ERR_CPOG_OPERATOR, ERR_CPOG_REPLAY, or schema failure.
+
+# 12. SECURITY_CONSIDERATIONS
+Operators are data selected from a closed allowlist. Generated strings are never executed.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation passes; strict-type negative vectors pass; deterministic replay and bounded synthesis self-tests pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Add operators only through a versioned allowlist and behavior vectors. Preserve canonical serialization.
+
+# 15. VERSIONING_POLICY
+Version 0.1.9 supersedes 0.1.8 by binding current STSF governance and bounded operator-grammar synthesis.

@@ -1,0 +1,22 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.3.1
+DATE: 2026-07-11
+STATUS: REVIEW
+
+ADDED
+- Operational deterministic mathematical construction engine.
+- Closed MathematicalProblemRecord and MathematicalCandidateSet schemas.
+- Five symbolic construction profiles: weighted, gated, lexicographic, Pareto, robust floor.
+- Tokenizer mathematical problem fixture and canonical candidate-set example.
+- Runtime construct and validate-problem surfaces.
+- CLI construct, validation, self-test, and batch surfaces.
+- Batch execution for proposal-only construction tasks.
+- Fresh construction self-test and package CI gates.
+
+PRESERVED
+- All v0.3.0 files and historical records.
+- Prime-boundary, semantic-continuity, governance, MathLang, and generator-flow behavior.
+- No theorem, proof, cryptographic, physical, or global-solver certification.
+
+BOUNDARY
+Generated candidates are proposals requiring external measurement and validation. CTI was loaded as a sidecar but was not executed or scored for this release.

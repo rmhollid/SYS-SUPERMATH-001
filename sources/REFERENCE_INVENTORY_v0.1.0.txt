@@ -1,0 +1,13 @@
+Local reference standards intended for binding:
+- STD-PRIME-DECODE-ENGINE-001_v0.1.0
+- STD-BRA-001_v2.9.0
+- STD-CPOG-001_v0.1.8
+- STD-SPSA-001_v0.3.0
+- STD-BOUNDARY-001
+- STD-DECODE-001
+- STD-CTI-002
+- STD-STSF-004_v7.8.17
+
+v0.1.2 added references:
+- STD-GOV-002_v0.2.0.txt
+- validator_runtime_binding_v0.1.0.py

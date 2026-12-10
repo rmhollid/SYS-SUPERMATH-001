@@ -1,0 +1,17 @@
+{
+  "baseline": "0.5.5",
+  "observations": [
+    "The batch runner admits only construct, compile_tokenizer, evaluate_tokenizer, dry_run.",
+    "The hook and governance validator omit numerical search proposal actions.",
+    "Shared router already binds both numerical search engines and file byte limits.",
+    "Extend closed schemas and admission allowlists, enforce per-search compact UTF-8 payload limits, and keep hook staging only."
+  ],
+  "source_hashes": {
+    "prg/batch/supermath_batch_runner_v0.3.8.py": "6f3e6dfccfcb28f127d5189259f7b3319056316f6b9cefe3ea345ed10e180fcc",
+    "prg/governance/ai_batch_governance_validator_v0.1.3.py": "336620f20f84b07d01a907bea292db2aa360afb44cb137dc6576a221662b69bc",
+    "prg/hooks/supermath_ai_hook_contract_v0.1.3.py": "b63e2aae2838f5dfd64d579e9655e90912d163940b3db85bd6072989918bf619",
+    "prg/routing/supermath_program_router_v0.1.0.py": "9ab2172db631ae30d494abb181184e7fa31a6a52b5529c2dcff90c4d0f313ffc",
+    "schemas/hooks/AIHookRequest.schema.json": "ba0450387e51c4530cd4d4919af4bac58e1bc0a9937ee684033f9e1ce853a795",
+    "schemas/interfaces/SupermathBatchJob.schema.json": "c8b7b513d12d974cc237026cdb50e32987f26f2f184a7ccf2a29806d51bcf018"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "activation_claim_allowed": false,
+  "audit_hash_sha256": "dbffabdffbb389b2336b4027468c02bdc5a98c6b80b9039c6e7a1c21de2f0761",
+  "authority_scope": "PROPOSAL_ONLY",
+  "commit_authority": false,
+  "hook_id": "supermath_ai_hook_contract",
+  "hook_version": "0.1.0",
+  "requested_action": "propose_transform",
+  "required_governance_gate": "STD-MATH-GOV-001",
+  "status": "PROPOSAL_STAGED"
+}

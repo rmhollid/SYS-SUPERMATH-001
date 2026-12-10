@@ -1,0 +1,28 @@
+{
+  "compiler_version": "0.1.0",
+  "format": "supermath-tokenizer-math-behavior-v1",
+  "vectors": [
+    {
+      "expected_blueprints": 5,
+      "expected_objects_per_blueprint": 12,
+      "expected_status": "PROPOSAL_ONLY",
+      "input": "fixtures/tokenizer/tokenizer_math_request_v0.1.0.json",
+      "vector_id": "TOK-MATH-VALID-CANONICAL"
+    },
+    {
+      "expected_failure": "ERR_TOKENIZER_MATH",
+      "mutation": "settings.vocabulary_limit = reserved_token_count + 256",
+      "vector_id": "TOK-MATH-INVALID-CAPACITY"
+    },
+    {
+      "expected_failure": "ERR_TOKENIZER_MATH",
+      "mutation": "governance.training_execution = true",
+      "vector_id": "TOK-MATH-PROHIBITED-TRAINING"
+    },
+    {
+      "expected_relation": "byte-identical JSON",
+      "input": "canonical request executed twice",
+      "vector_id": "TOK-MATH-REPLAY"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 v0.2.4
+
+- Added CTI-governed semantic-continuity item status register.
+- Preserved certification boundaries for complete, partial, scaffolded, and open work.
+- No existing validator semantics changed.

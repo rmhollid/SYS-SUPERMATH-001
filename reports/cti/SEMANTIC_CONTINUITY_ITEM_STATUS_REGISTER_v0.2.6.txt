@@ -1,0 +1,59 @@
+# SEMANTIC_CONTINUITY_ITEM_STATUS_REGISTER_v0.2.6
+
+Package: STD-SUPERMATH-001_v0.2.6
+Policy: draft/scaffold status does not imply proof certification.
+
+- SEMCONT-ITEM-001: COMPLETE_APPLIED — Generate STD-MATH-SEMANTIC-CONTINUITY-001 artifact
+  Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+  Boundary: Draft standard exists; not theorem/proof certified.
+- SEMCONT-ITEM-002: COMPLETE_APPLIED — Increment Supermath package after semantic-continuity decisions
+  Evidence: CHANGELOG_v0.2.3.txt
+  Boundary: Package incremented to v0.2.3 for semantic-continuity artifact; v0.2.4 adds status register.
+- SEMCONT-ITEM-003: COMPLETE_APPLIED_MACHINE_READABLE — Write semantic-governance state machine into standard
+  Evidence: validation/continuity/SemanticGovernanceTransitionTable_v0.1.0.json
+  Boundary: Machine-readable transition table exists; runtime transition enforcement remains separate unless bound by validator.
+- SEMCONT-ITEM-004: COMPLETE_APPLIED_SCHEMA_EXAMPLE_NOTES — Create invariant-anchor data model schema fields and serialization
+  Evidence: schemas/continuity/InvariantAnchorRecord.schema.json; examples/continuity/InvariantAnchorRecord_canonical_example_v0.1.0.json; validation/continuity/INVARIANT_ANCHOR_RECORD_VALIDATION_NOTES_v0.1.0.txt
+  Boundary: Schema, canonical example, and validation notes exist; record-shape validation only, not theorem/proof certification.
+- SEMCONT-ITEM-005: COMPLETE_DRAFT_TEXT — Formalize fracture/reconstruction algorithms
+  Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+  Boundary: Algorithms included as draft normative text; deeper runtime vectors pending.
+- SEMCONT-ITEM-006: PARTIAL_DRAFT_MODEL — Complete recursive reinterpretation pressure model
+  Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+  Boundary: Model basis exists; reinforcement failure condition remains open.
+- SEMCONT-ITEM-007: OPEN_DECISION_REQUIRED — Select reinforcement failure condition
+  Evidence: validation/cti/MATH_SEMANTIC_CONTINUITY_DECISION_LOG_v0.1.0.json
+  Boundary: Decision pending; do not assume final wording.
+- SEMCONT-ITEM-008: OPEN_NOT_CREATED — Define semantic continuity audit/event records
+  Evidence: None
+  Boundary: No dedicated event/audit schema yet.
+- SEMCONT-ITEM-009: PARTIAL_APPLIED — Create semantic continuity schemas
+  Evidence: schemas/continuity/InvariantAnchorRecord.schema.json
+  Boundary: InvariantAnchorRecord exists; event/audit and state-transition schemas remain open.
+- SEMCONT-ITEM-010: PARTIAL_APPLIED_STUB — Create semantic continuity runtime validator
+  Evidence: prg/continuity/semantic_continuity_validator_v0.1.0.py
+  Boundary: Validator exists and self-tests, but coverage is not certification-grade.
+- SEMCONT-ITEM-011: OPEN_NOT_CREATED — Create semantic continuity behavior-vector fixtures
+  Evidence: None
+  Boundary: No dedicated behavior vectors for continuity validator yet.
+- SEMCONT-ITEM-012: PARTIAL_APPLIED — Update CI to validate semantic-continuity artifacts
+  Evidence: reports/ci/SUPERMATH_CI_REPORT_v0.2.3.json
+  Boundary: CI checks existence/self-test; schema semantics and behavior vectors still pending.
+- SEMCONT-ITEM-013: COMPLETE_APPLIED — Create STD-MATHLANG-001
+  Evidence: spec/language/STD-MATHLANG-001_v0.1.0.txt
+  Boundary: Draft exists; further HLANG binding can still improve it.
+- SEMCONT-ITEM-014: OPEN_NOT_INTEGRATED — Make AI hooks use semantic continuity envelopes
+  Evidence: schemas/ai/AIHookRequest.schema.json
+  Boundary: AI hook contract exists, but semantic continuity envelope binding is not wired.
+- SEMCONT-ITEM-015: OPEN_NOT_INTEGRATED — Expose semantic continuity inspection in CLI/GUI
+  Evidence: prg/cli/supermath_cli_v0.1.0.py
+  Boundary: CLI/GUI scaffolds exist but lack dedicated inspection workflows.
+- SEMCONT-ITEM-016: OPEN_NOT_INTEGRATED — Bind Prime Boundary to semantic continuity
+  Evidence: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt
+  Boundary: Prime Boundary exists; semantic continuity binding not yet encoded.
+- SEMCONT-ITEM-017: OPEN_NOT_INTEGRATED — Integrate Math Gov protected actions with semantic continuity
+  Evidence: spec/governance/STD-MATH-GOV-001_v0.1.0.txt
+  Boundary: Math Gov exists; semantic-continuity protected-action mapping remains open.
+- SEMCONT-ITEM-018: PARTIAL_APPLIED — Update package manifest/dependency graph links for semantic-continuity standard
+  Evidence: indexes/ARTIFACT_INDEX_v0.2.3.json
+  Boundary: Indexes were updated in v0.2.3; v0.2.4 adds explicit status register and manifest.

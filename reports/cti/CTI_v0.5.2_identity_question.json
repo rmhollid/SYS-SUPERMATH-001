@@ -1,0 +1,23 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.document_identity",
+      "reliability_score": 1.0,
+      "source_label": "OBSERVED_ACTIVE_IDENTITY_MISMATCHES_SHA256_9a9049acb95872cc7b6f1b83cedbb4a9007ee7e2eae1853af6fdc223dc393e55",
+      "value": "VERSIONED_IDENTITY_REPAIR_PRESERVE_RUNTIME_AND_HISTORY"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Should the observed active document identity mismatches be corrected by versioned successor documents while preserving runtime behavior and history?",
+  "target": {
+    "proposition_key": "supermath.repair.document_identity",
+    "value": "VERSIONED_IDENTITY_REPAIR_PRESERVE_RUNTIME_AND_HISTORY"
+  }
+}

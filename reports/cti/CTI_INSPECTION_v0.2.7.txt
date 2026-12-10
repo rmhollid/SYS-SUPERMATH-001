@@ -1,0 +1,17 @@
+CTI INSPECTION REPORT - STD-SUPERMATH-001 v0.2.7
+
+Inspection status: BOUNDED_REPAIR_APPLIED
+Claim status: NO_THEOREM_OR_PROOF_CERTIFICATION_CLAIMED
+
+Applied repairs:
+1. Manifest hash semantics separated into MANIFEST.sha256 for MANIFEST.json and MANIFEST_FILE_HASHES_v0.2.7.sha256 for per-file hashes.
+2. Current package standard added as spec/STD-SUPERMATH-001_v0.2.7.txt.
+3. CI runner v0.2.7 rejects zero-section active standards and active stub-named paths.
+4. Active stub-named runtime/report files retired to archive/stubs/retired_v0.2.7 and replaced by bounded non-stub active artifacts.
+5. Release certification boundary made explicit: package structure and bounded runtime surfaces may validate; theorem, proof, primality, cryptographic, or physics claims are not certified by this package release.
+
+Remaining non-claims:
+- This release does not prove any theorem.
+- This release does not certify prime prediction.
+- This release does not certify cryptographic capability.
+- This release does not promote heuristic output into validated mathematics.

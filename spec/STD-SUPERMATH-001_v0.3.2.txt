@@ -1,0 +1,58 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_PACKAGE_STANDARD"
+CATEGORY: "STSF_PROGRAM_PACKAGE_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-001"
+VERSION: "0.3.2"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-11"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE", "STSF_SELF_CONTAINED_SOURCE_SYSTEM_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines Supermath as a governed mathematical construction framework. Version 0.3.2 adds the first domain compiler: validated generic candidate formulations are transformed into complete deterministic tokenizer-mathematics blueprints covering primitive representation, bounded span formation, feasibility, vocabulary promotion, semantic anchoring, token-ID assignment, segmentation, exact decode, and vocabulary evolution.
+
+# 3. DEFINITIONS
+MATHEMATICAL_PROBLEM_RECORD: A closed record declaring goal, primitives, measures, constraints, assumptions, profiles, and governance boundaries.
+MATHEMATICAL_CANDIDATE_SET: A deterministic collection of symbolic profile formulations.
+TOKENIZER_MATH_REQUEST: A closed request binding one problem record to bounded tokenizer settings.
+TOKENIZER_MATH_BLUEPRINT: A complete proposal-only tokenizer mathematical architecture derived from one source candidate.
+SEMANTIC_ANCHOR: A content-addressed identity independent of compact runtime token IDs.
+PROPOSAL_ONLY: A state permitting inspection and downstream testing without truth, optimality, or fitness certification.
+
+# 4. SYSTEM_OVERVIEW
+The governed flow is PROBLEM_RECORD -> GENERIC_CANDIDATES -> TOKENIZER_REQUEST -> BYTE_PRIMITIVES -> SPAN_SET -> EVIDENCE_VECTOR -> FEASIBILITY_GATE -> PROFILE_ORDER -> BOUNDED_VOCABULARY -> ANCHOR_AND_ID_RULES -> SEGMENTATION_RECURRENCE -> EXACT_DECODE -> EVOLUTION_RULE -> BLUEPRINT_SET -> EXTERNAL_MEASUREMENT.
+
+# 5. ARCHITECTURE
+The existing construction engine remains authoritative for generic candidate profiles. The tokenizer compiler is a separate domain component at prg/engines/tokenizer_math/tokenizer_math_compiler_v0.1.0.py governed by spec/runtime/SUPERMATH_TOKENIZER_MATH_COMPILER_v0.1.0.txt. Root runtime, CLI, batch, CI, schemas, fixtures, examples, and validation surfaces expose the component without training or arbitrary expression execution.
+
+# 6. INTERFACE_DEFINITIONS
+The package SHALL expose package status, generic problem validation, generic candidate construction, tokenizer request validation, tokenizer blueprint compilation, deterministic self-tests, batch proposal execution, and current CI. Tokenizer compilation accepts one TokenizerMathRequest and returns one TokenizerMathBlueprintSet.
+
+# 7. DATA_MODELS
+Normative current records are MathematicalProblemRecord, MathematicalCandidateSet, TokenizerMathRequest, TokenizerMathBlueprintSet, mathematical object, invariant, algorithm step, complexity bound, measurement requirement, validation boundary, replay hash, semantic anchor rule, and vocabulary transition rule.
+
+# 8. ALGORITHMIC_FORMALISM
+Let B0 be the permanent 256-byte alphabet, S_L(C) the set of corpus spans of byte length two through L, F(span) the product of declared hard-constraint indicators, and prec_p the deterministic total order induced by construction profile p plus content-anchor tie-break. The active vocabulary is reserved tokens union B0 union the first bounded feasible spans under prec_p. Encoding uses dynamic programming with lexicographic cost over token count, promotion rank, and anchor sequence. Decoding concatenates stored token byte payloads exactly. Vocabulary evolution preserves anchors and never reuses retired numeric IDs.
+
+# 9. DEPENDENCIES
+Required local authorities are STD-STSF-004_v7.8.23, STD-CPOG-001, STD-BRA-001, STD-DECODE-001, STD-MATH-GOV-001, STD-MATH-SEMANTIC-CONTINUITY-001, PRG-SUPERMATH-CONSTRUCTION-001_v0.1.0, and PRG-SUPERMATH-TOKENIZER-MATH-001_v0.1.0. CTI may inspect resulting records only when a verified external CTI runtime actually executes and records evidence.
+
+# 10. CONSTRAINTS
+The tokenizer compiler MUST retain all 256 byte tokens, require vocabulary capacity above reserved plus byte tokens, bound span length and context, reject unknown fields and prohibited governance flags, preserve deterministic replay, and emit inert formulas only. It MUST NOT read a corpus, measure spans, train a model, promote a winning blueprint, execute generated mathematics, claim semantic truth, or certify optimality.
+
+# 11. FAILURE_MODES
+ERR_TOKENIZER_MATH, invalid closed request, invalid nested problem, unsupported alphabet, invalid capacity, span length above context, unsupported policy, prohibited action flag, missing construction engine, deterministic replay mismatch, blueprint hash collision, schema failure, entrypoint failure, manifest mismatch, or package CI failure.
+
+# 12. SECURITY_CONSIDERATIONS
+All formulas are data. The runtime is local and standard-library-only, imports only package-owned versioned modules, performs no network operation, evaluates no caller expression, executes no generated string, and bounds candidate count, span length, vocabulary limit, and policy enumeration.
+
+# 13. VALIDATION_CRITERIA
+Current standards contain fifteen STSF sections; schemas parse; generic construction self-test passes; tokenizer compiler self-test passes; canonical request yields five byte-identical replayable blueprints with twelve required mathematical objects each; invalid capacity and training execution fail closed; root runtime, CLI, batch, entrypoints, indexes, manifest payload, hash list, and fresh-extraction CI pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Domain compilers SHALL consume validated generic candidate sets and SHALL remain separate from corpus measurement and numeric evaluation. New tokenizer policies require versioned standards, schemas, fixtures, behavior vectors, replay examples, self-test evidence, CI binding, manifest regeneration, and DVA preservation evidence.
+
+# 15. VERSIONING_POLICY
+Every mutation increments the package version. Version 0.3.2 supersedes 0.3.1 by adding complete tokenizer mathematical blueprint compilation while preserving all prior files and runtime surfaces. Historical artifacts remain immutable. The outer archive filename increments to v0.3.2; the inherited archive root record remains preserved by DVA.

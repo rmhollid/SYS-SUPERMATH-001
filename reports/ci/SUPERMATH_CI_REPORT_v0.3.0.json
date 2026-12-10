@@ -1,0 +1,695 @@
+{
+  "audit_hash_sha256": "1f4ee93b877804485b724964aab6e10541b3035004db647a166aa46ee74b6d62",
+  "checks": [
+    {
+      "check_id": "CI-ARTIFACT-EXISTS",
+      "results": [
+        {
+          "artifact": "spec/STD-SUPERMATH-001_v0.3.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "schemas/primitives/GeneratorFlowPrimitiveRecord.schema.json",
+          "exists": true
+        },
+        {
+          "artifact": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py",
+          "exists": true
+        },
+        {
+          "artifact": "reports/cti/CTI_ISSUE_SOLUTION_SCORING_v0.3.0.json",
+          "exists": true
+        },
+        {
+          "artifact": "reports/cti/ISSUE_SOLUTION_REGISTER_v0.3.0.json",
+          "exists": true
+        },
+        {
+          "artifact": "indexes/ARTIFACT_INDEX_v0.3.0.json",
+          "exists": true
+        },
+        {
+          "artifact": "indexes/RUNTIME_ENTRYPOINT_MAP_v0.3.0.json",
+          "exists": true
+        },
+        {
+          "artifact": "manifest/MANIFEST.json",
+          "exists": true
+        },
+        {
+          "artifact": "manifest/MANIFEST.sha256",
+          "exists": true
+        },
+        {
+          "artifact": "manifest/MANIFEST_FILE_HASHES_v0.3.0.sha256",
+          "exists": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-JSON-SCHEMA-MINIMAL",
+      "results": [
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/PrimeBoundaryRecord.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/StaircaseProfileRecord.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/batch/BatchJobGovernance.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/continuity/InvariantAnchorRecord.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/continuity/SemanticContinuityTrace.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/continuity/SemanticGovernanceTransitionTable.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/cti/CTIIssueSolutionRecord.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/governance/ProtectedMathematicalAction.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/hooks/AIHookRequest.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/interfaces/SupermathBatchJob.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/interfaces/SupermathOperationalSurface.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/language/MathSemanticEnvelope.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/primitives/GeneratorFlowPrimitiveRecord.schema.json"
+        },
+        {
+          "minimal_shape": true,
+          "parseable": true,
+          "schema": "schemas/root/PrimeBoundaryConstructionRecord.schema.json"
+        }
+      ],
+      "schema_count": 14,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CTI-ISSUE-REGISTER",
+      "has_audit_hash": true,
+      "issue_count": 6,
+      "register": "reports/cti/ISSUE_SOLUTION_REGISTER_v0.3.0.json",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ACTIVE-SPEC-STSF-ENUMERATION",
+      "doc_count": 11,
+      "results": [
+        {
+          "accepted": true,
+          "doc": "spec/STD-SUPERMATH-001_v0.1.6.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/STD-SUPERMATH-001_v0.2.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/STD-SUPERMATH-001_v0.2.7.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/STD-SUPERMATH-001_v0.2.8.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/STD-SUPERMATH-001_v0.3.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/governance/STD-MATH-GOV-001_v0.1.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        },
+        {
+          "accepted": true,
+          "doc": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+          "explicit_non_stsf_classification": false,
+          "section_markers": 15
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-NO-ACTIVE-STUB-PATHS",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-NO-COMPILED-CACHE-ARTIFACTS",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-CURRENT-ENTRYPOINT-BINDINGS",
+      "results": [
+        {
+          "accepted": true,
+          "entrypoint": "runtime_status",
+          "exists": true,
+          "expected": "prg/supermath_runtime_v0.3.0.py",
+          "observed": "prg/supermath_runtime_v0.3.0.py"
+        },
+        {
+          "accepted": true,
+          "entrypoint": "batch_dry_run",
+          "exists": true,
+          "expected": "prg/batch/supermath_batch_runner_v0.3.0.py",
+          "observed": "prg/batch/supermath_batch_runner_v0.3.0.py"
+        },
+        {
+          "accepted": true,
+          "entrypoint": "gui_status",
+          "exists": true,
+          "expected": "prg/gui/supermath_gui_v0.3.0.py",
+          "observed": "prg/gui/supermath_gui_v0.3.0.py"
+        },
+        {
+          "accepted": true,
+          "entrypoint": "ci",
+          "exists": true,
+          "expected": "prg/ci/supermath_ci_runner_v0.3.0.py",
+          "observed": "prg/ci/supermath_ci_runner_v0.3.0.py"
+        },
+        {
+          "accepted": true,
+          "entrypoint": "generator_flow_primitive",
+          "exists": true,
+          "expected": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py",
+          "observed": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ARTIFACT-MANIFEST-AGREEMENT",
+      "index_count": 187,
+      "index_list_count": 187,
+      "manifest_count": 187,
+      "manifest_list_count": 187,
+      "same_paths": true,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-HASH-SEPARATION",
+      "results": [
+        {
+          "artifact": "manifest/MANIFEST.json",
+          "exists": true
+        },
+        {
+          "artifact": "manifest/MANIFEST.sha256",
+          "exists": true
+        },
+        {
+          "artifact": "manifest/MANIFEST_FILE_HASHES_v0.3.0.sha256",
+          "exists": true
+        },
+        {
+          "artifact": "manifest/MANIFEST.sha256",
+          "expected_manifest_sha256": "77a7ce810866e0169e3738628fb2a633b4e35c6912f2dd4160939a94f0eeb1ec",
+          "hash_match": true,
+          "observed": "77a7ce810866e0169e3738628fb2a633b4e35c6912f2dd4160939a94f0eeb1ec"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-AUTHORITATIVE-CURRENT-ARTIFACTS",
+      "results": [
+        {
+          "accepted": true,
+          "exists": true,
+          "expected": "spec/STD-SUPERMATH-001_v0.3.0.txt",
+          "key": "main_standard",
+          "observed": "spec/STD-SUPERMATH-001_v0.3.0.txt"
+        },
+        {
+          "accepted": true,
+          "exists": true,
+          "expected": "indexes/ARTIFACT_INDEX_v0.3.0.json",
+          "key": "artifact_index",
+          "observed": "indexes/ARTIFACT_INDEX_v0.3.0.json"
+        },
+        {
+          "accepted": true,
+          "exists": true,
+          "expected": "indexes/SCHEMA_INDEX_v0.3.0.json",
+          "key": "schema_index",
+          "observed": "indexes/SCHEMA_INDEX_v0.3.0.json"
+        },
+        {
+          "accepted": true,
+          "exists": true,
+          "expected": "indexes/VALIDATION_INDEX_v0.3.0.json",
+          "key": "validation_index",
+          "observed": "indexes/VALIDATION_INDEX_v0.3.0.json"
+        },
+        {
+          "accepted": true,
+          "exists": true,
+          "expected": "indexes/RUNTIME_ENTRYPOINT_MAP_v0.3.0.json",
+          "key": "runtime_entrypoint_map",
+          "observed": "indexes/RUNTIME_ENTRYPOINT_MAP_v0.3.0.json"
+        },
+        {
+          "accepted": true,
+          "exists": true,
+          "expected": "reports/ci/SUPERMATH_CI_REPORT_v0.3.0.json",
+          "key": "ci_report",
+          "observed": "reports/ci/SUPERMATH_CI_REPORT_v0.3.0.json"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MATH-GOV-BEHAVIOR-VECTORS",
+      "passed": 6,
+      "results": [
+        {
+          "behavior_vector_id": "BV-MGOV-001-VALID-TRAVERSAL",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-002-SELF-CERTIFICATION",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-003-UNVERIFIED-THEOREM",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-004-MISSING-EVIDENCE",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-005-VERIFIED-EXTERNAL-CLAIM",
+          "passed": true
+        },
+        {
+          "behavior_vector_id": "BV-MGOV-006-UNVERIFIED-EXTERNAL-CLAIM",
+          "passed": true
+        }
+      ],
+      "status": "PASS",
+      "total": 6
+    },
+    {
+      "check_id": "CI-GENERATOR-FLOW-PRIMITIVE",
+      "results": [
+        {
+          "artifact": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "schemas/primitives/GeneratorFlowPrimitiveRecord.schema.json",
+          "exists": true
+        },
+        {
+          "artifact": "examples/primitives/GeneratorFlowPrimitiveRecord_example_v0.1.0.json",
+          "exists": true
+        },
+        {
+          "artifact": "validation/primitives/GENERATOR_FLOW_PRIMITIVE_VALIDATION_PROFILE_v0.1.0.txt",
+          "exists": true
+        },
+        {
+          "artifact": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py",
+          "exists": true
+        },
+        {
+          "artifact": "fixtures/primitives/generator_flow_primitive_behavior_vectors_v0.1.0.json",
+          "exists": true
+        },
+        {
+          "schema_strictness_ok": true
+        },
+        {
+          "example_hash_nonplaceholder": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-RUN:prg/primitives/generator_flow_primitive_validator_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "passed": 5,
+        "results": [
+          {
+            "expected_blockers": [],
+            "expected_status": "PASS",
+            "observed_blockers": [],
+            "observed_status": "PASS",
+            "passed": true,
+            "vector_id": "GENFLOW_VALID_EXAMPLE"
+          },
+          {
+            "expected_blockers": [
+              "step_exceeds_declared_bound"
+            ],
+            "expected_status": "FAIL",
+            "observed_blockers": [
+              "step_exceeds_declared_bound"
+            ],
+            "observed_status": "FAIL",
+            "passed": true,
+            "vector_id": "GENFLOW_REJECT_OVERSTEP"
+          },
+          {
+            "expected_blockers": [
+              "missing_replay_record",
+              "missing_required:replay_record_id"
+            ],
+            "expected_status": "FAIL",
+            "observed_blockers": [
+              "missing_replay_record",
+              "missing_required:replay_record_id"
+            ],
+            "observed_status": "FAIL",
+            "passed": true,
+            "vector_id": "GENFLOW_REJECT_MISSING_REPLAY"
+          },
+          {
+            "expected_blockers": [
+              "missing_or_invalid_approximation_order",
+              "missing_required:approximation_order"
+            ],
+            "expected_status": "FAIL",
+            "observed_blockers": [
+              "missing_or_invalid_approximation_order",
+              "missing_required:approximation_order"
+            ],
+            "observed_status": "FAIL",
+            "passed": true,
+            "vector_id": "GENFLOW_REJECT_MISSING_APPROXIMATION_ORDER"
+          },
+          {
+            "expected_blockers": [
+              "exact_global_evolution_claim_not_certified"
+            ],
+            "expected_status": "FAIL",
+            "observed_blockers": [
+              "exact_global_evolution_claim_not_certified"
+            ],
+            "observed_status": "FAIL",
+            "passed": true,
+            "vector_id": "GENFLOW_REJECT_EXACTNESS_OVERCLAIM"
+          }
+        ],
+        "self_test_status": "PASS",
+        "total": 5,
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/root/prime_boundary_core_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "record": {
+          "audit": {
+            "audit_hash_sha256": "cd665d56f94f14f8749e4aa7675bfdf0fde4f0193aafcbfd66f9ed4084887af1"
+          },
+          "boundary_state": {
+            "boundary_class": "BOUNDARY_UNRESOLVED"
+          },
+          "claim_classification": {
+            "claim_class": "ABSTRACT_SIMULATION",
+            "claim_separation_status": "PASS"
+          },
+          "failure_records": [],
+          "record_id": "PB-101",
+          "standard_id": "STD-PRIME-BOUNDARY-001",
+          "validation_record": {
+            "classification": "BOUNDARY_UNRESOLVED",
+            "validation_status": "UNVERIFIED"
+          },
+          "value": 101
+        },
+        "self_test_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/language/mathlang_qualifier_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "sample": {
+          "claim_classification": "SPECULATIVE_PATTERN",
+          "envelope_id": "MATHLANG-LOCAL-001",
+          "qualification_status": "partially_qualifies",
+          "standard_id": "STD-MATHLANG-001",
+          "symbolic_role": "unknown_or_user_supplied",
+          "uncertainty_notes": "Initial scaffold classification; specialist validation required.",
+          "validation_status": "valid_with_warnings"
+        },
+        "self_test_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/continuity/semantic_continuity_validator_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "sample": {
+          "blockers": [],
+          "missing_required_fields": [],
+          "validation_status": "PASS"
+        },
+        "self_test_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/governance/math_gov_protected_action_validator_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "d56964b12b51e375f93344f078653b430fca9f209ac9393caed457d490d50069",
+        "results": [
+          {
+            "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+            "name": "valid_traversal_authorization",
+            "observed_decision": "APPROVE_WITH_CONSTRAINTS",
+            "passed": true
+          },
+          {
+            "expected_decision": "QUARANTINE",
+            "name": "reject_self_certification",
+            "observed_decision": "QUARANTINE",
+            "passed": true
+          },
+          {
+            "expected_decision": "DENY",
+            "name": "reject_unverified_promotion",
+            "observed_decision": "DENY",
+            "passed": true
+          }
+        ],
+        "runtime_id": "math_gov_protected_action_validator",
+        "self_test_status": "PASS",
+        "standard_id": "STD-MATH-GOV-001"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/governance/ai_batch_governance_validator_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "results": [
+          {
+            "case": "ai_pass",
+            "expected": "PASS",
+            "got": "PASS",
+            "passed": true
+          },
+          {
+            "case": "ai_proof_block",
+            "expected": "FAIL",
+            "got": "FAIL",
+            "passed": true
+          },
+          {
+            "case": "batch_pass",
+            "expected": "PASS",
+            "got": "PASS",
+            "passed": true
+          },
+          {
+            "case": "batch_write_block",
+            "expected": "FAIL",
+            "got": "FAIL",
+            "passed": true
+          }
+        ],
+        "self_test_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/supermath_runtime_v0.3.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "62344ab9bfb6f5e0622b9737bde1672adad0939e8b7463ca32fd1760563b18f0",
+        "claim_boundary": "No theorem, primality, cryptographic, or proof-completion claims are made by this runtime.",
+        "implemented_surfaces": [
+          "package_status",
+          "record_shape_check"
+        ],
+        "missing_required_artifacts": [],
+        "required_artifact_count": 7,
+        "runtime_id": "supermath_runtime",
+        "runtime_version": "0.3.0",
+        "self_test_status": "PASS",
+        "standard_id": "STD-SUPERMATH-001",
+        "standard_version": "0.3.0",
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/batch/supermath_batch_runner_v0.3.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "095a8a2f31ae619c7dc4f3787963bcef0515bd203c43299ba41c5aa52204a863",
+        "claim_boundary": "Dry-run plan only; no protected mathematical promotion or execution occurs.",
+        "dry_run": true,
+        "execution_permitted": false,
+        "failure_records": [],
+        "job_id": "SELFTEST-BATCH-001",
+        "runner_id": "supermath_batch_runner",
+        "runner_version": "0.3.0",
+        "self_test_status": "PASS",
+        "task_count": 1,
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/gui/supermath_gui_v0.3.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "claim_boundary": "GUI exposes status text only unless separately wired through STD-MATH-GOV-001 enforcement.",
+        "mode": "READ_ONLY_STATUS_SURFACE",
+        "protected_action_execution": false,
+        "self_test_status": "PASS",
+        "surface_id": "supermath_gui_status_surface",
+        "surface_version": "0.3.0",
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/gui/supermath_gui_v0.3.0.py ",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "claim_boundary": "GUI exposes status text only unless separately wired through STD-MATH-GOV-001 enforcement.",
+        "mode": "READ_ONLY_STATUS_SURFACE",
+        "protected_action_execution": false,
+        "reason": "default non-blocking JSON status; use --launch for Tk surface",
+        "surface_id": "supermath_gui_status_surface",
+        "surface_version": "0.3.0",
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-POST-RUN-CACHE-CLEANUP",
+      "offenders": [],
+      "status": "PASS"
+    }
+  ],
+  "ci_status": "PASS",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.0",
+  "runner_id": "supermath_ci_runner",
+  "runner_version": "0.3.0"
+}

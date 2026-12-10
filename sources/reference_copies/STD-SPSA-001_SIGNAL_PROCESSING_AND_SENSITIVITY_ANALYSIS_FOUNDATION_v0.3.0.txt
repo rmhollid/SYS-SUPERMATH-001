@@ -1,0 +1,694 @@
+# 1. DOCUMENT_METADATA
+NAME: "SIGNAL_PROCESSING_AND_SENSITIVITY_ANALYSIS_FOUNDATION"
+CATEGORY: "CONCEPTUAL_ENGINEERING_FRAMEWORK"
+IDENTIFIER: "STD-SPSA-001"
+DOCUMENT_VERSION: "0.3.0"
+SOURCE_CONVERSATION: "Signal Processing and Sensitivity Analysis"
+RECONSTRUCTION_STATUS: "THIRD_PASS_CLASSIFICATION_LAYER"
+STSF_COMPATIBILITY_TARGET: "7.8.15"
+EMPIRICAL_STATUS: "UNSORTED"
+SOURCE_BASIS: "Conversation transfer packet plus user-provided first-pass reconstruction"
+AUTHOR: "Robert Michael Holliday"
+
+# 2. PURPOSE_SCOPE
+This document reconstructs and preserves the central technical framework from the conversation named "Signal Processing and Sensitivity Analysis."
+
+The framework concerns a speculative solid-state drive architecture described through signal-processing behavior, harmonic impedance, resonant field balancing, digital interference, passive self-regulation, phase coherence, geometry sensitivity, and thermal saturation limits.
+
+This document does not assert that the described physics is empirically valid. It preserves the model as an engineering-concept object so that later work can classify each claim into one or more of the following categories:
+
+- physically grounded engineering
+- abstract simulation model
+- speculative physics
+- fictional/worldbuilding material
+- unsupported model-generated content
+- safety-critical non-actionable concept
+
+This reconstruction preserves explicit conversation claims separately from inferred or model-generated claims.
+
+# 3. DEFINITIONS
+DEFINITION_001:
+TERM: "101-standard"
+MEANING: "A conversation-defined default hardware or design class associated with the default drive architecture."
+STATUS: "UNSORTED"
+SOURCE_STATUS: "EXPLICIT"
+NOTES: "Formal dimensional, material, and performance definition remains undefined."
+
+DEFINITION_002:
+TERM: "101-grey skin"
+MEANING: "A stated exterior material, coating, or finish used for shielding, wear protection, and thermal radiation."
+STATUS: "UNSORTED"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_003:
+TERM: "Digital Resonance"
+MEANING: "A stated method of controlling system behavior through discrete material layering, impedance relationships, and harmonic field effects instead of mechanical motion."
+STATUS: "ABSTRACT_MODEL_CANDIDATE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_004:
+TERM: "Digital Interference"
+MEANING: "A stated mechanism where material layering creates discrete logic-like steps or gates for regulating field behavior."
+STATUS: "ABSTRACT_MODEL_CANDIDATE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_005:
+TERM: "Differential Waveguide"
+MEANING: "A layered internal structure used for field trimming, thermal dissipation, and resonance shaping."
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_006:
+TERM: "Virtual Cavity"
+MEANING: "A resonant domain created by material geometry or embedded structures rather than by a fully open physical cavity."
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_007:
+TERM: "True Cavity Organ"
+MEANING: "One of seven major resonant drive sections where the conversation states antiproton excitation occurs."
+STATUS: "SPECULATIVE_PHYSICS_CANDIDATE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_008:
+TERM: "Common Manifold"
+MEANING: "A shared resonant plenum or coupling structure connecting the seven true cavity organs."
+STATUS: "ABSTRACT_ARCHITECTURE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_009:
+TERM: "Thermal Rot"
+MEANING: "A named failure condition where coherent field behavior breaks down into incoherent heat or noise."
+STATUS: "ABSTRACT_FAILURE_MODE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_010:
+TERM: "Metal Kibble"
+MEANING: "A named catastrophic failure condition where translation coherence is lost and the vessel structure is shredded by shear effects."
+STATUS: "FICTIONAL_OR_SPECULATIVE_FAILURE_MODE"
+SOURCE_STATUS: "EXPLICIT"
+
+DEFINITION_011:
+TERM: "Unified Phase Front"
+MEANING: "A required coherent phase condition across the drive, vessel, and translated field region."
+STATUS: "ABSTRACT_MODEL_CANDIDATE"
+SOURCE_STATUS: "EXPLICIT / MODEL_GENERATED"
+
+DEFINITION_012:
+TERM: "Kinetic Mixing Portal"
+MEANING: "A stated interface between visible-sector fields and mirror-sector partners using a mixing constant epsilon."
+STATUS: "SPECULATIVE_PHYSICS_CANDIDATE"
+SOURCE_STATUS: "MODEL_GENERATED"
+
+# 4. SYSTEM_OVERVIEW
+The reconstructed system is a solid-state, potted poly-ceramic resonant architecture. It uses a seven-section drive ring connected by a common manifold. Beneath or within the drive structure is a bottom section containing differential waveguides and a virtual cavity array.
+
+A central-axis door or aperture is placed at a neutral point of the manifold where gravitational or field gradients are described as balanced.
+
+The system is described as relying on passive geometric frustration, digital resonance, material layering, harmonic impedance, phase coherence, and thermal limits rather than active mechanical steering.
+
+The core engineering shape is:
+
+- seven resonant drive organs
+- common manifold
+- differential waveguide base
+- virtual cavity array
+- central-axis operational void
+- poly-ceramic body
+- 101-grey skin
+- embedded organometallic dots
+- strict coherence and thermal limits
+
+RECONSTRUCTION_NOTE:
+This system overview preserves the conceptual architecture only. It does not provide build instructions, material recipes, operating procedures, energy-source instructions, or hazardous experimental steps.
+
+# 5. ARCHITECTURE
+COMPONENT_001:
+NAME: "Seven True Cavity Organs"
+COUNT: "7"
+FUNCTION: "Primary resonant drive sections."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "SPECULATIVE_PHYSICS_CANDIDATE"
+NOTES: "Conversation states these are the true cavity organs where antiproton excitation occurs."
+
+COMPONENT_002:
+NAME: "Common Manifold"
+FUNCTION: "Connects the seven true cavity organs into one coupled resonant system."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ABSTRACT_ARCHITECTURE"
+NOTES: "Acts as shared plenum or phase-coupling structure."
+
+COMPONENT_003:
+NAME: "Bottom Section"
+FUNCTION: "Houses differential waveguides and virtual cavity domains."
+SOURCE_STATUS: "EXPLICIT / INFERRED"
+STATUS: "ABSTRACT_ARCHITECTURE"
+
+COMPONENT_004:
+NAME: "Differential Waveguides"
+FUNCTION: "Field trimming, impedance shaping, thermal dissipation, and resonance control."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+
+COMPONENT_005:
+NAME: "Virtual Cavity Array"
+FUNCTION: "Passive balancing of field behavior through resonant domains."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+
+COMPONENT_006:
+NAME: "Central Axis Door"
+FUNCTION: "Operational interface located on the neutral central axis."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ABSTRACT_ARCHITECTURE"
+NOTES: "The source states the door is useful for operations that require it there."
+
+COMPONENT_007:
+NAME: "Poly-Ceramic Matrix"
+FUNCTION: "Primary potted structural and resonant material."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ENGINEERING_MATERIAL_PLACEHOLDER"
+
+COMPONENT_008:
+NAME: "Organometallic Dots"
+FUNCTION: "Embedded nodes used to create virtual cavity behavior."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "UNSORTED"
+NOTES: "No composition, geometry, safety profile, or fabrication pathway is defined."
+
+COMPONENT_009:
+NAME: "101-Grey Skin"
+FUNCTION: "Shielding, wear protection, thermal radiation."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "MATERIAL_PLACEHOLDER"
+
+# 6. INTERFACE_DEFINITIONS
+INTERFACE_001:
+NAME: "Iface-Common-Manifold"
+CONNECTS: "Seven true cavity organs."
+FUNCTION: "Maintains shared resonance and phase coupling across the organ set."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ABSTRACT_ARCHITECTURE"
+
+INTERFACE_002:
+NAME: "Iface-Kinetic-Mixing-Portal"
+CONNECTS: "Visible-sector fields and mirror-sector partners."
+PARAMETER: "epsilon ≈ 10^-3"
+FUNCTION: "Conversation-stated field coupling path."
+SOURCE_STATUS: "MODEL_GENERATED"
+STATUS: "SPECULATIVE_PHYSICS_CANDIDATE"
+
+INTERFACE_003:
+NAME: "Iface-Central-Axis-Door"
+CONNECTS: "Translated interior and external operational environment."
+FUNCTION: "Operational passage located at central neutral axis."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ABSTRACT_ARCHITECTURE"
+
+INTERFACE_004:
+NAME: "Iface-Bottom-Waveguide-Thermal"
+CONNECTS: "Manifold energy distribution to skin/radiative structure."
+FUNCTION: "Thermal dissipation and field trimming."
+SOURCE_STATUS: "INFERRED"
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+
+# 7. DATA_MODELS
+DATA_MODEL_001:
+NAME: "Modeler's Master Files"
+PURPOSE: "Design and tuning data for the default or custom drive/vessel configuration."
+SOURCE_STATUS: "INFERRED"
+STATUS: "ABSTRACT_CONFIGURATION_MODEL"
+
+FIELDS:
+- physical_mass
+- vessel_size
+- displacement_ratio
+- power_rating
+- manifold_volume
+- waveguide_step_height
+- organ_count
+- material_stack
+- virtual_cavity_layout
+- phase_target
+- impedance_target
+- thermal_limit
+- safety_cap_reference
+- coherence_metric
+
+FIELD_STATUS:
+- exact units: "UNDEFINED"
+- exact validation rules: "UNDEFINED"
+- accepted ranges: "UNDEFINED"
+- empirical source: "UNDEFINED"
+- dimensional basis: "UNDEFINED"
+
+NOTES:
+The fields are retained as a simulation/configuration schema candidate, not as a validated engineering calculation model.
+
+# 8. ALGORITHMIC_FORMALISM
+FORMALISM_001:
+NAME: "Gravity Energy Difference Postulate"
+EXPRESSION: "G_quantum = E_mirror - E_ground"
+SOURCE_STATUS: "MODEL_GENERATED"
+CONVERSATION_MEANING: "Gravity is the energy difference between a particle and its mirror partner."
+STATUS: "SPECULATIVE_PHYSICS_CANDIDATE"
+VALIDATION_STATE: "UNVALIDATED"
+
+FORMALISM_002:
+NAME: "Energy Cap Rule"
+VALUE: "10%"
+CONVERSATION_MEANING: "Safety limit or boiling point of the field."
+REFERENCE_BASIS: "UNDEFINED"
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "UNSORTED"
+VALIDATION_STATE: "UNVALIDATED"
+
+FORMALISM_003:
+NAME: "Kinetic Mixing Constant"
+SYMBOL: "epsilon"
+VALUE: "approximately 10^-3"
+CONVERSATION_MEANING: "Tuning parameter for kinetic mixing portal."
+SOURCE_STATUS: "MODEL_GENERATED"
+STATUS: "SPECULATIVE_PHYSICS_CANDIDATE"
+VALIDATION_STATE: "UNVALIDATED"
+
+FORMALISM_004:
+NAME: "Quarter-Wavelength Layering"
+VALUE: "lambda/4"
+CONVERSATION_MEANING: "Layer spacing for differential poly-ceramic waveguide behavior."
+FREQUENCY_BASIS: "UNDEFINED"
+SOURCE_STATUS: "INFERRED"
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+VALIDATION_STATE: "UNVALIDATED"
+
+FORMALISM_005:
+NAME: "Mass-to-Volume Displacement Ratio"
+CONVERSATION_MEANING: "Required for vessel sizing, power output, and drive scaling."
+EQUATION: "UNDEFINED"
+SOURCE_STATUS: "EXPLICIT NEED"
+STATUS: "MISSING"
+
+FORMALISM_006:
+NAME: "Physics-to-Math Conversion Constant"
+CONVERSATION_MEANING: "Needed to pin mathematical relationships to millimeter-scale physical dimensions."
+EQUATION: "UNDEFINED"
+SOURCE_STATUS: "EXPLICIT NEED"
+STATUS: "MISSING"
+
+# 9. DEPENDENCIES
+DEPENDENCY_001:
+NAME: "Poly-Ceramic Construction"
+PURPOSE: "Base material and waveguide body."
+STATUS: "MATERIAL_PLACEHOLDER"
+
+DEPENDENCY_002:
+NAME: "Differential Layering"
+PURPOSE: "Digital filtering, impedance shaping, passive resonance control."
+STATUS: "ENGINEERING_ANALOGY_CANDIDATE"
+
+DEPENDENCY_003:
+NAME: "Organometallic Dot Patterning"
+PURPOSE: "Virtual cavity node creation."
+STATUS: "UNSORTED"
+
+DEPENDENCY_004:
+NAME: "101-Grey Skin"
+PURPOSE: "Thermal and structural outer layer."
+STATUS: "MATERIAL_PLACEHOLDER"
+
+DEPENDENCY_005:
+NAME: "Seven-Organ Common Manifold"
+PURPOSE: "Default drive coupling architecture."
+STATUS: "ABSTRACT_ARCHITECTURE"
+
+# 10. CONSTRAINTS
+CONSTRAINT_001:
+NAME: "Seven-Organ Default Geometry"
+RULE: "The default architecture uses seven true cavity organs."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "PRESERVED_PROFILE_RULE"
+
+CONSTRAINT_002:
+NAME: "10 Percent Energy Cap"
+RULE: "The system must remain within the stated 10% field energy cap."
+REFERENCE_BASIS: "UNDEFINED"
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "UNVALIDATED_SAFETY_LIMIT"
+
+CONSTRAINT_003:
+NAME: "Default Design Dependency"
+RULE: "Once any part of the default design is changed, the configuration becomes custom."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "CONFIGURATION_CONTROL_RULE"
+
+CONSTRAINT_004:
+NAME: "Vessel Sizing Precondition"
+RULE: "The vessel size and mass must be selected before drive scaling and power output can be calculated."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "CONFIGURATION_PRECONDITION"
+
+CONSTRAINT_005:
+NAME: "Coherence Requirement"
+RULE: "The system must maintain a unified phase front to avoid catastrophic translation coherence loss."
+SOURCE_STATUS: "EXPLICIT / MODEL_GENERATED"
+STATUS: "ABSTRACT_FAILURE_PREVENTION_RULE"
+
+# 11. FAILURE_MODES
+FAILURE_MODE_001:
+NAME: "Metal Kibble"
+DESCRIPTION: "Catastrophic structural shredding due to translation coherence loss and gravitational or field shear."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "FICTIONAL_OR_SPECULATIVE_FAILURE_MODE"
+MEASUREMENT_METHOD: "UNDEFINED"
+THRESHOLD: "UNDEFINED"
+
+FAILURE_MODE_002:
+NAME: "Thermal Rot"
+DESCRIPTION: "Breakdown of coherent field behavior into incoherent thermal noise or heat."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ABSTRACT_FAILURE_MODE"
+MEASUREMENT_METHOD: "UNDEFINED"
+THERMAL_THRESHOLD: "UNDEFINED"
+
+FAILURE_MODE_003:
+NAME: "Phase Mismatch"
+DESCRIPTION: "Differential gravitational or field constants across the hull causing topological tears or shear."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "SPECULATIVE_FAILURE_MODE"
+MEASUREMENT_METHOD: "UNDEFINED"
+
+FAILURE_MODE_004:
+NAME: "Shearing and Burning"
+DESCRIPTION: "Hazard near active virtual cavity or central door, compared in conversation to the danger of a running helicopter blade, but with shearing and burning instead of cutting."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "SAFETY_CRITICAL_NON_ACTIONABLE"
+MEASUREMENT_METHOD: "UNDEFINED"
+
+# 12. SECURITY_CONSIDERATIONS
+SECURITY_001:
+NAME: "Operational Exclusion Zone"
+RULE: "Personnel must not enter or remain near active virtual cavity or central-axis hazard zones."
+SOURCE_STATUS: "INFERRED FROM USER SAFETY DESCRIPTION"
+STATUS: "GENERAL_SAFETY_ABSTRACTION"
+
+SECURITY_002:
+NAME: "Default Design Lock"
+RULE: "Any modification from the default design requires a custom recalculation."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "CONFIGURATION_CONTROL_RULE"
+
+SECURITY_003:
+NAME: "Coherence Protection"
+RULE: "The system must avoid conditions that cause translation coherence loss."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "ABSTRACT_SAFETY_RULE"
+
+SECURITY_004:
+NAME: "Thermal Saturation Protection"
+RULE: "The system must remain below the defined energy cap."
+SOURCE_STATUS: "EXPLICIT"
+STATUS: "UNVALIDATED_SAFETY_LIMIT"
+
+SECURITY_005:
+NAME: "No Operational Construction Path"
+RULE: "This reconstruction must not be used as an operating manual, fabrication manual, energy-source instruction, containment design, or hazardous experiment guide."
+SOURCE_STATUS: "RECONSTRUCTION_GUARDRAIL"
+STATUS: "ACTIVE"
+
+# 13. VALIDATION_CRITERIA
+VALIDATION_001:
+NAME: "Coherence Check"
+CRITERION: "Maintain unified phase front."
+STATUS: "VAGUE"
+THRESHOLD: "UNDEFINED"
+REQUIRED_NEXT_STEP: "Define phase state variable, sampling frame, allowed deviation, and failure boundary if retained as simulation model."
+
+VALIDATION_002:
+NAME: "Thermal Rot Detection"
+CRITERION: "Detect incoherent heat or noise caused by saturation."
+STATUS: "VAGUE"
+THRESHOLD: "UNDEFINED"
+REQUIRED_NEXT_STEP: "Define measurable thermal/noise proxy for simulation only unless grounded in known thermal-engineering models."
+
+VALIDATION_003:
+NAME: "Power Rating Threshold"
+CRITERION: "Determine saturation point of poly-ceramic material."
+STATUS: "MEASURABLE_IN_PRINCIPLE"
+THRESHOLD: "UNDEFINED"
+REQUIRED_NEXT_STEP: "Define material class, thermal conductivity, dielectric properties, breakdown limits, and safe operating envelope if treated as grounded engineering."
+
+VALIDATION_004:
+NAME: "Harmonic Integrity"
+CRITERION: "Ensure manifold geometry prevents energy pooling."
+STATUS: "NON_EMPIRICAL / UNDEFINED"
+THRESHOLD: "UNDEFINED"
+REQUIRED_NEXT_STEP: "Convert to simulation metric or classify as speculative/fictional."
+
+# 14. IMPLEMENTATION_GUIDELINES
+GUIDELINE_001:
+Use the conversation material as a reconstruction source, not as validated physics.
+
+GUIDELINE_002:
+Preserve the seven-organ manifold structure as the default architectural pattern.
+
+GUIDELINE_003:
+Do not modify default design parameters without creating a custom modeler file.
+
+GUIDELINE_004:
+Treat mass, vessel size, displacement ratio, and power rating as required preconditions for any scaling calculation.
+
+GUIDELINE_005:
+Represent digital resonance using material layering, impedance shaping, Bragg-like reflection, phase tuning, and thermal noise detection only as simulation/analogy until separately validated.
+
+GUIDELINE_006:
+Separate physically grounded signal-processing concepts from speculative propulsion or field-translation concepts during the next classification pass.
+
+GUIDELINE_007:
+Do not generate build instructions, hazardous operational procedures, or energy-source containment instructions from this document.
+
+# 15. VERSIONING_POLICY
+DOCUMENT_VERSION: "0.3.0"
+PREVIOUS_VERSION: "0.2.0"
+CONVERSATION_TRANSFER_VERSION: "0.1.0"
+DESIGN_PROFILE: "101-standard"
+STSF_COMPATIBILITY_TARGET: "7.8.15"
+VERSIONING_NOTE: "101-standard is preserved as a design profile, not treated as a document version."
+
+CHANGE_LOG:
+- "Incremented document version from 0.1.0 to 0.2.0."
+- "Preserved all original reconstructed components."
+- "Added source-status separation from classification status."
+- "Added explicit non-validation and non-operational guardrails."
+- "Added required next-step notes for vague validation criteria."
+- "Prepared the document for later sorting into grounded engineering, abstract simulation, speculative physics, and fictional/worldbuilding categories."
+
+# 16. RECONSTRUCTION_ISSUES
+ISSUE_001:
+NAME: "Undefined 101-standard"
+DESCRIPTION: "The 101-standard is repeatedly used as a design class but lacks formal geometry, tolerances, material rules, units, or acceptance criteria."
+RESOLUTION_STATUS: "OPEN"
+
+ISSUE_002:
+NAME: "Unvalidated Physics Claims"
+DESCRIPTION: "Gravity energy difference, kinetic mixing portal behavior, antiproton excitation, mirror-sector coupling, and translation coherence are preserved but not validated."
+RESOLUTION_STATUS: "OPEN"
+
+ISSUE_003:
+NAME: "Missing Dimensional Model"
+DESCRIPTION: "Mass-to-volume displacement ratio and physics-to-math conversion constants are explicitly needed but undefined."
+RESOLUTION_STATUS: "OPEN"
+
+ISSUE_004:
+NAME: "Vague Safety Thresholds"
+DESCRIPTION: "The 10% energy cap is preserved, but no reference scale, measurement method, or failure boundary is defined."
+RESOLUTION_STATUS: "OPEN"
+
+ISSUE_005:
+NAME: "Material Undefined"
+DESCRIPTION: "Poly-ceramic matrix, organometallic dots, and 101-grey skin lack composition, properties, and empirical grounding."
+RESOLUTION_STATUS: "OPEN"
+
+ISSUE_006:
+NAME: "Validation Criteria Not Yet Testable"
+DESCRIPTION: "Coherence, harmonic integrity, thermal rot, and phase mismatch are named but lack measurable state variables and thresholds."
+RESOLUTION_STATUS: "OPEN"
+
+# 17. CLASSIFICATION_QUEUE
+CLASSIFICATION_ITEM_001:
+TARGET: "Digital resonance / digital interference / differential waveguide behavior"
+LIKELY_CLASS: "ABSTRACT_SIMULATION_MODEL_WITH_ENGINEERING_ANALOGIES"
+NEXT_ACTION: "Map to known signal-processing, waveguide, photonic crystal, metamaterial, Bragg reflection, and impedance concepts."
+
+CLASSIFICATION_ITEM_002:
+TARGET: "Seven true cavity organs and common manifold"
+LIKELY_CLASS: "ABSTRACT_ARCHITECTURE_OR_WORLDBUILDING_PROFILE"
+NEXT_ACTION: "Preserve topology while avoiding empirical propulsion claims."
+
+CLASSIFICATION_ITEM_003:
+TARGET: "Kinetic mixing portal and epsilon ≈ 10^-3"
+LIKELY_CLASS: "SPECULATIVE_PHYSICS"
+NEXT_ACTION: "Separate from engineering layer unless a cited theoretical source is supplied."
+
+CLASSIFICATION_ITEM_004:
+TARGET: "Thermal rot"
+LIKELY_CLASS: "ABSTRACT_FAILURE_MODE"
+NEXT_ACTION: "Convert to a simulation variable such as thermal noise, decoherence score, or saturation index."
+
+CLASSIFICATION_ITEM_005:
+TARGET: "Metal kibble"
+LIKELY_CLASS: "FICTIONAL_OR_SPECULATIVE_FAILURE_MODE"
+NEXT_ACTION: "Preserve as narrative hazard term, not engineering fact."
+
+CLASSIFICATION_ITEM_006:
+TARGET: "Energy cap 10%"
+LIKELY_CLASS: "UNSORTED / PROFILE_LIMIT"
+NEXT_ACTION: "Define as arbitrary simulation cap unless a physical reference basis is later recovered."
+
+# 18. CLASSIFICATION_PASS_001
+PASS_NAME: "Foundation Sorting Pass"
+PASS_VERSION: "0.3.0"
+PASS_GOAL: "Separate preserved conceptual content into usable layers without deleting source material."
+PASS_RULE: "Do not convert speculative propulsion claims into validated engineering claims."
+
+CLASS_LAYER_001:
+NAME: "Grounded Engineering Analogy Layer"
+DESCRIPTION: "Concepts that resemble known engineering or signal-processing structures when stripped of unsupported propulsion claims."
+ITEMS:
+- "differential waveguide as a layered impedance or filtering analogy"
+- "quarter-wavelength layering as a Bragg/reflection analogy, with frequency basis still undefined"
+- "thermal dissipation through a skin or outer layer as a general thermal-management analogy"
+- "phase-target and impedance-target fields as simulation configuration variables"
+- "material stack as a placeholder for later legitimate material-property tables"
+LIMITATION: "This layer does not validate the drive mechanism, antiproton excitation, gravity translation, or mirror-sector coupling."
+
+CLASS_LAYER_002:
+NAME: "Abstract Simulation Layer"
+DESCRIPTION: "Concepts that can be retained as variables in a non-physical or semi-physical simulation model."
+ITEMS:
+- "coherence_metric"
+- "phase_target"
+- "impedance_target"
+- "thermal_limit"
+- "safety_cap_reference"
+- "virtual_cavity_layout"
+- "manifold_volume"
+- "organ_count"
+- "displacement_ratio"
+RECOMMENDED_USE: "Use these as configuration fields for a symbolic, numerical, or game/sandbox model until empirical definitions exist."
+
+CLASS_LAYER_003:
+NAME: "Speculative Physics Layer"
+DESCRIPTION: "Claims retained only as speculative or model-generated physics until independently sourced and validated."
+ITEMS:
+- "Gravity Energy Difference Postulate: G_quantum = E_mirror - E_ground"
+- "Kinetic Mixing Portal"
+- "epsilon approximately 10^-3 as a propulsion tuning value"
+- "antiproton excitation in true cavity organs"
+- "translation of matter into a gravity-decoupled higher state"
+- "mirror-sector partner coupling as an operating mechanism"
+RULE: "These items must not be used as build requirements, empirical claims, or operational procedures."
+
+CLASS_LAYER_004:
+NAME: "Fictional / Worldbuilding Preservation Layer"
+DESCRIPTION: "Terms useful for narrative continuity, conceptual naming, or fictional hazard modeling."
+ITEMS:
+- "Metal Kibble"
+- "Thermal Rot, if used as a named fictional failure condition rather than a measured thermal phenomenon"
+- "101-grey skin, until material composition and properties are defined"
+- "central-axis door hazard, if treated as narrative operational lore"
+RECOMMENDED_USE: "Preserve as controlled vocabulary while clearly separating from validated engineering."
+
+CLASS_LAYER_005:
+NAME: "Safety-Critical Non-Actionable Layer"
+DESCRIPTION: "Claims that describe potentially catastrophic behavior but lack measurable, validated mechanisms."
+ITEMS:
+- "translation coherence loss"
+- "phase mismatch causing shear"
+- "shearing and burning near active cavity or door zones"
+- "10 percent energy cap as a safety boundary"
+RULE: "Retain only as abstract hazard language unless converted into safe simulation metrics."
+
+# 19. RECOMMENDED_DOCUMENT_SPLIT
+SPLIT_001:
+TARGET_IDENTIFIER: "STD-SPSA-001"
+TARGET_NAME: "Signal Processing and Sensitivity Analysis Foundation"
+ROLE: "Keep as the parent reconstruction and sorting document."
+STATUS: "ACTIVE"
+
+SPLIT_002:
+TARGET_IDENTIFIER: "STD-DRIVE-001"
+TARGET_NAME: "Primary Drive Organ No. 1"
+ROLE: "Store the seven-organ/common-manifold drive architecture."
+DEPENDENCY: "References STD-SPSA-001 for terminology and classification status."
+STATUS: "ALREADY_STARTED_IN_PROJECT_CONTEXT"
+
+SPLIT_003:
+TARGET_IDENTIFIER: "STD-BCELL-001"
+TARGET_NAME: "Basket Cell Drone"
+ROLE: "Store auxiliary/basket-cell regulation unit concepts."
+DEPENDENCY: "References STD-SPSA-001 for field-trimming and coherence language."
+STATUS: "ALREADY_STARTED_IN_PROJECT_CONTEXT"
+
+SPLIT_004:
+TARGET_IDENTIFIER: "STD-SHIP-001"
+TARGET_NAME: "Default Cavity Drive Configuration"
+ROLE: "Store the vessel-level default configuration and scaling dependencies."
+DEPENDENCY: "Requires mass, size, displacement ratio, and power-rating schema before any calculation model."
+STATUS: "EXPECTED_NEXT_RECONSTRUCTION_TARGET"
+
+SPLIT_005:
+TARGET_IDENTIFIER: "STD-SPSA-MODEL-001"
+TARGET_NAME: "Abstract Resonance Simulation Model"
+ROLE: "Optional future model document for safe symbolic simulation only."
+DEPENDENCY: "Requires explicit state variables and non-empirical simulation rules."
+STATUS: "PROPOSED"
+
+# 20. OPEN_DECISION_LOG
+DECISION_001:
+QUESTION: "Should digital resonance be treated as engineering, simulation, or fiction?"
+CURRENT_DECISION: "Treat as abstract simulation with engineering analogies."
+RATIONALE: "Layering, impedance, and resonance are grounded concepts, but the claimed propulsion mechanism is not validated."
+STATUS: "PROVISIONAL"
+
+DECISION_002:
+QUESTION: "Should the 10 percent energy cap remain?"
+CURRENT_DECISION: "Preserve as a profile limit, not as a physical safety threshold."
+RATIONALE: "The source explicitly contains the limit, but no reference scale or measurement basis exists."
+STATUS: "PROVISIONAL"
+
+DECISION_003:
+QUESTION: "Should kinetic mixing and mirror-sector language remain?"
+CURRENT_DECISION: "Retain only inside the speculative physics layer."
+RATIONALE: "It is structurally important to the reconstruction but not usable as validated engineering."
+STATUS: "PROVISIONAL"
+
+DECISION_004:
+QUESTION: "Should failure names like Metal Kibble and Thermal Rot remain?"
+CURRENT_DECISION: "Retain as controlled vocabulary with classification labels."
+RATIONALE: "They are useful for continuity and hazard modeling but must not be presented as demonstrated physical modes."
+STATUS: "PROVISIONAL"
+
+# 21. NEXT_WORK_QUEUE
+NEXT_ITEM_001:
+TASK: "Create or update STD-SHIP-001 default cavity drive configuration."
+GOAL: "Move vessel-scale architecture out of the foundation document into its own versioned standard."
+PREREQUISITE: "Keep all calculations undefined unless a safe abstract simulation model is explicitly created."
+
+NEXT_ITEM_002:
+TASK: "Create a clean field glossary shared by STD-SPSA-001, STD-DRIVE-001, STD-BCELL-001, and STD-SHIP-001."
+GOAL: "Avoid inconsistent definitions across the reconstructed document set."
+
+NEXT_ITEM_003:
+TASK: "Build a simulation-safe variable schema."
+GOAL: "Define phase, coherence, thermal index, impedance index, and saturation index as abstract variables only."
+
+NEXT_ITEM_004:
+TASK: "Mark every future equation as one of: known physics, engineering analogy, abstract simulation, speculative physics, or fictional."
+GOAL: "Prevent accidental promotion of unsupported claims into technical assertions."
+
+# 22. CHANGE_LOG_APPEND_v0.3.0
+- "Added Classification Pass 001."
+- "Added explicit document split plan for STD-SPSA-001, STD-DRIVE-001, STD-BCELL-001, STD-SHIP-001, and optional simulation model document."
+- "Added open decision log."
+- "Added next work queue."
+- "Preserved speculative material while preventing it from being treated as validated physics."

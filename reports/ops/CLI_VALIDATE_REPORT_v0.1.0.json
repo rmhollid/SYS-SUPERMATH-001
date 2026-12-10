@@ -1,0 +1,20 @@
+{
+  "audit_hash_sha256": "b28afec187b4e4ba9a3b166de25e00ceff8491fb0b044a6c57d905a1b1611a88",
+  "checks": [
+    "surface_declared",
+    "no_network",
+    "no_activation_claim"
+  ],
+  "governance": "protected mathematical actions require STD-MATH-GOV-001 validation",
+  "runtime_id": "supermath_cli",
+  "runtime_version": "0.1.0",
+  "standard_id": "STD-SUPERMATH-001",
+  "status": "STAGED_SCAFFOLD",
+  "surfaces": [
+    "cli",
+    "gui_scaffold",
+    "ai_hooks",
+    "batch_jobs"
+  ],
+  "validation_status": "PASS"
+}

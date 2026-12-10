@@ -1,0 +1,17 @@
+{
+  "entrypoints": {
+    "batch": "prg/batch/supermath_batch_runner_v0.3.1.py",
+    "ci": "prg/ci/supermath_ci_runner_v0.3.1.py",
+    "cli": "prg/cli/supermath_cli_v0.2.0.py",
+    "generator_flow_primitive": "prg/primitives/generator_flow_primitive_validator_v0.1.0.py",
+    "gui_status": "prg/gui/supermath_gui_v0.3.0.py",
+    "math_governance": "prg/governance/math_gov_protected_action_validator_v0.1.0.py",
+    "mathematical_construction": "prg/engines/cpog_construction/supermath_construction_engine_v0.1.0.py",
+    "mathlang": "prg/language/mathlang_qualifier_v0.1.0.py",
+    "prime_boundary": "prg/root/prime_boundary_core_v0.1.0.py",
+    "runtime_status": "prg/supermath_runtime_v0.3.1.py",
+    "semantic_continuity": "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+  },
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.1"
+}

@@ -1,0 +1,54 @@
+{
+  "$id": "PrimeBoundaryConstructionRecord.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "claim_separation_record": {
+      "type": "object"
+    },
+    "composition_rule_record": {
+      "type": "object"
+    },
+    "failure_records": {
+      "type": "array"
+    },
+    "generated_behavior_record": {
+      "type": "object"
+    },
+    "legality_records": {
+      "type": "array"
+    },
+    "mediator_records": {
+      "type": "array"
+    },
+    "order_selection_record": {
+      "type": "object"
+    },
+    "primitive_records": {
+      "type": "array"
+    },
+    "record_id": {
+      "type": "string"
+    },
+    "standard_id": {
+      "const": "STD-PRIME-BOUNDARY-001"
+    },
+    "validation_record": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "record_id",
+    "standard_id",
+    "primitive_records",
+    "mediator_records",
+    "composition_rule_record",
+    "legality_records",
+    "order_selection_record",
+    "generated_behavior_record",
+    "validation_record",
+    "claim_separation_record",
+    "failure_records"
+  ],
+  "title": "PrimeBoundaryConstructionRecord",
+  "type": "object"
+}

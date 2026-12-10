@@ -1,0 +1,10 @@
+# CHANGELOG_v0.3.0
+
+- Applied CTI-scored SM-030 repair cycle.
+- Added full active spec document enumeration to CI.
+- Converted AI_BATCH_GOVERNANCE_PROFILE_v0.1.0 into a 15-section governed profile.
+- Added headless-safe GUI fallback with governed JSON GUI_UNAVAILABLE output.
+- Hardened GeneratorFlowPrimitiveRecord schema.
+- Replaced placeholder example hash with deterministic example hash.
+- Added generator-flow primitive validator and behavior vectors.
+- Added authoritative current-artifact declaration and CI check.

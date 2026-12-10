@@ -1,0 +1,23 @@
+STD-SUPERMATH-001 v0.5.8 REVIEW
+Python 3 standard library.
+Active CLI: python3 prg/cli/supermath_cli_v0.5.8.py --help
+Self-test: python3 prg/cli/supermath_cli_v0.5.8.py self-test
+CI: python3 prg/cli/supermath_cli_v0.5.8.py ci
+Adaptive search: python3 prg/cli/supermath_cli_v0.5.8.py adaptive-search --request fixtures/construction/adaptive_search_request_v0.1.0.json
+Scaled search: python3 prg/cli/supermath_cli_v0.5.8.py scaled-search --request fixtures/construction/scaled_search_request_v0.1.0.json
+Limits: 64 axes, 1000001 points/axis, 4096 observations, 8 objectives, 8 constraints.
+Native CI and independent DVA evidence supplied externally. Historical v0.3.7 closure remains unverified.
+New repair-evidence dependency: SYS-CTI-001 package/standard v12.0.0, implementation v9.0.0 (external). Historical CTI v3.2.1 records retained. Qualification is limited to the tested repair-evidence contract.
+Active document identities and separately versioned executable bindings: indexes/DEPENDENCY_GRAPH_v0.5.8.json. Historical mismatches retained for provenance.
+Active JSON inputs use the common strict decoder; previous versioned entrypoints are historical. Mathematical algorithms and search byte budgets are unchanged.
+Scaled search v0.1.1 uses bounded lexicographic iteration rather than materializing axis pools; historical engine retained.
+Shared program router v0.1.0 binds existing mathematical operations; batch v0.3.9 uses the shared router; the AI hook remains admission-only. Direct adapters are unchanged.
+
+Batch v0.3.9 admits adaptive_search and scaled_search. AI hook v0.1.4 stages PROPOSE_ADAPTIVE_SEARCH and PROPOSE_SCALED_SEARCH without generating coordinates. Embedded requests retain search byte budgets.
+
+Serial: python3 prg/cli/supermath_cli_v0.5.8.py serial
+Send one UTF-8 JSON object per LF-terminated line. Example generator (uses actual fixture):
+python3 -c 'import json; print(json.dumps(dict(format="supermath-serial-request/v1",request_id="R1",operation="scaled_search",payload=json.load(open("fixtures/construction/scaled_search_request_v0.1.0.json")))))' | python3 prg/cli/supermath_cli_v0.5.8.py serial
+One flushed JSON response per complete frame; close stdin to exit. See STD-SUPERMATH-SERIAL-001 v0.1.0 for contract, limits, operations and failures. Wire limits are not RSS or wall-clock bounds. Physical serial and CMP are not included.
+
+CLI status: successful mathematical operations exit 0; rejected requests exit 2. Serial request statuses remain per-response. Tokenizer validation retains its normalized result and now exits 0.

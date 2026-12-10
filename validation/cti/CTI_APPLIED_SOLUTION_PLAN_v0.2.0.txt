@@ -1,0 +1,15 @@
+# CTI Applied Solution Plan v0.2.0
+
+Rules applied:
+1. Preserve prior validated artifacts unchanged.
+2. Add, do not destructively rewrite, when resolving package issues.
+3. Mark incomplete implementation as SCAFFOLDED, not certified.
+4. Fail closed on missing verifier evidence, semantic drift, schema failure, replay failure, or governance-token absence.
+5. Require CTI audit records for every issue solution.
+
+Validation target:
+- issue register exists and contains 125 records
+- root, language, and continuity standards exist
+- construction, semantic envelope, and continuity trace schemas exist
+- runtime scaffolds self-test
+- manifest, dependency, version, artifact, schema, report, behavior-vector, runtime, and validation indexes exist

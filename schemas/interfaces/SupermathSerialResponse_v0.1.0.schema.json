@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "properties": {
+        "failure_code": {
+          "type": "null"
+        },
+        "request_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}(?![\\s\\S])",
+          "type": "string"
+        },
+        "result": {
+          "type": "object"
+        },
+        "validation_status": {
+          "const": "PASS"
+        }
+      }
+    },
+    {
+      "properties": {
+        "failure_code": {
+          "enum": [
+            "ERR_SERIAL_JSON",
+            "ERR_SERIAL_ENVELOPE",
+            "ERR_SERIAL_OPERATION",
+            "ERR_SERIAL_BINDING",
+            "ERR_SERIAL_PAYLOAD_LIMIT",
+            "ERR_SERIAL_MATH",
+            "ERR_SERIAL_INTERNAL",
+            "ERR_SERIAL_RESULT",
+            "ERR_SERIAL_RESULT_LIMIT",
+            "ERR_SERIAL_FRAME_LIMIT",
+            "ERR_SERIAL_TRUNCATED"
+          ]
+        },
+        "result": {
+          "type": "null"
+        },
+        "validation_status": {
+          "const": "FAIL"
+        }
+      }
+    }
+  ],
+  "properties": {
+    "execution_authorized": {
+      "const": false
+    },
+    "failure_code": {
+      "enum": [
+        null,
+        "ERR_SERIAL_JSON",
+        "ERR_SERIAL_ENVELOPE",
+        "ERR_SERIAL_OPERATION",
+        "ERR_SERIAL_BINDING",
+        "ERR_SERIAL_PAYLOAD_LIMIT",
+        "ERR_SERIAL_MATH",
+        "ERR_SERIAL_INTERNAL",
+        "ERR_SERIAL_RESULT",
+        "ERR_SERIAL_RESULT_LIMIT",
+        "ERR_SERIAL_FRAME_LIMIT",
+        "ERR_SERIAL_TRUNCATED"
+      ]
+    },
+    "format": {
+      "const": "supermath-serial-response/v1"
+    },
+    "mutation_authorized": {
+      "const": false
+    },
+    "request_id": {
+      "oneOf": [
+        {
+          "maxLength": 128,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}(?![\\s\\S])",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "result": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "serial_version": {
+      "const": "0.1.0"
+    },
+    "validation_status": {
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    }
+  },
+  "required": [
+    "format",
+    "serial_version",
+    "request_id",
+    "validation_status",
+    "result",
+    "failure_code",
+    "execution_authorized",
+    "mutation_authorized"
+  ],
+  "title": "SupermathSerialResponse",
+  "type": "object"
+}

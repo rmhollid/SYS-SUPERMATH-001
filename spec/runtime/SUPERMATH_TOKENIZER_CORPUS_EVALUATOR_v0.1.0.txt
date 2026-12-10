@@ -1,0 +1,53 @@
+
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_TOKENIZER_CORPUS_EVALUATOR"
+CATEGORY: "STSF_PROGRAM_STANDARD"
+IDENTIFIER: "PRG-SUPERMATH-TOKENIZER-EVALUATOR-001"
+VERSION: "0.1.0"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-11"
+COMPATIBILITY: "STSF==7.8.23"
+
+# 2. PURPOSE_SCOPE
+Defines a deterministic bounded runtime that compiles the existing tokenizer blueprints, measures one embedded ordered UTF-8 corpus, constructs one evaluation vocabulary per profile, performs exact segmentation and decode verification, compares the profile results, and emits reproducible evaluation evidence.
+
+# 3. DEFINITIONS
+EVALUATION_REQUEST: A closed tokenizer request, embedded corpus, bounds, and disabled governance actions. SPAN_EVIDENCE: Normalized corpus-derived measurements attached to one byte span. EVALUATION_VOCABULARY: Reserved identifiers, the permanent 256-byte alphabet, and a bounded set of promoted spans. PROFILE_EVALUATION: One measured vocabulary and its encoded corpus results. FIXTURE_WINNER: The deterministic first profile under the declared comparison order for this corpus only.
+
+# 4. SYSTEM_OVERVIEW
+VALIDATE_REQUEST -> COMPILE_BLUEPRINTS -> ENUMERATE_BOUNDED_SPANS -> MEASURE_EVIDENCE -> ORDER_BY_PROFILE -> CONSTRUCT_EVALUATION_VOCABULARY -> SEGMENT_DOCUMENTS -> EXACT_DECODE_CHECK -> AGGREGATE_METRICS -> COMPARE_PROFILES -> HASH -> EMIT_REPORT.
+
+# 5. ARCHITECTURE
+The evaluator is a separate package-owned runtime at prg/engines/tokenizer_eval/tokenizer_corpus_evaluator_v0.1.0.py. It imports only the versioned tokenizer mathematics compiler, accepts only embedded corpus text, uses the Python standard library, and exposes validate, evaluate, self-test, root binding, and output surfaces.
+
+# 6. INTERFACE_DEFINITIONS
+--request PATH validates and evaluates one request. --validate-only emits the normalized request without measurement. --self-test runs bounded behavior vectors. --root PATH binds the package root. --out PATH writes the same canonical JSON emitted to standard output.
+
+# 7. DATA_MODELS
+Input conforms to TokenizerCorpusEvaluationRequest.schema.json. Output conforms to TokenizerCorpusEvaluationReport.schema.json. Current records include corpus document, span measurement, promoted token, encoded document, profile metrics, profile evaluation, comparison rank, tie set, request hash, vocabulary hash, and evaluation report hash.
+
+# 8. ALGORITHMIC_FORMALISM
+For eligible span s, frequency is count(s) divided by maximum eligible count. Compression gain is (length(s)-1) times count(s), divided by maximum eligible gain. Boundary stability is the mean dominant left-context and right-context shares. Semantic continuity is document frequency divided by document count and is only a cross-document persistence proxy. Reconstruction error is measured after segmentation by exact byte comparison. Ambiguity cost is normalized entropy of observed context pairs. Each blueprint orders spans by its declared profile. Encoding uses dynamic programming minimizing token count, then rank sum, then anchor sequence. Profiles compare by exact-decode pass, encoded token count, promoted-byte coverage, average bytes per token, vocabulary size, and blueprint identifier.
+
+# 9. DEPENDENCIES
+Python standard library only plus package-owned tokenizer_math_compiler_v0.1.0.py and its construction-engine dependency. Conceptual authorities are the parent Supermath package, tokenizer compiler standard, CPOG, BRA, Decode, Math Governance, and Semantic Continuity. CTI is not executed by this runtime.
+
+# 10. CONSTRAINTS
+The corpus MUST be embedded, ordered, UTF-8, bounded by declared bytes and document count, and explicitly carry no representativeness claim. Candidate span count, minimum occurrences, context width, promotion count, vocabulary capacity, and total corpus bytes are bounded. External corpus access, production promotion, optimality claims, and theorem claims MUST be false.
+
+# 11. FAILURE_MODES
+ERR_TOKENIZER_EVALUATION, malformed JSON, unknown field, invalid identifier, duplicate document identifier, unsupported encoding or ordering, representativeness claim, corpus overflow, invalid bound, vocabulary-capacity overflow, prohibited governance action, missing compiler, unsupported profile, Pareto-frontier failure, segmentation failure, exact-decode mismatch, output failure, replay mismatch, schema failure, manifest mismatch, or CI failure.
+
+# 12. SECURITY_CONSIDERATIONS
+No network access, shell invocation, caller code import, generated expression evaluation, undeclared file read, external corpus discovery, hidden randomness, production vocabulary publication, model execution, or CTI execution is permitted. Corpus and formulas are treated as bounded data.
+
+# 13. VALIDATION_CRITERIA
+The canonical request emits five deterministic profile evaluations, every document decodes to its identical source bytes, every profile constructs a non-empty bounded promoted vocabulary, one bounded fixture winner is recorded, two runs are byte-identical, and duplicate identifiers, corpus overflow, and production promotion fail closed.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep every measurement definition explicit. Preserve byte payloads and semantic anchors independently of runtime IDs. Report corpus limitations beside rankings. Add larger corpora, held-out evaluation, model integration, or production promotion only through separately versioned governed components.
+
+# 15. VERSIONING_POLICY
+Any change to measurement formulas, corpus admission, profile ordering, segmentation comparison, metric aggregation, winner ordering, interface, schema, or claim boundary increments this evaluator version and the parent package version.

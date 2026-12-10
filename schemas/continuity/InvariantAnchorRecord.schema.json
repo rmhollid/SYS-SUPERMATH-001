@@ -1,0 +1,489 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stsf.local/schemas/continuity/InvariantAnchorRecord.schema.json",
+  "title": "InvariantAnchorRecord",
+  "description": "Canonical invariant anchor record for STD-MATH-SEMANTIC-CONTINUITY-001. This schema preserves interpretation-independent semantic identity across abstraction, transformation, AI narration, and reconstruction contexts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "anchor_id",
+    "standard_id",
+    "standard_version",
+    "record_version",
+    "semantic_identity_hash",
+    "hash_derivation_profile",
+    "anchor_label",
+    "anchor_kind",
+    "continuity_scope",
+    "continuity_scope_record",
+    "source_semantic_object_refs",
+    "recursive_lineage_graph",
+    "recursive_reinterpretation_pressure_accumulation",
+    "invariant_reference_survivability_traces",
+    "semantic_collapse_prohibition_state",
+    "prohibited_condition",
+    "fracture_indicator",
+    "survivability_metric",
+    "reconstruction_support",
+    "governance_state_binding",
+    "validation_status",
+    "evidence_refs",
+    "failure_records",
+    "audit"
+  ],
+  "properties": {
+    "anchor_id": {
+      "type": "string",
+      "pattern": "^ANCHOR-[A-Z0-9][A-Z0-9_-]*$"
+    },
+    "standard_id": {
+      "const": "STD-MATH-SEMANTIC-CONTINUITY-001"
+    },
+    "standard_version": {
+      "const": "0.1.0"
+    },
+    "record_version": {
+      "const": "0.1.0"
+    },
+    "semantic_identity_hash": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "hash_derivation_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile_id",
+        "derivation_basis",
+        "excludes"
+      ],
+      "properties": {
+        "profile_id": {
+          "const": "INTERPRETATION_INDEPENDENT_SEMANTIC_IDENTITY_HASH_V0_1_0"
+        },
+        "derivation_basis": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "excludes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "normalization_notes": {
+          "type": "string"
+        }
+      }
+    },
+    "anchor_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "anchor_kind": {
+      "type": "string",
+      "enum": [
+        "THEOREM_IDENTITY",
+        "PROOF_OBLIGATION",
+        "DEFINITION_IDENTITY",
+        "SYMBOLIC_MEANING",
+        "HEURISTIC_BOUNDARY",
+        "AI_NARRATION_BOUNDARY",
+        "ABSTRACTION_INVARIANT",
+        "OTHER"
+      ]
+    },
+    "continuity_scope": {
+      "const": "CROSS_ABSTRACTION_SEMANTIC_CONTINUITY"
+    },
+    "continuity_scope_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope_id",
+        "covered_layers",
+        "preserved_identity_statement",
+        "out_of_scope"
+      ],
+      "properties": {
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "covered_layers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "FORMAL_SYMBOLIC",
+              "PROOF_TEXT",
+              "AI_NARRATION",
+              "ABSTRACT_SUMMARY",
+              "RUNTIME_RECORD",
+              "BATCH_OUTPUT",
+              "GUI_DISPLAY",
+              "CLI_OUTPUT",
+              "OTHER"
+            ]
+          }
+        },
+        "preserved_identity_statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "out_of_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "source_semantic_object_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "recursive_lineage_graph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "graph_id",
+        "ancestor_refs",
+        "descendant_refs",
+        "branch_policy"
+      ],
+      "properties": {
+        "graph_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ancestor_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "descendant_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unresolved_descendant_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "branch_policy": {
+          "const": "PRESERVE_UNRESOLVED_DESCENDANT_LINEAGES_WITHOUT_FORCED_COLLAPSE"
+        }
+      }
+    },
+    "recursive_reinterpretation_pressure_accumulation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "mechanism",
+        "status",
+        "amplification_condition",
+        "stabilization_mechanism",
+        "notes"
+      ],
+      "properties": {
+        "source": {
+          "const": "DEPENDENCE_ON_MUTABLE_CONTEXTUAL_INTERPRETATION_FOR_CONTINUITY_PRESERVATION"
+        },
+        "mechanism": {
+          "const": "RECURSIVE_DEPENDENCY_ON_REINTERPRETATION_TO_MAINTAIN_SEMANTIC_COHERENCE_ACROSS_DESCENDANT_BRANCHES"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "LOW",
+            "ELEVATED",
+            "OVERLOAD",
+            "UNKNOWN"
+          ]
+        },
+        "amplification_condition": {
+          "const": "HIDDEN_HIGHER_ORDER_SEMANTIC_DEPENDENCY_EMERGENCE_BETWEEN_SUPPOSEDLY_INDEPENDENT_DESCENDANT_LINEAGES"
+        },
+        "stabilization_mechanism": {
+          "const": "INTERPRETATION_INDEPENDENT_INVARIANT_REFERENCE_ANCHOR_REINFORCEMENT_ACROSS_DESCENDANT_LINEAGES"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "invariant_reference_survivability_traces": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "trace_id",
+          "trace_status",
+          "branch_ref",
+          "evidence_ref"
+        ],
+        "properties": {
+          "trace_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trace_status": {
+            "type": "string",
+            "enum": [
+              "SURVIVED",
+              "STRESSED",
+              "CONFLICTING",
+              "LOST",
+              "UNKNOWN"
+            ]
+          },
+          "branch_ref": {
+            "type": "string"
+          },
+          "evidence_ref": {
+            "type": "string"
+          },
+          "survivability_note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "semantic_collapse_prohibition_state": {
+      "type": "string",
+      "enum": [
+        "NOT_APPLICABLE",
+        "ACTIVE",
+        "CLEARED_AFTER_RECONVERGENCE",
+        "VIOLATED"
+      ]
+    },
+    "prohibited_condition": {
+      "const": "FORCED_SEMANTIC_CONVERGENCE_OF_UNRESOLVED_DESCENDANT_LINEAGES"
+    },
+    "fracture_indicator": {
+      "type": "string",
+      "enum": [
+        "NO_FRACTURE",
+        "ANCHOR_STRESSED",
+        "INVARIANT_ANCHOR_FRACTURE",
+        "IRREVERSIBLE_LINEAGE_FRACTURE",
+        "UNKNOWN"
+      ]
+    },
+    "survivability_metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "metric_name",
+        "primary_metric",
+        "metric_status",
+        "rationale"
+      ],
+      "properties": {
+        "metric_name": {
+          "const": "continuity_preservation_under_recursive_reinterpretation_pressure"
+        },
+        "primary_metric": {
+          "const": "CONTINUITY_PRESERVATION_UNDER_RECURSIVE_REINTERPRETATION_PRESSURE"
+        },
+        "metric_status": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "STRESSED",
+            "FAIL",
+            "UNKNOWN"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        }
+      }
+    },
+    "reconstruction_support": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "support_type",
+        "trace_policy",
+        "conflict_policy",
+        "successful_reconstruction_condition",
+        "finalization_rule"
+      ],
+      "properties": {
+        "support_type": {
+          "const": "INVARIANT_REFERENCE_SURVIVABILITY_TRACES"
+        },
+        "trace_policy": {
+          "const": "RECOVER_SURVIVABILITY_TRACES_ACROSS_FRACTURED_DESCENDANT_BRANCHES"
+        },
+        "conflict_policy": {
+          "const": "PRESERVE_CONFLICTING_DESCENDANT_RECONSTRUCTIONS_AS_UNRESOLVED_SEMANTIC_BRANCHES"
+        },
+        "successful_reconstruction_condition": {
+          "const": "INTERPRETATION_INDEPENDENT_CONTINUITY_RECONVERGES_WITHOUT_FORCED_SEMANTIC_COLLAPSE"
+        },
+        "finalization_rule": {
+          "const": "PRESERVE_FRACTURE_ANCESTRY_AND_RECONSTRUCTION_LINEAGE_PERMANENTLY_AS_ACTIVE_SEMANTIC_HISTORY"
+        }
+      }
+    },
+    "governance_state_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "current_semantic_state",
+        "semantic_collapse_allowed",
+        "protected_action_required_for_promotion"
+      ],
+      "properties": {
+        "current_semantic_state": {
+          "type": "string",
+          "enum": [
+            "SEMANTIC_STATE_ANCHORED",
+            "SEMANTIC_STATE_ANCHOR_STRESSED",
+            "SEMANTIC_STATE_INVARIANT_ANCHOR_FRACTURE",
+            "SEMANTIC_STATE_RECURSIVE_TRACE_RECONSTRUCTION",
+            "SEMANTIC_STATE_IRREVERSIBLE_LINEAGE_FRACTURE",
+            "SEMANTIC_STATE_REANCHORED",
+            "SEMANTIC_STATE_HIGHER_ORDER_RECOUPLING_ESCALATION"
+          ]
+        },
+        "semantic_collapse_allowed": {
+          "type": "boolean"
+        },
+        "protected_action_required_for_promotion": {
+          "type": "boolean"
+        }
+      }
+    },
+    "validation_status": {
+      "type": "string",
+      "enum": [
+        "VALID",
+        "VALID_WITH_WARNINGS",
+        "INVALID",
+        "NOT_VALIDATED"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "failure_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "failure_code",
+          "blocking_status"
+        ],
+        "properties": {
+          "failure_code": {
+            "type": "string"
+          },
+          "blocking_status": {
+            "type": "string",
+            "enum": [
+              "BLOCKING",
+              "NON_BLOCKING"
+            ]
+          },
+          "failure_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "audit_hash_sha256",
+        "cti_trace_id",
+        "created_by_profile"
+      ],
+      "properties": {
+        "audit_hash_sha256": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "cti_trace_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_by_profile": {
+          "const": "CTI_SEMANTIC_CONTINUITY_ANCHOR_MODEL_V0_1_0"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "semantic_collapse_prohibition_state": {
+            "const": "ACTIVE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "governance_state_binding": {
+            "properties": {
+              "semantic_collapse_allowed": {
+                "const": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "fracture_indicator": {
+            "enum": [
+              "INVARIANT_ANCHOR_FRACTURE",
+              "IRREVERSIBLE_LINEAGE_FRACTURE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "semantic_collapse_prohibition_state": {
+            "enum": [
+              "ACTIVE",
+              "VIOLATED"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

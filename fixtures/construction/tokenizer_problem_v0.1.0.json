@@ -1,0 +1,103 @@
+{
+  "assumptions": [
+    "All measures are normalized before candidate evaluation.",
+    "Proposal generation does not establish semantic truth."
+  ],
+  "candidate_limit": 5,
+  "constraints": [
+    {
+      "id": "exact_decode",
+      "kind": "hard",
+      "statement": "Every encoded sequence reconstructs the original UTF-8 byte sequence exactly."
+    },
+    {
+      "id": "finite_vocabulary",
+      "kind": "hard",
+      "statement": "Vocabulary size remains within the declared training bound."
+    },
+    {
+      "id": "deterministic_replay",
+      "kind": "hard",
+      "statement": "Identical corpus and settings produce identical vocabulary lineage."
+    },
+    {
+      "id": "training_cost",
+      "kind": "soft",
+      "penalty_weight": 1,
+      "statement": "Prefer candidates with lower measured training cost."
+    }
+  ],
+  "domain": "reversible hierarchical tokenization",
+  "format": "supermath-problem/v1",
+  "goal": "Construct candidate token-promotion objectives that improve compression and structural stability while preserving exact byte reconstruction and semantic lineage.",
+  "governance": {
+    "external_execution": false,
+    "protected_action": false,
+    "theorem_claim": false
+  },
+  "measures": [
+    {
+      "description": "Observed corpus frequency",
+      "direction": "maximize",
+      "id": "frequency",
+      "normalization": "unit_interval",
+      "priority": 1,
+      "weight": 2
+    },
+    {
+      "description": "Bytes or symbols saved by promotion",
+      "direction": "maximize",
+      "id": "compression_gain",
+      "normalization": "unit_interval",
+      "priority": 2,
+      "weight": 3
+    },
+    {
+      "description": "Persistence of the candidate boundary across contexts",
+      "direction": "maximize",
+      "id": "boundary_stability",
+      "normalization": "unit_interval",
+      "priority": 3,
+      "weight": 2
+    },
+    {
+      "description": "Lineage stability under vocabulary evolution",
+      "direction": "maximize",
+      "id": "semantic_continuity",
+      "normalization": "unit_interval",
+      "priority": 4,
+      "weight": 2
+    },
+    {
+      "description": "Observed exact-decoding error rate",
+      "direction": "minimize",
+      "id": "reconstruction_error",
+      "normalization": "unit_interval",
+      "priority": 0,
+      "weight": 5
+    },
+    {
+      "description": "Contextual ambiguity introduced by promotion",
+      "direction": "minimize",
+      "id": "ambiguity_cost",
+      "normalization": "unit_interval",
+      "priority": 5,
+      "weight": 1
+    }
+  ],
+  "primitives": [
+    "utf8_byte",
+    "unicode_codepoint",
+    "candidate_span",
+    "context_window",
+    "semantic_anchor"
+  ],
+  "problem_id": "STSF-TOKENIZER-MATH-001",
+  "profiles": [
+    "weighted_sum",
+    "gated_weighted_sum",
+    "lexicographic",
+    "pareto",
+    "robust_floor"
+  ]
+}

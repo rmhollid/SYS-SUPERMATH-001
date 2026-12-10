@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 v0.2.5
+
+Added machine-readable semantic-governance transition table for STD-MATH-SEMANTIC-CONTINUITY-001.
+Added transition-table schema and updated CTI semantic continuity item-status register.
+No runtime enforcement certification is claimed for transition execution in this version.

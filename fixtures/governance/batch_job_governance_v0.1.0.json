@@ -1,0 +1,17 @@
+{
+  "audit_required": true,
+  "authority_scope": "PROPOSAL_ONLY",
+  "checkpoint_policy": "PER_BATCH",
+  "deterministic_replay_reference": "GOV-REPLAY-001",
+  "failure_policy": "FAIL_CLOSED",
+  "job_id": "GOV-BATCH-001",
+  "max_items": 1,
+  "max_runtime_seconds": 30,
+  "output_policy": "REPORT_ONLY",
+  "risk_class": "R0_OBSERVATIONAL",
+  "task_envelope": {
+    "scope": "schema-validation"
+  },
+  "validation_required": true,
+  "write_artifact_authorized": false
+}

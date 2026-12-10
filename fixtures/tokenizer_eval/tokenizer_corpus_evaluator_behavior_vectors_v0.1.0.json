@@ -1,0 +1,36 @@
+{
+  "evaluator_version": "0.1.0",
+  "vector_set_id": "SUPERMATH-TOKENIZER-EVALUATOR-BV-001",
+  "vectors": [
+    {
+      "condition": "canonical closed request",
+      "expected": "PASS with five deterministic profile evaluations",
+      "vector_id": "TOK-EVAL-BV-001"
+    },
+    {
+      "condition": "duplicate document identifier",
+      "expected": "FAIL_CLOSED",
+      "vector_id": "TOK-EVAL-BV-002"
+    },
+    {
+      "condition": "production_promotion true",
+      "expected": "FAIL_CLOSED",
+      "vector_id": "TOK-EVAL-BV-003"
+    },
+    {
+      "condition": "corpus exceeds declared byte bound",
+      "expected": "FAIL_CLOSED",
+      "vector_id": "TOK-EVAL-BV-004"
+    },
+    {
+      "condition": "same request executed twice",
+      "expected": "BYTE_IDENTICAL_JSON",
+      "vector_id": "TOK-EVAL-BV-005"
+    },
+    {
+      "condition": "all emitted token streams decoded",
+      "expected": "EXACT_SOURCE_BYTES",
+      "vector_id": "TOK-EVAL-BV-006"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_CONSTRUCTION_ENGINE"
+CATEGORY: "STSF_PROGRAM_STANDARD"
+IDENTIFIER: "PRG-SUPERMATH-CONSTRUCTION-001"
+VERSION: "0.1.0"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-11"
+COMPATIBILITY: "STSF==7.8.23"
+
+# 2. PURPOSE_SCOPE
+Defines the bounded deterministic engine that converts an explicit mathematical problem record into multiple symbolic candidate formulations for inspection and external testing.
+
+# 3. DEFINITIONS
+PROBLEM: The validated source record. PROFILE: A deterministic composition family. CANDIDATE: One inert symbolic formulation and derivation trace. REPLAY HASH: The canonical SHA-256 binding of normalized input and output.
+
+# 4. SYSTEM_OVERVIEW
+VALIDATE -> NORMALIZE -> BIND -> COMPOSE -> CONSTRAIN -> HASH -> EMIT.
+
+# 5. ARCHITECTURE
+One standard-library Python entrypoint implements closed validation, decimal normalization, five construction profiles, canonical JSON hashing, self-test, and command-line input/output.
+
+# 6. INTERFACE_DEFINITIONS
+--problem PATH constructs candidates. --validate-only validates and normalizes. --self-test executes bounded behavior checks. --out PATH writes the same JSON emitted to standard output.
+
+# 7. DATA_MODELS
+Input and output conform to schemas/construction/MathematicalProblemRecord.schema.json and MathematicalCandidateSet.schema.json.
+
+# 8. ALGORITHMIC_FORMALISM
+Normalize positive weights by q_i=w_i/sum(w). Apply direction sign sigma_i. Emit weighted, gated, lexicographic, Pareto, and robust-floor profiles in a fixed declared order. Candidate ID is the uppercase prefix of SHA-256 over normalized problem hash, profile, index, objective, and selection rule.
+
+# 9. DEPENDENCIES
+Python standard library only. Conceptual dependencies: CPOG composition, BRA deterministic order, Decode claim separation, Math Governance, and Semantic Continuity.
+
+# 10. CONSTRAINTS
+Maximum five candidates. No arbitrary evaluation. No hidden randomness. No timestamps in canonical records. No theorem or execution claims.
+
+# 11. FAILURE_MODES
+Invalid JSON, unsupported field, malformed identifier, duplicate identifier, invalid measure direction, invalid numeric weight, unsupported profile, prohibited governance flag, output write failure.
+
+# 12. SECURITY_CONSIDERATIONS
+The engine never imports caller code, evaluates formulas, invokes network services, or executes generated strings. Closed schemas and finite profile count bound input behavior.
+
+# 13. VALIDATION_CRITERIA
+Self-test proves deterministic replay, rejection of theorem claims, rejection of duplicate measures, and unique candidate hashes. Tokenizer fixture yields five candidates with proposal-only status.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep construction profiles explicit and reviewable. Add numeric evaluators only as separate governed components consuming candidate sets and external observations.
+
+# 15. VERSIONING_POLICY
+Any semantic or interface change increments this engine version and the parent Supermath package version.

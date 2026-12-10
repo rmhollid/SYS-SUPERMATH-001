@@ -1,0 +1,132 @@
+{
+  "check_count": 17,
+  "checks": [
+    {
+      "name": "serial_complete_session",
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "construct",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "construct",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "validate_problem",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "validate_problem",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "compile_tokenizer",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "compile_tokenizer",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "valid_cli_serial_parity",
+      "operation": "validate_tokenizer",
+      "passed": false,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "validate_tokenizer",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "evaluate_tokenizer",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "evaluate_tokenizer",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "validate_evaluation",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "validate_evaluation",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "adaptive_search",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "adaptive_search",
+      "passed": true,
+      "serial_status": "FAIL"
+    },
+    {
+      "cli_returncode": 0,
+      "name": "valid_cli_serial_parity",
+      "operation": "scaled_search",
+      "passed": true,
+      "result_equal": true,
+      "serial_status": "PASS"
+    },
+    {
+      "cli_returncode": 2,
+      "name": "invalid_cli_serial_parity",
+      "operation": "scaled_search",
+      "passed": true,
+      "serial_status": "FAIL"
+    }
+  ],
+  "passed_count": 16,
+  "validation_status": "FAIL"
+}

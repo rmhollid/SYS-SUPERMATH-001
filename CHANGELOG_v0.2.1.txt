@@ -1,0 +1,7 @@
+STD-SUPERMATH-001 v0.2.1
+- Repaired CTI issue-register status language.
+- Changed completed-sounding issue statuses into explicit APPLIED_BOUNDARY_CONTROL or SCAFFOLDED_NOT_CERTIFIED states.
+- Added certification rule: issue remediation records do not certify production functionality without separate validation evidence.
+- Added CTI_STATUS_LANGUAGE_REPAIR_v0.2.1 validation note.
+- Removed transient Python bytecode from packaged tree before manifest regeneration.
+- Regenerated package manifests.

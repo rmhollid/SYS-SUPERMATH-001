@@ -1,0 +1,60 @@
+{
+  "audit_hash_sha256": "12f24c76a5d5c5e5afd46d838961993af9041f135aeb90d926c310557e9181a7",
+  "checks": [
+    {
+      "check_id": "TOK-EVAL-DETERMINISTIC",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-FIVE-PROFILES",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-EXACT-DECODE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-PARENT-LINEAGE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-BOOLEAN-COERCION",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-CUSTOM-MEASURE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-ONE-PROFILE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-PARETO-BOUND",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-ROBUST-PENALTY-BOUND",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-BACKPOINTER-EQUIVALENCE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-EMPTY-CORPUS",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-NO-ELIGIBLE-EVIDENCE",
+      "status": "PASS"
+    },
+    {
+      "check_id": "TOK-EVAL-OPERATION-BUDGET",
+      "status": "PASS"
+    }
+  ],
+  "evaluator_id": "supermath_tokenizer_corpus_evaluator",
+  "evaluator_version": "0.1.2",
+  "self_test_status": "PASS"
+}

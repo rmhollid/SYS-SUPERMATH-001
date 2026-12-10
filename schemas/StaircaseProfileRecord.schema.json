@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StaircaseProfileRecord",
+  "type": "object",
+  "required": ["profile_id", "profile_name", "layer_records", "validation_rules", "failure_modes"],
+  "properties": {
+    "profile_id": {"type": "string"},
+    "profile_name": {"type": "string"},
+    "layer_records": {"type": "array"},
+    "validation_rules": {"type": "array"},
+    "failure_modes": {"type": "array"}
+  }
+}

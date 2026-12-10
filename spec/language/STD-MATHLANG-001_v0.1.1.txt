@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "MATHEMATICAL_LANGUAGE_QUALIFICATION_STANDARD"
+CATEGORY: "STSF_LANGUAGE_STANDARD"
+IDENTIFIER: "STD-MATHLANG-001"
+VERSION: "0.1.1"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines bounded qualification of mathematical notation and claim class without certifying correctness.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+TEXT_OR_RECORD -> SYMBOLIC_ROLE_CLASSIFICATION -> CLAIM_CLASS -> QUALIFICATION_RECORD.
+
+# 5. ARCHITECTURE
+The qualifier is observational and subordinate to mathematical governance.
+
+# 6. INTERFACE_DEFINITIONS
+Input is bounded UTF-8 text or a closed semantic envelope; output is a qualification record.
+
+# 7. DATA_MODELS
+Envelope identifier, symbolic role, claim class, uncertainty, status, and audit hash are normative.
+
+# 8. ALGORITHMIC_FORMALISM
+Classification uses declared finite rules and emits insufficient-evidence status when no rule is conclusive.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23 and STD-MATH-GOV-001 v0.1.1.
+
+# 10. CONSTRAINTS
+Qualification MUST NOT be represented as proof or semantic truth.
+
+# 11. FAILURE_MODES
+ERR_MATHLANG_INPUT, ERR_MATHLANG_CLASS, ERR_MATHLANG_BOUND.
+
+# 12. SECURITY_CONSIDERATIONS
+No expression evaluation or generated-code execution is permitted.
+
+# 13. VALIDATION_CRITERIA
+Current STSF validation and qualifier self-tests pass.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Prefer explicit uncertainty over inferred certainty.
+
+# 15. VERSIONING_POLICY
+Version 0.1.1 supersedes 0.1.0 with current STSF binding.

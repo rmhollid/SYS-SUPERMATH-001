@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_PACKAGE_STANDARD"
+CATEGORY: "STSF_PROGRAM_PACKAGE_STANDARD"
+IDENTIFIER: "STD-SUPERMATH-001"
+VERSION: "0.3.4"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-07-12"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Defines Supermath as a governed proposal-only mathematical construction package. Version 0.3.4 repairs the audited governance, mathematics, validation, lineage, performance, package identity, dependency, status, and evidence defects while preserving construction, tokenizer compilation, and bounded evaluation surfaces.
+
+# 3. DEFINITIONS
+CURRENT_RECORD: The exact versioned record governed by this document. FAIL_CLOSED: Reject malformed, unsupported, ambiguous, or authority-bearing input rather than coercing it. PROPOSAL_ONLY: Mathematical construction without theorem, truth, certification, or mutation authority.
+
+# 4. SYSTEM_OVERVIEW
+PROBLEM -> STRICT GOVERNANCE -> CANONICAL OR BOUNDED-GRAMMAR CONSTRUCTION -> DOMAIN BLUEPRINT -> BOUNDED EVALUATION -> VALIDATION -> REPLAY EVIDENCE.
+
+# 5. ARCHITECTURE
+The package separates generic construction, tokenizer compilation, tokenizer evaluation, schema validation, STSF validation, CI, CLI, batch, and package-status surfaces. Historical artifacts remain records; only v0.3.4 indexes define the current graph.
+
+# 6. INTERFACE_DEFINITIONS
+Current entrypoints are listed in indexes/RUNTIME_ENTRYPOINT_MAP_v0.3.4.json. Package status performs current manifest, schema, standards, entrypoint, and self-test verification rather than existence-only inspection.
+
+# 7. DATA_MODELS
+Current normative data models are MathematicalProblemRecord, MathematicalCandidateSet, TokenizerMathRequest, TokenizerMathBlueprintSet, TokenizerCorpusEvaluationRequest, TokenizerCorpusEvaluationReport, CTI repair evidence, DVA audit evidence, and package manifest records.
+
+# 8. ALGORITHMIC_FORMALISM
+Construction preserves five canonical profiles and supports bounded operator-grammar synthesis. Gated feasibility is exclusion, minimize measures use unit-interval desirability, soft penalties use declared weights, recursive anchors bind parent lineage, and Pareto comparison is bounded by M at most 1024 with O(M^2*K) evaluation.
+
+# 9. DEPENDENCIES
+STD-STSF-004 v7.8.23; STD-CPOG-001 v0.1.9; STD-BRA-001 v2.9.1; STD-DECODE-001 v0.9.1; STD-MATH-GOV-001 v0.1.1; STD-MATH-SEMANTIC-CONTINUITY-001 v0.1.1; PRG-SUPERMATH-CONSTRUCTION-001 v0.2.0; PRG-SUPERMATH-TOKENIZER-MATH-001 v0.1.1; PRG-SUPERMATH-TOKENIZER-EVALUATOR-001 v0.1.1. CTI-001 v3.2.1 repair scores are evidence only; DVA v0.2.7 is the mutation mechanism.
+
+# 10. CONSTRAINTS
+Unknown fields, wrong JSON types, enabled authority flags, unsupported measures, profile-count disagreement, bounds overflow, manifest mismatch, schema failure, STSF failure, replay mismatch, and undeclared mutation fail closed. No theorem, semantic truth, external execution, production promotion, or global optimality authority is granted.
+
+# 11. FAILURE_MODES
+ERR_SUPERMATH_GOVERNANCE, ERR_SUPERMATH_SCHEMA, ERR_SUPERMATH_STANDARD, ERR_SUPERMATH_CONSTRUCTION, ERR_TOKENIZER_MATH, ERR_TOKENIZER_EVALUATION, ERR_MANIFEST, ERR_ENTRYPOINT, ERR_REPLAY, or DVA preservation failure.
+
+# 12. SECURITY_CONSIDERATIONS
+The runtime is standard-library-only, local, bounded, closed-field, and non-evaluating. Caller expressions remain data. Package-owned validator copies are hash-governed. CTI and DVA evidence is immutable after inclusion.
+
+# 13. VALIDATION_CRITERIA
+All current standards pass the bundled active STSF validator; governed fixtures and generated records pass the package schema validator; all indexed entrypoints execute; construction/compiler/evaluator self-tests pass; deterministic replay passes; package status runs current CI; manifest hashes pass; archive root equals STD-SUPERMATH-001_v0.3.4; DVA reports zero unauthorized changes.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Add new domain compilers and evaluators only as subordinate versioned layers. Keep mathematical proposals distinct from evidence, promotion, training, and certification.
+
+# 15. VERSIONING_POLICY
+Version 0.3.4 supersedes 0.3.3. The versioned archive and internal root both use v0.3.4. Historical files remain preserved unless explicitly superseded by current indexes.

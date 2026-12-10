@@ -1,0 +1,21 @@
+
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.3.3
+DATE: 2026-07-11
+STATUS: REVIEW
+
+ADDED
+- Deterministic bounded tokenizer corpus evaluator v0.1.0.
+- Closed evaluation request and report schemas.
+- Embedded multilingual, code, and mathematical functional corpus fixture.
+- Five-profile corpus measurement, evaluation vocabulary construction, segmentation, exact decode, metrics, comparison, and bounded winner record.
+- Evaluator behavior vectors, validation profile, self-test evidence, canonical evaluation report, runtime, CLI, batch, CI, indexes, and manifest bindings.
+
+PRESERVED
+- All v0.3.2 and earlier package files and operational surfaces.
+- Permanent byte alphabet, tokenizer blueprint compiler, construction engine, governance boundaries, semantic-anchor lineage, and historical artifacts.
+
+BOUNDARY
+- The canonical corpus is a functional fixture and carries no representativeness claim.
+- The winner is valid only under the declared fixture and bounds.
+- No production vocabulary promotion, model training, semantic-truth claim, theorem claim, CTI execution, or global-optimality claim is made.

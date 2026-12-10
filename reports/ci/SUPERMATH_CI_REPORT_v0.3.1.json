@@ -1,0 +1,229 @@
+{
+  "audit_hash_sha256": "32db88335028118127e59ad55ef67c915dacccbd44e56ae4da46e412134dabfb",
+  "checks": [
+    {
+      "check_id": "CI-REQUIRED-ARTIFACTS",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-SCHEMAS-PARSE",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-STSF-15-SECTIONS",
+      "documents": [
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.1.6.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.2.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.2.7.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.2.8.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.3.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/STD-SUPERMATH-001_v0.3.1.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/governance/STD-MATH-GOV-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/primitives/GENERATOR_FLOW_PRIMITIVE_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+          "sections": 15
+        },
+        {
+          "path": "spec/runtime/SUPERMATH_CONSTRUCTION_ENGINE_v0.1.0.txt",
+          "sections": 15
+        }
+      ],
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-NO-CACHE",
+      "offenders": [],
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-ENTRYPOINTS",
+      "missing": [],
+      "status": "PASS"
+    },
+    {
+      "actual_count": 209,
+      "check_id": "CI-ARTIFACT-INDEX",
+      "index_count": 209,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-PAYLOAD",
+      "exclusions": [
+        "manifest/MANIFEST.json",
+        "manifest/MANIFEST.sha256",
+        "manifest/MANIFEST_FILE_HASHES_v0.3.1.sha256",
+        "reports/ci/SUPERMATH_CI_REPORT_v0.3.1.json"
+      ],
+      "expected_count": 205,
+      "hash_mismatches": [],
+      "listed_count": 205,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-MANIFEST-OBJECT",
+      "expected": "8b5918a0918a58d20eae5d8c22e78fc9849ea133bbe73d6365d96c94cb9ed000",
+      "observed": "8b5918a0918a58d20eae5d8c22e78fc9849ea133bbe73d6365d96c94cb9ed000",
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-FILE-HASH-LIST",
+      "entry_count": 205,
+      "status": "PASS"
+    },
+    {
+      "check_id": "CI-RUN:prg/engines/cpog_construction/supermath_construction_engine_v0.1.0.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "6b3c81dd7ff2608581122b00d8f6a4a3f168065defab5fe0d7c1d891502dee5d",
+        "engine_id": "supermath_construction_engine",
+        "engine_version": "0.1.0",
+        "self_test_status": "PASS",
+        "tests": [
+          {
+            "passed": true,
+            "test": "deterministic_replay"
+          },
+          {
+            "passed": true,
+            "test": "theorem_claim_blocked"
+          },
+          {
+            "passed": true,
+            "test": "duplicate_measure_blocked"
+          },
+          {
+            "passed": true,
+            "test": "candidate_hashes_unique"
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/supermath_runtime_v0.3.1.py --root /mnt/data/work_supermath/stage/STD-SUPERMATH-001_v0.3.0 --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "079f88ab95c2b9c5ac4db12d7f632f7fee620bca7ad16f2d21e6a057bb8f25a3",
+        "claim_boundary": "The runtime generates deterministic symbolic proposals and does not certify theorem truth or domain fitness.",
+        "construction_engine_self_test": {
+          "audit_hash_sha256": "6b3c81dd7ff2608581122b00d8f6a4a3f168065defab5fe0d7c1d891502dee5d",
+          "engine_id": "supermath_construction_engine",
+          "engine_version": "0.1.0",
+          "self_test_status": "PASS",
+          "tests": [
+            {
+              "passed": true,
+              "test": "deterministic_replay"
+            },
+            {
+              "passed": true,
+              "test": "theorem_claim_blocked"
+            },
+            {
+              "passed": true,
+              "test": "duplicate_measure_blocked"
+            },
+            {
+              "passed": true,
+              "test": "candidate_hashes_unique"
+            }
+          ]
+        },
+        "implemented_surfaces": [
+          "package_status",
+          "record_shape_check",
+          "validate_problem",
+          "construct_candidates",
+          "construction_self_test"
+        ],
+        "missing_required_artifacts": [],
+        "required_artifact_count": 9,
+        "runtime_id": "supermath_runtime",
+        "runtime_version": "0.3.1",
+        "self_test_status": "PASS",
+        "standard_id": "STD-SUPERMATH-001",
+        "standard_version": "0.3.1",
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "check_id": "CI-RUN:prg/batch/supermath_batch_runner_v0.3.1.py --self-test",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr": "",
+      "stdout_json": {
+        "audit_hash_sha256": "edc17cd3436f39e04d15e93520df451c87f570683505b119ac0ee71de3a42bb0",
+        "claim_boundary": "Only proposal construction and dry-run tasks execute; protected promotion remains external.",
+        "failure_records": [],
+        "job_id": "SELFTEST-BATCH-031",
+        "proposal_execution_permitted": true,
+        "protected_action_execution": false,
+        "results": [
+          {
+            "operation": "dry_run",
+            "status": "DRY_RUN_ONLY",
+            "task_id": "T1"
+          }
+        ],
+        "runner_id": "supermath_batch_runner",
+        "runner_version": "0.3.1",
+        "self_test_status": "PASS",
+        "task_count": 1,
+        "validation_status": "PASS"
+      }
+    },
+    {
+      "candidate_count": 5,
+      "check_id": "CI-TOKENIZER-REPLAY",
+      "status": "PASS"
+    }
+  ],
+  "ci_status": "PASS",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.1",
+  "runner_id": "supermath_ci_runner",
+  "runner_version": "0.3.1"
+}

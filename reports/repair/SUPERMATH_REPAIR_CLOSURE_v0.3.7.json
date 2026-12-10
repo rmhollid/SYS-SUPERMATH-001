@@ -1,0 +1,61 @@
+{
+  "baseline_version": "0.3.6",
+  "claim_boundary": "Repair staging record; DVA apply and independent verification are still required.",
+  "confirmed_defect_count": 11,
+  "negative_verification": "reports/validation/NEGATIVE_VERIFICATION_v0.3.7.json",
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.7",
+  "repair_blocks": [
+    {
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "repair_block": "contracts",
+      "result_path": "reports/cti/CTI_v0.3.7_contracts_result.json",
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "STRICT_CONTRACT_ALIGNMENT"
+    },
+    {
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "repair_block": "evaluator",
+      "result_path": "reports/cti/CTI_v0.3.7_evaluator_result.json",
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "TYPED_BOUNDARIES_AND_GLOBAL_FEASIBILITY_FILTER"
+    },
+    {
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "repair_block": "cli",
+      "result_path": "reports/cti/CTI_v0.3.7_cli_result.json",
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "MUTUALLY_EXCLUSIVE_MODES_WITH_ENFORCED_TIMEOUT"
+    },
+    {
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "repair_block": "grammar",
+      "result_path": "reports/cti/CTI_v0.3.7_grammar_result.json",
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "CANONICAL_AST_WITH_CAPACITY_REJECTION"
+    },
+    {
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "repair_block": "ci",
+      "result_path": "reports/cti/CTI_v0.3.7_ci_result.json",
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "INDEPENDENT_NEGATIVE_DIFFERENTIAL_CI"
+    }
+  ],
+  "status": "STAGED_PENDING_DVA"
+}

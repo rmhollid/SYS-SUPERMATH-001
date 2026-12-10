@@ -1,0 +1,324 @@
+# 1. DOCUMENT_METADATA
+NAME: "PRIME_DECODE_BOUNDARY_ENGINE_STANDARD"
+CATEGORY: "RESEARCH_MATH_STANDARD"
+IDENTIFIER: "STD-PRIME-DECODE-ENGINE-001"
+VERSION: "0.1.0"
+STATUS: "DRAFT"
+AUTHOR: "Robert Michael Holliday + ChatGPT"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-15"
+COMPATIBILITY: "STSF==7.8.17"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE", "STSF_CODEBASE_PROFILE"]
+CANONICAL_REPOSITORY_LAYOUT: ["/spec", "/prg", "/schemas", "/fixtures", "/validation", "/reports"]
+CANONICAL_CURRENT_STATE_ARTIFACTS: ["spec/STD-PRIME-DECODE-ENGINE-001_v0.1.0.txt", "prg/stsf_prime_decode_engine_v0.1.0.py"]
+ROOT_DOCUMENT_ROLE: "CANONICAL_ROOT"
+RUNTIME_BINDING: "prg/stsf_prime_decode_engine_v0.1.0.py"
+
+# 2. PURPOSE_SCOPE
+STD-PRIME-DECODE-ENGINE-001 defines a bounded STSF-native standard for decoding integer domains into prime-candidate evidence records, applying Boundary governance to unresolved candidate states, ranking candidate numbers by interpretable features, and deterministically verifying primality before any value may be classified as a validated prime.
+
+The purpose of this standard is to create a canonical root for a prime prediction engine that is explicit about the difference between prediction, pattern recognition, candidate promotion, and proof/verification.
+
+This standard governs:
+
+- integer-domain input acceptance;
+- prime candidate decoding;
+- modular residue feature extraction;
+- local gap and density feature extraction;
+- Boundary-state handling for unresolved candidates;
+- candidate ranking;
+- deterministic primality verification;
+- output classification;
+- CTI-style evidence and audit emission;
+- runtime conformance expectations for the companion Python program.
+
+This standard does not claim to prove the Riemann Hypothesis, create a closed-form prime oracle, bypass primality verification, or establish a universal theorem-proving system. Zeta-informed, spectral, geometric, semantic, or machine-learned candidate generators MAY be integrated only as bounded candidate sources whose outputs remain unresolved until governed verification.
+
+# 3. DEFINITIONS
+PRIME_DECODE_ENGINE: A bounded system that decodes integer ranges into interpretable candidate units, ranks likely prime candidates, and validates final claims through deterministic primality verification.
+
+INTEGER_DOMAIN: A finite set, interval, or stream of integers accepted for candidate decoding.
+
+PRIME_CANDIDATE: An integer greater than one that has not been rejected by the active candidate filters and has not yet been deterministically verified as prime or composite.
+
+VALIDATED_PRIME: An integer that has crossed the Boundary gate through governed deterministic primality verification and has been proven prime under the active verifier profile.
+
+VALIDATED_COMPOSITE: An integer that has crossed the Boundary gate through governed deterministic evidence of compositeness.
+
+BOUNDARY_STATE: The unresolved exterior state defined by STD-BOUNDARY-001. In this standard, Boundary-state is used to prevent a prime-like candidate from being silently promoted into a validated prime.
+
+DECODED_UNIT: An interpretable candidate record derived from an integer input and preserving evidence, features, classification state, and validation status.
+
+RESIDUE_SIGNATURE: A bounded map of modular residues for a candidate number against the active small-prime base.
+
+WHEEL_FILTER: A deterministic filter that rejects integers divisible by selected small primes, excluding the prime itself.
+
+CANDIDATE_SCORE: A bounded interpretable score used to order unresolved candidates before verification. The score is not proof.
+
+VERIFIER: The deterministic primality-testing function or proof-producing mechanism authorized by the active runtime profile.
+
+CTI_TRACE: A bounded audit structure containing inputs, evidence, propositions, classification state, validation outcome, warnings, and failure records.
+
+# 4. SYSTEM_OVERVIEW
+The Prime Decode Boundary Engine is organized as a gated pipeline:
+
+```text
+INTEGER INPUT
+  -> DECODE FEATURE EXTRACTION
+  -> CANDIDATE STATE ASSIGNMENT
+  -> BOUNDARY GATE
+  -> CANDIDATE RANKING
+  -> DETERMINISTIC VERIFICATION
+  -> VALIDATED_PRIME / VALIDATED_COMPOSITE / UNRESOLVED
+```
+
+The engine treats prediction as candidate generation and ranking only. Verification is the sole authority for final primality classification.
+
+The standard intentionally permits multiple candidate sources, including arithmetic filters, density models, gap models, DECODE pattern recognizers, Boundary models, semantic inference, geometry attention, and zeta-informed correction layers. All such sources MUST emit unresolved candidate records unless they also provide accepted deterministic verification evidence.
+
+# 5. ARCHITECTURE
+The canonical architecture contains seven required layers.
+
+## 5.1 Input Layer
+The input layer accepts a finite integer domain, a start integer for next-prime search, or an explicit candidate list.
+
+## 5.2 DECODE Layer
+The DECODE layer transforms raw integers into DecodedUnit records. Each record MUST preserve the integer value, input origin, feature extraction method, evidence fields, confidence fields, and validation state.
+
+## 5.3 Feature Layer
+The feature layer computes bounded interpretable features, including:
+
+- parity;
+- residue signature;
+- small-prime divisibility;
+- distance from origin;
+- local candidate gap;
+- wheel survival;
+- optional density estimate.
+
+## 5.4 Boundary Layer
+The Boundary layer separates unresolved prime-like candidates from validated claims. A candidate MUST remain in Boundary-state until deterministic verification emits a validated result.
+
+## 5.5 Ranking Layer
+The ranking layer orders unresolved candidates. Ranking MAY use residue survival, distance, estimated prime density, gap profile, and external candidate-source votes. Ranking MUST NOT be represented as proof.
+
+## 5.6 Verification Layer
+The verification layer applies a deterministic primality verifier. The companion runtime profile uses deterministic Miller-Rabin bases for bounded 64-bit integers and trial division/wheel checks for initial rejection.
+
+## 5.7 Audit Layer
+The audit layer emits a machine-readable run record containing inputs, decoded units, selected candidate, validation result, warning list, and conformance notes.
+
+# 6. INTERFACE_DEFINITIONS
+The canonical runtime interface SHALL expose the following operations.
+
+```text
+decode_integer(n) -> DecodedUnit
+rank_candidates(start, window) -> CandidateList
+verify_prime(n) -> ValidationRecord
+next_prime(start, window) -> PrimeEngineRunRecord
+```
+
+The companion Python runtime SHALL support command-line usage:
+
+```text
+python stsf_prime_decode_engine_v0.1.0.py --next-after 100
+python stsf_prime_decode_engine_v0.1.0.py --decode 101
+python stsf_prime_decode_engine_v0.1.0.py --rank-after 100 --window 32
+```
+
+The runtime SHALL emit JSON by default. Human-readable summaries MAY be added as an optional output mode but MUST NOT replace machine-readable records.
+
+# 7. DATA_MODELS
+The canonical DecodedUnit model is:
+
+```json
+{
+  "unit_id": "candidate-101",
+  "unit_type": "integer_prime_candidate",
+  "value": 101,
+  "features": {
+    "is_integer": true,
+    "greater_than_one": true,
+    "parity": "odd",
+    "residue_signature": {"2": 1, "3": 2, "5": 1, "7": 3},
+    "small_prime_divisor": null,
+    "wheel_survived": true
+  },
+  "boundary_state": "BOUNDARY_UNRESOLVED",
+  "validation_status": "UNVERIFIED",
+  "classification": "PRIME_CANDIDATE",
+  "evidence": []
+}
+```
+
+The canonical ValidationRecord model is:
+
+```json
+{
+  "value": 101,
+  "verifier_profile": "DETERMINISTIC_MR_64_PLUS_SMALL_PRIME_TRIAL",
+  "classification": "VALIDATED_PRIME",
+  "validation_status": "VALIDATED",
+  "evidence": ["no small-prime divisor", "passed deterministic Miller-Rabin bases"]
+}
+```
+
+The canonical PrimeEngineRunRecord model is:
+
+```json
+{
+  "standard_id": "STD-PRIME-DECODE-ENGINE-001",
+  "standard_version": "0.1.0",
+  "runtime_id": "stsf_prime_decode_engine",
+  "runtime_version": "0.1.0",
+  "input": {},
+  "decoded_units": [],
+  "candidate_ranking": [],
+  "selected_candidate": null,
+  "validation_record": null,
+  "warnings": [],
+  "audit": {}
+}
+```
+
+# 8. ALGORITHMIC_FORMALISM
+The base algorithm is:
+
+```text
+Given start integer s and finite window w:
+1. Normalize s and w.
+2. Generate integers n such that n > s and n <= s + w.
+3. Decode each n into a DecodedUnit.
+4. Reject n immediately when deterministic small-prime divisibility proves compositeness.
+5. Preserve surviving n as BOUNDARY_UNRESOLVED PRIME_CANDIDATE.
+6. Rank surviving candidates using bounded interpretable score.
+7. Verify candidates in rank order or numeric order according to active mode.
+8. The first verified prime becomes VALIDATED_PRIME.
+9. All unverified survivors remain Boundary-state.
+10. Emit complete run record.
+```
+
+The base candidate score is non-normative for truth but normative for reproducibility in the companion runtime:
+
+```text
+score(n) = wheel_survival_bonus + odd_bonus + inverse_distance_bonus - small_divisor_penalty
+```
+
+A score MUST NOT be used as a primality proof.
+
+# 9. DEPENDENCIES
+This standard depends on the following local STSF materials:
+
+- STD-STSF-004_v7.8.17 for document structure and conformance spine;
+- STD-DECODE-001_v0.9.0 or active repaired successor for decoding and pattern-recognition records;
+- STD-BOUNDARY-001_v0.1.2 for unresolved-state closure and promotion control;
+- STD-CTI-002_v0.1.6 for evidence, proposition, contradiction, and validation trace concepts;
+- STD-TOOL-002_v0.6.39 for local tool-surface context, including stsf-math and stsf-decode;
+- relevant semantic, geometry, and inference standards in 555.zip as optional future extension references.
+
+# 10. CONSTRAINTS
+The engine MUST NOT classify any number as VALIDATED_PRIME without deterministic verifier evidence.
+
+The engine MUST NOT collapse prime-like, probable, ranked, or pattern-detected candidates into validated primes.
+
+The engine MUST preserve unresolved candidates as Boundary-state records.
+
+The engine MUST emit evidence sufficient to distinguish:
+
+- rejected composite by small divisor;
+- unresolved candidate;
+- probable prime if a future probabilistic profile is added;
+- validated prime;
+- validated composite.
+
+The engine MUST use finite input domains for each run.
+
+The engine MUST declare verifier bounds.
+
+The companion runtime v0.1.0 is bounded to non-negative integers compatible with Python integer arithmetic and deterministic Miller-Rabin bases valid for 64-bit integer verification. For larger integers, the runtime MUST either use trial division when feasible or emit an unsupported/verifier-boundary warning unless a stronger profile is implemented.
+
+# 11. FAILURE_MODES
+Canonical failure modes include:
+
+- INVALID_INPUT: input is not an integer or finite integer range;
+- EMPTY_WINDOW: no candidates exist in the declared search window;
+- VERIFIER_BOUNDARY: candidate exceeds the declared deterministic verifier profile;
+- FALSE_PROMOTION_ATTEMPT: a candidate is marked validated without verifier evidence;
+- UNSUPPORTED_PROFILE: requested model or candidate source is not implemented;
+- DECODE_RECORD_INVALID: decoded unit lacks required evidence fields;
+- CONTRADICTION: conflicting classification or validation records exist for the same integer;
+- RUNTIME_ERROR: an implementation failure prevented completion.
+
+# 12. SECURITY_CONSIDERATIONS
+The companion runtime MUST avoid arbitrary code execution, network access, dynamic imports from user input, and unbounded recursion.
+
+The runtime SHOULD enforce practical maximum windows to prevent accidental denial-of-service behavior.
+
+The engine MUST treat imported candidate sources as untrusted unless separately validated.
+
+Prime verification results MAY be security-sensitive in cryptographic contexts. This draft is a research and governance prototype and MUST NOT be represented as a production cryptographic prime generator without additional security validation.
+
+# 13. VALIDATION_CRITERIA
+A conforming draft implementation MUST satisfy the following initial validation cases:
+
+```text
+next_prime(0) = 2
+next_prime(1) = 2
+next_prime(2) = 3
+next_prime(10) = 11
+next_prime(100) = 101
+next_prime(1000) = 1009
+verify_prime(2) = VALIDATED_PRIME
+verify_prime(4) = VALIDATED_COMPOSITE
+verify_prime(101) = VALIDATED_PRIME
+verify_prime(221) = VALIDATED_COMPOSITE
+```
+
+The validation output MUST include:
+
+- standard identifier;
+- runtime identifier;
+- runtime version;
+- input parameters;
+- decoded candidate records;
+- selected candidate;
+- validation record;
+- warning list;
+- audit hash or reproducibility note.
+
+# 14. IMPLEMENTATION_GUIDELINES
+The companion runtime SHOULD remain small, inspectable, deterministic, and dependency-free.
+
+Recommended implementation sequence:
+
+1. implement integer normalization;
+2. implement small-prime residue decoding;
+3. implement DecodedUnit JSON record emission;
+4. implement Boundary-state classification;
+5. implement deterministic primality verification;
+6. implement next-prime search;
+7. implement ranking output;
+8. implement self-test mode;
+9. add CTI-style inspection report generation;
+10. add optional zeta, semantic, geometry, and benchmark modules only after the base pipeline validates.
+
+Future versions MAY add:
+
+- segmented sieve candidate generation;
+- zeta-zero correction as experimental candidate-source metadata;
+- prime-gap benchmark fixtures;
+- geometric/residue topology maps;
+- DECODE pattern manifold records;
+- STSF validator integration;
+- Mark12 or ECPS semantic-memory integration.
+
+# 15. VERSIONING_POLICY
+Version 0.1.0 is the initial draft root document for the Prime Decode Boundary Engine.
+
+Patch versions MAY correct wording, examples, metadata, and validation text without changing runtime semantics.
+
+Minor versions MAY add candidate-source profiles, data models, fixture sets, and validation cases.
+
+Major versions SHALL be used for incompatible changes to candidate lifecycle, Boundary promotion, verifier authority, or output classification semantics.
+
+The companion runtime filename MUST increment with the document version when runtime semantics change.

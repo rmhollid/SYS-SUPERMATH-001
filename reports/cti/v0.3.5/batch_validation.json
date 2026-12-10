@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "CANONICALIZATION_PROFILE_VALIDITY": true,
+    "CANONICAL_ORDERING": true,
+    "CHAIN_HASH_VALIDITY": true,
+    "CONSTRAINT_SATISFACTION": true,
+    "FINAL_CONTRADICTION_ZERO": true,
+    "GRAPH_ACYCLICITY": true,
+    "GRAPH_REACHABILITY": true,
+    "IDENTIFIER_UNIQUENESS": true,
+    "PROFILE_COMPATIBILITY": true,
+    "REASONING_COMPLETENESS": true,
+    "REFERENCE_INTEGRITY": true,
+    "RULE3_BRA_VALIDITY": true,
+    "RULE3_EVIDENCE_BINDING_VALIDITY": true,
+    "RULE3_GRAPH_DIGEST_VALIDITY": true,
+    "RULE3_LINEAGE_VALIDITY": true,
+    "RULE3_REGENERATION_VALIDITY": true,
+    "SCHEMA_CONFORMANCE": true,
+    "SCORE_REPRODUCIBILITY": true,
+    "STATE_HASH_VALIDITY": true,
+    "STATUS_COMPATIBILITY": true,
+    "TERMINATION_COMPLETION": true
+  },
+  "errors": [],
+  "implementation_version": "0.2.1",
+  "standard_id": "STD-CTI-001",
+  "standard_version": "3.2.1",
+  "valid": true
+}

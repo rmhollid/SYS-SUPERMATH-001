@@ -1,0 +1,5 @@
+STD-SUPERMATH-001 CHANGELOG
+VERSION: 0.4.0
+DATE: 2026-12-08
+STATUS: REVIEW
+ADD bounded deterministic adaptive numerical search; no third-party computational dependencies.

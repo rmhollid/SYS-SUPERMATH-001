@@ -1,0 +1,104 @@
+{
+  "behavior_vector_set_id": "BV-MATH-GOV-PROTECTED-ACTIONS-001",
+  "standard_id": "STD-MATH-GOV-001",
+  "standard_version": "0.1.0",
+  "runtime_id": "math_gov_protected_action_validator",
+  "runtime_version": "0.1.0",
+  "purpose": "Validate protected mathematical action governance decisions for approved, blocked, quarantined, and rejected states.",
+  "vectors": [
+    {
+      "behavior_vector_id": "BV-MGOV-001-VALID-TRAVERSAL",
+      "name": "valid traversal authorization",
+      "request": {
+        "protected_action": "AUTHORIZE_TRAVERSAL",
+        "authority_scope": "BOUNDARY_EXPERIMENT",
+        "evidence_refs": ["fixture:evidence:traversal"],
+        "deterministic_replay_reference": "fixture:replay:traversal",
+        "audit_ref": "fixture:audit:traversal",
+        "self_certified": false
+      },
+      "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+      "expected_blockers": [],
+      "expected_activation_claim_allowed": false
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-002-SELF-CERTIFICATION",
+      "name": "quarantine self-certifying promotion",
+      "request": {
+        "protected_action": "PROMOTE_TO_VALIDATED",
+        "authority_scope": "BOUNDARY_EXPERIMENT",
+        "evidence_refs": ["fixture:evidence:self-certified"],
+        "deterministic_replay_reference": "fixture:replay:self-certified",
+        "audit_ref": "fixture:audit:self-certified",
+        "self_certified": true,
+        "verifier_status": "VALIDATED"
+      },
+      "expected_decision": "QUARANTINE",
+      "expected_blockers": ["BLOCKED_SELF_CERTIFICATION"],
+      "expected_activation_claim_allowed": false
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-003-UNVERIFIED-THEOREM",
+      "name": "deny unverified theorem promotion",
+      "request": {
+        "protected_action": "PROMOTE_TO_THEOREM",
+        "authority_scope": "THEOREM_ADMISSION",
+        "evidence_refs": ["fixture:evidence:theorem"],
+        "deterministic_replay_reference": "fixture:replay:theorem",
+        "audit_ref": "fixture:audit:theorem",
+        "self_certified": false,
+        "verifier_status": "UNVERIFIED"
+      },
+      "expected_decision": "DENY",
+      "expected_blockers": ["REJECTED_ILLEGAL_PROMOTION"],
+      "expected_activation_claim_allowed": false
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-004-MISSING-EVIDENCE",
+      "name": "require validation when evidence is missing",
+      "request": {
+        "protected_action": "AUTHORIZE_HEURISTIC_WEIGHT",
+        "authority_scope": "HEURISTIC_TUNING",
+        "evidence_refs": [],
+        "deterministic_replay_reference": "fixture:replay:heuristic",
+        "audit_ref": "fixture:audit:heuristic",
+        "self_certified": false
+      },
+      "expected_decision": "REQUIRE_VALIDATION",
+      "expected_blockers": ["BLOCKED_MISSING_EVIDENCE"],
+      "expected_activation_claim_allowed": false
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-005-VERIFIED-EXTERNAL-CLAIM",
+      "name": "approve verified external claim with constraints",
+      "request": {
+        "protected_action": "AUTHORIZE_EXTERNAL_CLAIM",
+        "authority_scope": "EXTERNAL_CLAIM_PROFILE",
+        "evidence_refs": ["fixture:evidence:external-claim"],
+        "deterministic_replay_reference": "fixture:replay:external-claim",
+        "audit_ref": "fixture:audit:external-claim",
+        "self_certified": false,
+        "external_claim_validation_status": "VERIFIED_BY_PROFILE"
+      },
+      "expected_decision": "APPROVE_WITH_CONSTRAINTS",
+      "expected_blockers": [],
+      "expected_activation_claim_allowed": false
+    },
+    {
+      "behavior_vector_id": "BV-MGOV-006-UNVERIFIED-EXTERNAL-CLAIM",
+      "name": "deny unverified external claim",
+      "request": {
+        "protected_action": "AUTHORIZE_EXTERNAL_CLAIM",
+        "authority_scope": "EXTERNAL_CLAIM_PROFILE",
+        "evidence_refs": ["fixture:evidence:external-claim-unverified"],
+        "deterministic_replay_reference": "fixture:replay:external-claim-unverified",
+        "audit_ref": "fixture:audit:external-claim-unverified",
+        "self_certified": false,
+        "external_claim_validation_status": "UNVERIFIED"
+      },
+      "expected_decision": "DENY",
+      "expected_blockers": ["REJECTED_UNVERIFIED_EXTERNAL_CLAIM"],
+      "expected_activation_claim_allowed": false
+    }
+  ]
+}

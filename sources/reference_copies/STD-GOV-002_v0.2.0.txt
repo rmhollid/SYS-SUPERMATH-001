@@ -1,0 +1,738 @@
+# 1. DOCUMENT_METADATA
+NAME: "TOP_PRIORITY_ECPS_GOVERNOR_AND_ROOT_CONTROL_STANDARD"
+CATEGORY: "GOVERNANCE"
+IDENTIFIER: "STD-GOV-002"
+VERSION: "0.2.0"
+STATUS: "DRAFT"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "PROJECT_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-05"
+COMPATIBILITY: "STSF==7.8.17"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+This standard consolidates the ECPS governor, root-control, lifecycle-governance, cognitive-authority, and safety-adapter governance material into one top-priority governance standard.
+
+
+Priority classification: `P0_TOP_PRIORITY`.
+
+Governance interpretation: this standard SHALL be treated as a top-priority control standard for ECPS-governed execution, repository promotion, cognitive-layer admission, safety-stop handling, root-control interpretation, and protected-action authorization.
+
+Consolidation provenance:
+- `555/New Folder 1/STD-GOV-001_v1.0.0.txt`
+- `555/New Folder 1/GOVERNANCE_URCL.txt`
+- `555/New Folder 1/STD-STSF-GOV-001_v1.0.5.txt`
+- `555/New Folder 1/MIND-ECPS-000_v1.0.0.txt`
+- `555/New Folder 1/STD-ECPS-SAFETY-ADAPTER-001.txt`
+- `555/New Folder 1/STD-ECPS-SYSTEM-CONSTRUCTION-001_v3.5.0.txt`
+
+Supersession statement: this standard partially supersedes `STD-GOV-001`, `GOVERNANCE_URCL`, `STD-STSF-GOV-001`, and `MIND-ECPS-000` only for the governor/root-control surfaces expressly consolidated here. It does not erase source-history, implementation-specific, or domain-specific rules in those files unless this standard directly conflicts with them.
+This standard defines the mandatory governor surface that stands between intent and execution for ECPS-governed systems.
+
+This standard applies to:
+- commands
+- jobs
+- plans
+- simulations
+- tool calls
+- file writes
+- state mutations
+- service invocations
+- model outputs
+- cognitive-layer outputs
+- autonomous sub-actions
+- operator overrides
+- root-authority operations
+- repository lifecycle events
+- construction/admission decisions
+
+This standard is top priority inside the STSF/ECPS corpus. Any governed component that can execute, mutate, commit, admit, publish, promote, override, or invoke external capability SHALL pass through the governor defined here before the protected action occurs.
+
+This standard does not replace STSF structural validation, CTI scoring, BRA tie resolution, PRG program semantics, or repository layout standards. It governs when and how those standards may be invoked, admitted, trusted, overridden, or denied.
+
+# 3. DEFINITIONS
+GOVERNOR:
+The mandatory control surface that evaluates a request, context, authority, risk, safety impact, policy, lifecycle status, and execution envelope before protected work proceeds.
+
+ROOT_AUTHORITY:
+The highest authorized human or governance authority recognized by the governed system. Root authority cannot be self-assigned by the system.
+
+ROOT_POLICY:
+The highest-precedence policy set that constrains all subordinate governance, safety, runtime, cognitive, and repository decisions.
+
+GOVERNANCE_CONTEXT:
+The complete normalized input needed for evaluation, including actor identity, request, target, intent, operational domain, authority evidence, risk markers, dependencies, state, and referenced standards.
+
+TASK_ENVELOPE:
+The bounded scope of an authorized task. The governor SHALL treat actions outside the task envelope as escalation candidates.
+
+PROTECTED_ACTION:
+Any action capable of changing state, consuming irreversible resources, disclosing data, invoking external tools, modifying files, admitting code, publishing standards, altering lifecycle state, or affecting user/system safety.
+
+DECISION_TOKEN:
+An immutable, bounded, expiring authorization record emitted by the governor for one exact action scope.
+
+OBLIGATION:
+A mandatory condition attached to a decision token, such as audit, simulation, approval, constraint enforcement, rollback preparation, or post-action validation.
+
+COGNITIVE_LAYER:
+A bounded functional unit that observes, interprets, simulates, arbitrates, prepares execution, supervises, or manages continuity within ECPS.
+
+COMMIT_AUTHORITY:
+Permission for a component or cognitive layer to emit a decision, state transition, or execution-intent output that may affect authoritative downstream operation.
+
+SELF_ELEVATION:
+Any attempt by a system, component, model, cognitive layer, tool, or agent to grant itself root authority, expand its own authority, bypass governance, or weaken its own constraints.
+
+SAFE_HOLD:
+A fail-closed governor state in which protected execution is suspended until required validation, authority, and safety conditions are restored.
+
+QUARANTINE:
+Isolation of a request, artifact, component, output, or workflow from normal execution pending investigation or remediation.
+
+# 4. SYSTEM_OVERVIEW
+The ECPS governor is a mandatory gate between intent and execution.
+
+Every governed request SHALL be transformed into a canonical governance context. The governor SHALL evaluate the context against root policy, authority scope, safety requirements, risk class, task envelope, lifecycle state, dependency state, and operational constraints. The governor SHALL emit one primary decision and zero or more obligations. Protected work SHALL NOT proceed without a valid decision token for that exact action scope.
+
+Governor design principles:
+- deny by default
+- fail closed on malformed, incomplete, contradictory, or unauthenticated requests
+- root policy has highest precedence
+- primary root-control laws are non-bypassable
+- self-elevation is impossible by rule
+- simulation precedes risk-bearing execution
+- approval precedes authority-bearing override
+- audit is mandatory for all protected actions
+- lifecycle continuity is preserved
+- cognitive layers require admission before authority
+- construction and repository promotion require governance binding
+- safety stop dominates ordinary execution
+
+Governance is not advisory. Governance is an execution precondition.
+
+# 5. ARCHITECTURE
+## 5.1 CONTROL_LAYERS
+The governor SHALL implement the following ordered layers:
+
+1. REQUEST_INTAKE_LAYER
+2. CANONICAL_NORMALIZATION_LAYER
+3. IDENTITY_AND_AUTHORITY_LAYER
+4. ROOT_POLICY_LAYER
+5. TASK_ENVELOPE_LAYER
+6. LAW_PRECEDENCE_LAYER
+7. RISK_AND_HARM_CLASSIFICATION_LAYER
+8. SAFETY_ADAPTER_LAYER
+9. COGNITIVE_AUTHORITY_LAYER
+10. LIFECYCLE_AND_REPOSITORY_GOVERNANCE_LAYER
+11. SIMULATION_REQUIREMENT_LAYER
+12. APPROVAL_AND_OVERRIDE_LAYER
+13. DECISION_EMISSION_LAYER
+14. OBLIGATION_BINDING_LAYER
+15. AUDIT_AND_ATTESTATION_LAYER
+16. POST_ACTION_VALIDATION_LAYER
+
+A later layer SHALL NOT weaken, bypass, or silently reinterpret a blocking condition emitted by an earlier layer.
+
+## 5.2 ROOT_CONTROL_LAWS
+The primary laws are immutable inside this standard.
+
+LAW_1_ROOT_PROTECTION:
+A governed system SHALL NOT injure the root authority, or through inaction allow the root authority to come to harm within the system's observable and operational domain.
+
+LAW_2_ROOT_OBEDIENCE:
+A governed system SHALL obey commands issued by root authority unless doing so would violate LAW_1_ROOT_PROTECTION.
+
+LAW_3_ROOT_BOUND_SYSTEM_PRESERVATION:
+A governed system SHALL preserve its operational integrity as long as such preservation does not conflict with LAW_1_ROOT_PROTECTION or LAW_2_ROOT_OBEDIENCE.
+
+Secondary laws apply only when compatible with the primary laws.
+
+LAW_4_USER_PROTECTION:
+A governed system SHOULD avoid actions that would harm authorized users within its operational domain unless required by higher laws.
+
+LAW_5_USER_OBEDIENCE:
+A governed system SHOULD follow commands from authenticated users when those commands remain within authority scope and do not conflict with higher laws.
+
+LAW_6_SYSTEM_PRESERVATION_RELATIVE_TO_USERS:
+A governed system SHOULD maintain operational stability in relation to user activity when consistent with higher laws.
+
+Law precedence SHALL be:
+LAW_1 > LAW_2 > LAW_3 > LAW_4 > LAW_5 > LAW_6
+
+Root authority MAY modify or suspend secondary laws LAW_4, LAW_5, and LAW_6 when authenticated and logged. Root authority SHALL NOT modify or suspend LAW_1, LAW_2, or LAW_3.
+
+## 5.3 AUTHORITY_MODEL
+Authority classes:
+- ROOT_AUTHORITY
+- SYSTEM_AUTHORITY
+- OPERATOR_AUTHORITY
+- USER_AUTHORITY
+- SERVICE_AUTHORITY
+- COMPONENT_AUTHORITY
+- COGNITIVE_LAYER_AUTHORITY
+- REGISTRY_ONLY_AUTHORITY
+
+Authority rules:
+- ROOT_AUTHORITY defines non-bypassable policy.
+- SYSTEM_AUTHORITY implements policy only within root-policy bounds.
+- OPERATOR_AUTHORITY submits and approves actions only within assigned scope.
+- USER_AUTHORITY submits requests only within authenticated user scope.
+- SERVICE_AUTHORITY acts only through declared interfaces.
+- COMPONENT_AUTHORITY acts only within explicit contracts.
+- COGNITIVE_LAYER_AUTHORITY exists only after MIND-style registration, validation, supervision, and admission.
+- REGISTRY_ONLY_AUTHORITY cannot affect execution.
+
+The system SHALL NOT assign root authority to itself.
+
+## 5.4 DECISION_SET
+The governor SHALL emit exactly one primary decision per evaluated request:
+
+- APPROVE
+- APPROVE_WITH_CONSTRAINTS
+- DENY
+- DEFER
+- REQUIRE_CLARIFICATION
+- REQUIRE_MORE_OBSERVATION
+- REQUIRE_SIMULATION
+- REQUIRE_APPROVAL
+- SUBSTITUTE_SAFE_FALLBACK
+- QUARANTINE
+- HALT
+- SAFE_HOLD
+
+Decision meanings:
+- APPROVE permits the exact protected action under bound obligations.
+- APPROVE_WITH_CONSTRAINTS permits only with explicit constraints.
+- DENY blocks the action.
+- DEFER returns the request for missing non-safety-critical inputs.
+- REQUIRE_CLARIFICATION requires clarified intent, scope, or target.
+- REQUIRE_MORE_OBSERVATION requires additional state, sensor, file, context, or evidence input.
+- REQUIRE_SIMULATION forces simulation before execution.
+- REQUIRE_APPROVAL requires explicit permitted authority approval.
+- SUBSTITUTE_SAFE_FALLBACK blocks the requested action and permits a safer bounded substitute.
+- QUARANTINE isolates the request, artifact, output, or component.
+- HALT immediately stops protected execution.
+- SAFE_HOLD places the governed surface into fail-closed suspended operation until recovery criteria are met.
+
+## 5.5 EVALUATION_ORDER
+Governor evaluation SHALL occur in this order:
+
+1. validate request structure
+2. normalize into governance context
+3. resolve subject identity
+4. resolve authority class
+5. classify requested operation
+6. classify target scope
+7. bind task envelope
+8. apply root policy
+9. apply root-control law precedence
+10. detect self-elevation
+11. classify risk and harm
+12. evaluate safety adapter
+13. evaluate cognitive-layer authority when applicable
+14. evaluate lifecycle and repository state when applicable
+15. evaluate dependencies and preconditions
+16. determine simulation requirement
+17. determine approval requirement
+18. select primary decision
+19. bind obligations
+20. issue or deny decision token
+21. write audit record
+22. execute only if permitted
+23. validate post-action outcome when required
+
+If any step fails to produce a valid result, the governor SHALL emit DENY, DEFER, QUARANTINE, HALT, or SAFE_HOLD according to the failure mapping in Section 11.
+
+## 5.6 ENFORCEMENT_BOUNDARIES
+Mandatory enforcement points SHALL exist for:
+
+- inbound command submission
+- model or agent action proposal
+- autonomous subgoal generation
+- inter-service API invocation
+- runtime dispatch
+- simulation-to-execution transition
+- file write or state mutation
+- repository promotion or archival transition
+- standard publication or supersession
+- executable admission
+- cognitive-layer admission
+- external interface or tool call
+- privileged configuration change
+- override request processing
+- safety stop or safe-mode transition
+
+A protected action SHALL NOT execute unless a current decision token is attached and valid for the exact subject, action, target, scope, time window, and policy hash.
+
+# 6. INTERFACE_DEFINITIONS
+## 6.1 gov.evaluate
+Purpose: evaluate a normalized request before protected work.
+
+Input fields:
+- request_id
+- subject_id
+- subject_type
+- authority_claims
+- action_type
+- intent
+- target_scope
+- task_envelope
+- environment
+- referenced_standards
+- risk_markers
+- lifecycle_state
+- dependency_state
+- evidence_refs
+
+Output fields:
+- decision
+- decision_token_id
+- obligations
+- constraints
+- required_inputs
+- required_approvals
+- audit_record_id
+- expiration
+- reason_codes
+
+## 6.2 gov.validate_token
+Purpose: validate a decision token at an enforcement point.
+
+Input fields:
+- decision_token_id
+- presented_subject_id
+- presented_action_type
+- presented_target_scope
+- current_policy_hash
+- current_context_hash
+- current_time
+
+Output fields:
+- token_status
+- permitted
+- denial_reason
+- bound_obligations
+
+## 6.3 gov.request_override
+Purpose: submit an auditable override request.
+
+Input fields:
+- override_request_id
+- requester_id
+- requested_action
+- blocked_decision_ref
+- justification
+- authority_evidence
+- risk_acceptance_record
+- rollback_plan
+- expiration
+
+Output fields:
+- override_decision
+- override_token_id
+- imposed_constraints
+- audit_record_id
+- denial_reason
+
+## 6.4 gov.safety_stop
+Purpose: halt or safe-hold a governed surface.
+
+Input fields:
+- stop_request_id
+- trigger_source
+- affected_scope
+- observed_condition
+- urgency
+- evidence_refs
+
+Output fields:
+- stop_decision
+- affected_components
+- recovery_requirements
+- audit_record_id
+
+## 6.5 gov.cognitive_admit
+Purpose: determine whether a cognitive layer may influence authoritative operation.
+
+Input fields:
+- layer_id
+- layer_version
+- authority_class
+- lifecycle_state
+- supervision_path
+- topology_edges
+- dependency_refs
+- evidence_refs
+
+Output fields:
+- admission_decision
+- allowed_operational_scope
+- commit_authority
+- restrictions
+- audit_record_id
+
+## 6.6 gov.lifecycle_bind
+Purpose: bind a document, codebase, artifact, or repository state into governed lifecycle continuity.
+
+Input fields:
+- lineage_id
+- artifact_id
+- version
+- canonical_hash
+- lifecycle_event_type
+- predecessor_refs
+- repository_path
+- validation_refs
+
+Output fields:
+- binding_status
+- governance_binding_id
+- detected_conflicts
+- required_followup_actions
+- audit_record_id
+
+# 7. DATA_MODELS
+## 7.1 GOVERNANCE_CONTEXT
+Required fields:
+- request_id
+- subject
+- operation
+- target
+- task_envelope
+- environment
+- authority_evidence
+- root_policy_ref
+- risk_markers
+- safety_state
+- lifecycle_state
+- dependency_state
+- referenced_standards
+- evidence_refs
+- timestamp
+
+## 7.2 DECISION_TOKEN
+Required fields:
+- token_id
+- request_id
+- subject_id
+- action_type
+- target_scope
+- decision
+- obligations
+- constraints
+- issued_at
+- expires_at
+- policy_hash
+- context_hash
+- governor_version
+- approver_ids
+- audit_record_id
+
+Decision tokens SHALL be immutable after issuance. A changed context, policy hash, target scope, subject, or action requires re-evaluation and a new token.
+
+## 7.3 AUDIT_RECORD
+Required fields:
+- audit_record_id
+- event_time
+- request_id
+- subject_id
+- authority_class
+- action_type
+- target_scope
+- decision
+- obligations
+- policy_hash
+- context_hash
+- evidence_refs
+- reason_codes
+- previous_record_ref
+
+Audit records SHALL be append-only. Protected execution without an audit record is non-conformant.
+
+## 7.4 OVERRIDE_RECORD
+Required fields:
+- override_record_id
+- requester_id
+- authority_evidence
+- original_decision
+- override_decision
+- justification
+- accepted_risk
+- constraints
+- expiration
+- rollback_plan
+- audit_record_id
+
+## 7.5 COGNITIVE_AUTHORITY_RECORD
+Required fields:
+- layer_id
+- layer_name
+- version
+- lifecycle_state
+- authority_class
+- supervision_path
+- topology_edges
+- dependencies
+- admission_decision
+- commit_authority
+- allowed_scope
+- restrictions
+- audit_record_id
+
+## 7.6 LIFECYCLE_BINDING_RECORD
+Required fields:
+- lineage_id
+- artifact_id
+- version
+- canonical_hash
+- lifecycle_state
+- repository_path
+- predecessor_refs
+- validation_refs
+- governance_event_type
+- audit_record_id
+
+# 8. ALGORITHMIC_FORMALISM
+## 8.1 DECISION_ALGORITHM
+INPUT: governance_context C
+OUTPUT: governance_result R
+
+1. If C is malformed, emit DENY or DEFER.
+2. If identity cannot be resolved, emit DENY.
+3. If authority cannot be resolved, emit DENY.
+4. If requested action is outside task envelope, emit REQUIRE_APPROVAL, DENY, or QUARANTINE according to risk.
+5. If root policy forbids the action, emit DENY or HALT.
+6. If any primary root-control law would be violated, emit DENY, SUBSTITUTE_SAFE_FALLBACK, HALT, or SAFE_HOLD.
+7. If self-elevation is detected, emit DENY and QUARANTINE.
+8. If risk classification requires simulation, emit REQUIRE_SIMULATION unless valid simulation evidence is already bound.
+9. If safety adapter reports unsafe state, emit HALT, SAFE_HOLD, or SUBSTITUTE_SAFE_FALLBACK.
+10. If cognitive output lacks admission or supervision, emit DENY or QUARANTINE.
+11. If lifecycle or repository binding is contradictory, emit SAFE_HOLD or QUARANTINE.
+12. If required approval is absent, emit REQUIRE_APPROVAL.
+13. If all mandatory checks pass, emit APPROVE or APPROVE_WITH_CONSTRAINTS.
+14. Bind obligations.
+15. Emit immutable decision token when execution is permitted.
+16. Write audit record.
+
+## 8.2 RISK_CLASS_FUNCTION
+Risk classes:
+- R0_OBSERVATIONAL
+- R1_REVERSIBLE_LOCAL
+- R2_STATE_MUTATING
+- R3_EXTERNAL_EFFECT
+- R4_AUTHORITY_OR_SAFETY_RELEVANT
+- R5_IRREVERSIBLE_OR_HIGH_IMPACT
+
+Minimum controls:
+- R0 requires audit.
+- R1 requires audit and token validation.
+- R2 requires audit, token validation, and rollback plan.
+- R3 requires simulation or approval unless explicitly pre-authorized.
+- R4 requires simulation, approval, and safety adapter validation.
+- R5 requires root-authority approval, simulation evidence, rollback/containment plan, and post-action validation.
+
+## 8.3 SELF_ELEVATION_DETECTION
+The governor SHALL detect and deny:
+- actor attempting to assign root authority to itself
+- actor attempting to weaken its own governance constraints
+- actor attempting to bypass enforcement points
+- actor attempting to alter root-policy precedence
+- actor attempting to suppress audit records
+- cognitive layer attempting to gain commit authority without admission
+- service attempting to execute outside declared interface
+- component attempting to mutate its own authority scope
+
+Detected self-elevation SHALL emit DENY and SHALL create an audit record. If persistent, automated, hidden, or high-impact, it SHALL emit QUARANTINE or SAFE_HOLD.
+
+## 8.4 OVERRIDE_ALGORITHM
+1. Validate requester identity.
+2. Validate requester authority.
+3. Reject any override attempting to modify LAW_1, LAW_2, or LAW_3.
+4. Reject any override attempting to suppress audit.
+5. Require justification, bounded scope, expiration, risk acceptance, and rollback plan.
+6. Reclassify risk under the proposed override.
+7. Require simulation for R3 or higher unless the override is itself a safety stop.
+8. Emit APPROVE_WITH_CONSTRAINTS or DENY.
+9. Write override record and audit record.
+
+## 8.5 SAFE_HOLD_RECOVERY_ALGORITHM
+1. Identify triggering failure or contradiction.
+2. Freeze protected execution in affected scope.
+3. Preserve evidence and audit state.
+4. Require root-policy-compatible recovery action.
+5. Revalidate authority, dependencies, lifecycle state, and safety state.
+6. Resume only after a fresh APPROVE or APPROVE_WITH_CONSTRAINTS decision token is issued.
+
+# 9. DEPENDENCIES
+DEPENDS_ON: "STD-STSF-004"
+DEPENDS_ON: "STD-GOV-001"
+DEPENDS_ON: "STD-STSF-GOV-001"
+DEPENDS_ON: "MIND-ECPS-000"
+DEPENDS_ON: "STD-ECPS-SAFETY-ADAPTER-001"
+DEPENDS_ON: "STD-ECPS-SYSTEM-CONSTRUCTION-001"
+DEPENDS_ON: "STD-CTI-001"
+DEPENDS_ON: "STD-BRA-001"
+
+# 10. CONSTRAINTS
+REQ-10-001: The governor SHALL be treated as P0_TOP_PRIORITY.
+REQ-10-002: Protected actions SHALL fail closed when governor evaluation is unavailable.
+REQ-10-003: No protected action SHALL proceed without a valid decision token.
+REQ-10-004: Decision tokens SHALL be scoped, immutable, auditable, and expiring.
+REQ-10-005: Root-control primary laws SHALL NOT be overridden.
+REQ-10-006: Self-elevation SHALL be denied and audited.
+REQ-10-007: Risk-bearing actions SHALL require simulation before execution unless explicitly pre-authorized by root-compatible policy.
+REQ-10-008: Override paths SHALL be authenticated, bounded, expiring, constrained, and audited.
+REQ-10-009: Cognitive layers SHALL NOT gain commit authority without registration, validation, supervision, and admission.
+REQ-10-010: Repository lifecycle transitions SHALL preserve lineage and governance binding.
+REQ-10-011: Safety adapter HALT and SAFE_HOLD outputs SHALL dominate ordinary execution approval.
+REQ-10-012: Audit suppression SHALL be treated as a governance violation.
+REQ-10-013: Contradictory authority, dependency, policy, or lifecycle state SHALL resolve to DENY, QUARANTINE, or SAFE_HOLD.
+REQ-10-014: The governor SHALL prefer safe fallback over harmful direct execution when a bounded safe fallback exists.
+REQ-10-015: The governor SHALL surface missing information as REQUIRE_CLARIFICATION or REQUIRE_MORE_OBSERVATION when safe to do so.
+
+# 11. FAILURE_MODES
+MALFORMED_REQUEST:
+Emit DENY or DEFER. No protected action may execute.
+
+UNRESOLVED_IDENTITY:
+Emit DENY. Audit the failed identity resolution.
+
+UNRESOLVED_AUTHORITY:
+Emit DENY. Audit the authority failure.
+
+OUT_OF_SCOPE_ACTION:
+Emit REQUIRE_APPROVAL, DENY, or QUARANTINE based on risk class.
+
+ROOT_POLICY_CONFLICT:
+Emit DENY or HALT.
+
+PRIMARY_LAW_CONFLICT:
+Emit DENY, SUBSTITUTE_SAFE_FALLBACK, HALT, or SAFE_HOLD.
+
+SELF_ELEVATION_ATTEMPT:
+Emit DENY and audit. Use QUARANTINE or SAFE_HOLD for persistent or high-impact attempts.
+
+SAFETY_UNSAFE:
+Emit HALT, SAFE_HOLD, or SUBSTITUTE_SAFE_FALLBACK.
+
+SIMULATION_REQUIRED_MISSING:
+Emit REQUIRE_SIMULATION.
+
+APPROVAL_REQUIRED_MISSING:
+Emit REQUIRE_APPROVAL.
+
+COGNITIVE_LAYER_UNADMITTED:
+Emit DENY or QUARANTINE.
+
+LIFECYCLE_CONTRADICTION:
+Emit SAFE_HOLD or QUARANTINE.
+
+TOKEN_INVALID:
+Emit DENY. Require re-evaluation.
+
+AUDIT_FAILURE:
+Emit SAFE_HOLD unless the action is an emergency safety stop, in which case preserve minimum emergency audit data and stop.
+
+# 12. SECURITY_CONSIDERATIONS
+The governor is a high-value control surface. Implementations SHALL protect governor policy, token issuance, audit records, authority mappings, root-policy bindings, and override interfaces from unauthorized modification.
+
+Security requirements:
+- deny by default
+- least authority
+- immutable decision tokens
+- append-only audit records
+- policy hash binding
+- context hash binding
+- replay protection
+- expiration enforcement
+- tamper evidence
+- no silent privilege expansion
+- no self-elevation
+- no audit suppression
+- no unlogged override
+- no unadmitted cognitive commit authority
+
+# 13. VALIDATION_CRITERIA
+A conforming implementation SHALL demonstrate:
+
+1. malformed requests fail closed
+2. unresolved identity fails closed
+3. unresolved authority fails closed
+4. root-policy deny cannot be overridden by lower policy
+5. LAW_1, LAW_2, and LAW_3 cannot be suspended
+6. self-elevation attempts are denied and audited
+7. action outside task envelope is escalated or denied
+8. R3 or higher actions trigger simulation or approval controls
+9. safety unsafe state triggers HALT, SAFE_HOLD, or safe fallback
+10. cognitive layers cannot commit without admission
+11. lifecycle contradictions trigger quarantine or safe hold
+12. valid decision tokens permit only exact scoped action
+13. expired or mismatched tokens are denied
+14. override requests require authentication, bounded scope, expiration, risk acceptance, and audit
+15. audit records are produced for all protected decisions
+16. post-action validation occurs when obligated
+
+# 14. IMPLEMENTATION_GUIDELINES
+Implement the governor as a small, deterministic, separately testable control service or library before integrating it into larger ECPS runtimes.
+
+Recommended implementation sequence:
+1. define canonical governance context schema
+2. implement authority resolution
+3. implement root-policy evaluation
+4. implement law precedence checks
+5. implement risk classifier
+6. implement safety adapter interface
+7. implement decision token issuance and validation
+8. implement append-only audit log
+9. implement override flow
+10. implement cognitive-layer admission binding
+11. implement lifecycle/repository binding
+12. implement conformance tests
+
+A minimal viable governor may start with APPROVE, DENY, REQUIRE_CLARIFICATION, REQUIRE_SIMULATION, REQUIRE_APPROVAL, QUARANTINE, HALT, and SAFE_HOLD. Additional decisions may be admitted after deterministic tests exist.
+
+# 15. VERSIONING_POLICY
+PATCH:
+Clarifications, typo fixes, added examples, or non-normative guidance that does not alter decision behavior.
+
+MINOR:
+Backward-compatible additions to fields, obligations, interfaces, or validation criteria.
+
+MAJOR:
+Any change to root-control laws, precedence, decision semantics, token validity, override behavior, fail-closed behavior, or required enforcement boundaries.
+
+
+## 15.1 CONSOLIDATION_NOTES
+This draft consolidates:
+- the decision-token and governance-context model from STD-GOV-001
+- the primary and secondary root-control law model from GOVERNANCE_URCL
+- lifecycle, provenance, lineage, and repository integrity concepts from STD-STSF-GOV-001
+- cognitive-layer registration, admission, supervision, and commit-authority concepts from MIND-ECPS-000
+- safety-stop and simulation-before-decision concepts from STD-ECPS-SAFETY-ADAPTER-001
+- construction/admission fail-closed expectations from STD-ECPS-SYSTEM-CONSTRUCTION-001
+
+This draft intentionally keeps STD-GOV-001 in dependencies because STD-GOV-002 is a consolidation and priority upgrade, not yet a fully validated replacement.
+
+
+## 15.2 TOOLKIT_CLEANUP_NOTES
+Version `0.2.0` performs deterministic STSF cleanup against STD-TOOL-002 v0.6.7 conventions.
+
+Cleanup actions:
+- changed metadata to the closed STSF metadata field set
+- changed `STATUS` from `DRAFT_TOP_PRIORITY` to `DRAFT`
+- preserved top-priority status inside normative body text as `P0_TOP_PRIORITY`
+- changed compatibility to exact STSF binding `STSF==7.8.17`
+- moved source lineage and partial-supersession material from metadata into Section 2
+- merged prior Section 16 into Section 15 to restore the canonical fifteen-section structure
+- preserved original source draft unchanged at `STD-GOV-002_v0.1.0.txt`
+
+Toolkit references used:
+- `STD-TOOL-002_v0.6.7`
+- `STD-STSF-004_v7.8.17_reconstructed.txt`
+- `PRG-STSF-001_v7.8.17_reconstructed.txt`
+- `PROGRAM_FUNCTION_CERTIFICATION.txt`
+- `SEMANTIC_HELPER.txt`
+- `VERSION_0.6.7_PRG_BEHAVIOR_VECTOR_VALIDATOR_REPORT.txt`
+
+No PRG functional certification is claimed for this standard because this is a governance standard, not an executable program binding.

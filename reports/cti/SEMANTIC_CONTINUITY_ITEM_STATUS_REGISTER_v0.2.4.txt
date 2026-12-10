@@ -1,0 +1,114 @@
+# SEMANTIC CONTINUITY ITEM STATUS REGISTER v0.2.4
+
+Package: STD-SUPERMATH-001 v0.2.4
+
+CTI boundary: This register tracks artifact/scaffold/open status only. It does not certify mathematical truth, proof validity, production readiness, or external theorem acceptance.
+
+## SEMCONT-ITEM-001 — Generate STD-MATH-SEMANTIC-CONTINUITY-001 artifact
+Status: COMPLETE_APPLIED
+Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+Certification boundary: Draft standard exists; not theorem/proof certified.
+Next action required: False
+
+## SEMCONT-ITEM-002 — Increment Supermath package after semantic-continuity decisions
+Status: COMPLETE_APPLIED
+Evidence: CHANGELOG_v0.2.3.txt
+Certification boundary: Package incremented to v0.2.3 for semantic-continuity artifact; v0.2.4 adds status register.
+Next action required: False
+
+## SEMCONT-ITEM-003 — Write semantic-governance state machine into standard
+Status: COMPLETE_APPLIED
+Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+Certification boundary: State machine is present as draft governance semantics; runtime enforcement is separate.
+Next action required: False
+
+## SEMCONT-ITEM-004 — Create invariant-anchor data model schema fields and serialization
+Status: PARTIAL_APPLIED_SCHEMA_ONLY
+Evidence: schemas/continuity/InvariantAnchorRecord.schema.json
+Certification boundary: Schema exists; field validation is minimal and not certification-grade.
+Next action required: True
+
+## SEMCONT-ITEM-005 — Formalize fracture/reconstruction algorithms
+Status: COMPLETE_DRAFT_TEXT
+Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+Certification boundary: Algorithms included as draft normative text; deeper runtime vectors pending.
+Next action required: False
+
+## SEMCONT-ITEM-006 — Complete recursive reinterpretation pressure model
+Status: PARTIAL_DRAFT_MODEL
+Evidence: spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt
+Certification boundary: Model basis exists; reinforcement failure condition remains open.
+Next action required: True
+
+## SEMCONT-ITEM-007 — Select reinforcement failure condition
+Status: OPEN_DECISION_REQUIRED
+Evidence: validation/cti/MATH_SEMANTIC_CONTINUITY_DECISION_LOG_v0.1.0.json
+Certification boundary: Decision pending; do not assume final wording.
+Next action required: True
+
+## SEMCONT-ITEM-008 — Define semantic continuity audit/event records
+Status: OPEN_NOT_CREATED
+Evidence: NONE
+Certification boundary: No dedicated event/audit schema yet.
+Next action required: True
+
+## SEMCONT-ITEM-009 — Create semantic continuity schemas
+Status: PARTIAL_APPLIED
+Evidence: schemas/continuity/InvariantAnchorRecord.schema.json
+Certification boundary: InvariantAnchorRecord exists; event/audit and state-transition schemas remain open.
+Next action required: True
+
+## SEMCONT-ITEM-010 — Create semantic continuity runtime validator
+Status: PARTIAL_APPLIED_STUB
+Evidence: prg/continuity/semantic_continuity_validator_v0.1.0.py
+Certification boundary: Validator exists and self-tests, but coverage is not certification-grade.
+Next action required: True
+
+## SEMCONT-ITEM-011 — Create semantic continuity behavior-vector fixtures
+Status: OPEN_NOT_CREATED
+Evidence: NONE
+Certification boundary: No dedicated behavior vectors for continuity validator yet.
+Next action required: True
+
+## SEMCONT-ITEM-012 — Update CI to validate semantic-continuity artifacts
+Status: PARTIAL_APPLIED
+Evidence: reports/ci/SUPERMATH_CI_REPORT_v0.2.3.json
+Certification boundary: CI checks existence/self-test; schema semantics and behavior vectors still pending.
+Next action required: True
+
+## SEMCONT-ITEM-013 — Create STD-MATHLANG-001
+Status: COMPLETE_APPLIED
+Evidence: spec/language/STD-MATHLANG-001_v0.1.0.txt
+Certification boundary: Draft exists; further HLANG binding can still improve it.
+Next action required: False
+
+## SEMCONT-ITEM-014 — Make AI hooks use semantic continuity envelopes
+Status: OPEN_NOT_INTEGRATED
+Evidence: schemas/ai/AIHookRequest.schema.json
+Certification boundary: AI hook contract exists, but semantic continuity envelope binding is not wired.
+Next action required: True
+
+## SEMCONT-ITEM-015 — Expose semantic continuity inspection in CLI/GUI
+Status: OPEN_NOT_INTEGRATED
+Evidence: prg/cli/supermath_cli_v0.1.0.py
+Certification boundary: CLI/GUI scaffolds exist but lack dedicated inspection workflows.
+Next action required: True
+
+## SEMCONT-ITEM-016 — Bind Prime Boundary to semantic continuity
+Status: OPEN_NOT_INTEGRATED
+Evidence: spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt
+Certification boundary: Prime Boundary exists; semantic continuity binding not yet encoded.
+Next action required: True
+
+## SEMCONT-ITEM-017 — Integrate Math Gov protected actions with semantic continuity
+Status: OPEN_NOT_INTEGRATED
+Evidence: spec/governance/STD-MATH-GOV-001_v0.1.0.txt
+Certification boundary: Math Gov exists; semantic-continuity protected-action mapping remains open.
+Next action required: True
+
+## SEMCONT-ITEM-018 — Update package manifest/dependency graph links for semantic-continuity standard
+Status: PARTIAL_APPLIED
+Evidence: indexes/ARTIFACT_INDEX_v0.2.3.json
+Certification boundary: Indexes were updated in v0.2.3; v0.2.4 adds explicit status register and manifest.
+Next action required: True
+

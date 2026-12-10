@@ -1,0 +1,9 @@
+# CHANGELOG_v0.2.6
+
+- Expanded schemas/continuity/InvariantAnchorRecord.schema.json.
+- Added canonical invariant-anchor JSON example.
+- Added invariant-anchor validation notes.
+- Updated semantic-continuity item status register.
+- Regenerated schema/artifact indexes and manifest.
+
+Certification boundary: record-shape and semantic-continuity guardrail artifacts only; no theorem/proof certification claimed.

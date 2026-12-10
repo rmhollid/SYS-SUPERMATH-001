@@ -1,0 +1,465 @@
+{
+  "artifact_count": 92,
+  "artifacts": [
+    {
+      "path": "CHANGELOG_v0.1.7.txt",
+      "sha256": "217b23b9147299e0a695241bde1582d3cfa6b3c476477920e88c0506d7085ce0",
+      "size_bytes": 786
+    },
+    {
+      "path": "CHANGELOG_v0.1.8.txt",
+      "sha256": "3f704e08acd661157d9e49e5e891a3e15afd58a4212668a1c344e7d4202cb648",
+      "size_bytes": 845
+    },
+    {
+      "path": "CHANGELOG_v0.1.9.txt",
+      "sha256": "542bda6ab2ee901a0a0420073df77a573cbf8b5c9d07dd0cb592441f200bf5c0",
+      "size_bytes": 565
+    },
+    {
+      "path": "CHANGELOG_v0.2.0.txt",
+      "sha256": "c62a8c2e7e7fee931fe4c638a95f55b1d7da2260a6cc9198d43299edd4075e7b",
+      "size_bytes": 555
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.1.txt",
+      "sha256": "0ce843d47943f4fe38aae1b6c864d2c6a0e8ba51366743a5d886950c4f50c1e9",
+      "size_bytes": 948
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.2.txt",
+      "sha256": "c193e02a0cf2b85790278559b420fd33dd835896421d569d25cc19e4fe297ac7",
+      "size_bytes": 744
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.3.txt",
+      "sha256": "19edcdf26233ee77e48a5ee58ec345d352b6a2cfbcb4b6c93368cd14bd763224",
+      "size_bytes": 350
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.4.txt",
+      "sha256": "aa5c41d3b566afd9d18342d44115441b924af5b0c66f723f8dcbcfb1182950c8",
+      "size_bytes": 485
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.5.txt",
+      "sha256": "b0db425566dd4f1feae0ca63bc59d3f8f8605394a6776278cf3d77be7fcf5912",
+      "size_bytes": 539
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.6.txt",
+      "sha256": "9598ab6829a7f25de63f7f631f38dc6a876690f3d5dadac49e7f408f47151be9",
+      "size_bytes": 571
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.8.txt",
+      "sha256": "a5e37d5d920650bea8459427a17de0a019984d5df3bd86b0b17a980ed4bcdfe6",
+      "size_bytes": 389
+    },
+    {
+      "path": "SCAFFOLD_MAP_v0.1.9.txt",
+      "sha256": "8eefc7daff02748cae2ef74b5879704284e51999c4093b7ffe801601ec53f1d2",
+      "size_bytes": 525
+    },
+    {
+      "path": "fixtures/batch/sample_batch_job_v0.1.0.json",
+      "sha256": "7cec951b7c51549c1b2db46909e8a05cf3172a2aafaa1a110ed8776d841f0e2c",
+      "size_bytes": 327
+    },
+    {
+      "path": "fixtures/governance/protected_actions/behavior_vectors_v0.1.0.json",
+      "sha256": "0180f24d2913a07ad2fd55b5fb29f658e8116e519b97fae183c37619ed74f32b",
+      "size_bytes": 4308
+    },
+    {
+      "path": "indexes/ARTIFACT_INDEX_v0.2.0.json",
+      "sha256": "193a8b65042e00138f97bec22f89fd0e4ad9d59814374893dc9fbccd3167e4e5",
+      "size_bytes": 14907
+    },
+    {
+      "path": "indexes/BEHAVIOR_VECTOR_INDEX_v0.2.0.json",
+      "sha256": "87fdeacb973fbbdb56e507dba65718a431e6a75dfce43d0f6545a1181c947300",
+      "size_bytes": 237
+    },
+    {
+      "path": "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+      "sha256": "2923196429a412fe89b8390f0698681aec67b2278e68e56057bf7f28975e7728",
+      "size_bytes": 1269
+    },
+    {
+      "path": "indexes/REPORT_INDEX_v0.2.0.json",
+      "sha256": "067e4686279def34b3693588d026f186f933e280be2d6438a2901c4aa5fef939",
+      "size_bytes": 1891
+    },
+    {
+      "path": "indexes/RUNTIME_ENTRYPOINT_MAP_v0.2.0.json",
+      "sha256": "e834978c26ae78f992edb243b49f78f5de17f24e74e2954d4cb966fe99b74df7",
+      "size_bytes": 643
+    },
+    {
+      "path": "indexes/SCHEMA_INDEX_v0.2.0.json",
+      "sha256": "2c72d0bc05f94055607a082f789fbad1a5f0d2e1777ff2ef493d549362f0a651",
+      "size_bytes": 2090
+    },
+    {
+      "path": "indexes/VALIDATION_INDEX_v0.2.0.json",
+      "sha256": "a74b770e832f23cf21e7f085087453c89fa0844dbf47737317fd227623c54883",
+      "size_bytes": 985
+    },
+    {
+      "path": "indexes/VERSION_GRAPH_v0.2.0.json",
+      "sha256": "4670c642fd1b5034df3fd91431dd929515aeccbdf97da058ef625205416ca1f6",
+      "size_bytes": 188
+    },
+    {
+      "path": "manifest/MANIFEST.json",
+      "sha256": "c94c5711f42e81246a92c63f945950887274757f25c4c35f3ba11aaa06070707",
+      "size_bytes": 17065
+    },
+    {
+      "path": "prg/batch/supermath_batch_runner_stub_v0.1.0.py",
+      "sha256": "5b0dfadd142fdbe6dcd45be9401aba80e560ba1fef0aadb2fed1887fcfd0fd87",
+      "size_bytes": 1808
+    },
+    {
+      "path": "prg/ci/supermath_ci_runner_v0.1.0.py",
+      "sha256": "dedbca4af412cdaaa2fc736bc5aa32bacdc12a37e8f2d9f014cbc701dffd2c79",
+      "size_bytes": 6483
+    },
+    {
+      "path": "prg/ci/supermath_ci_runner_v0.2.0.py",
+      "sha256": "63c1593ade22c8a85c8534b739155b2c3421b6e5b3ab7b205fa0b6c2245934ff",
+      "size_bytes": 5243
+    },
+    {
+      "path": "prg/cli/supermath_cli_v0.1.0.py",
+      "sha256": "1ad57574bc88a05386edd5779bb2e83646bf7be1d07de0d74befda956fd57674",
+      "size_bytes": 2568
+    },
+    {
+      "path": "prg/continuity/semantic_continuity_validator_v0.1.0.py",
+      "sha256": "445b8897193548a31266974ff6fd3c157678f472f54a0896f3e03ce2e31a0d7d",
+      "size_bytes": 1130
+    },
+    {
+      "path": "prg/core/README_core_v0.1.1.txt",
+      "sha256": "29f4ecba6385eb846454bcdbb3e62ed3d2b9424acbd4b33dbd2d335e953237f7",
+      "size_bytes": 187
+    },
+    {
+      "path": "prg/engines/bitcoin_chain_scaffold/README_bitcoin_chain_scaffold_v0.1.1.txt",
+      "sha256": "b1b651f9f0ea050e44bf9ca4101505b88952e215fe527548e1f59b244f95e6e0",
+      "size_bytes": 205
+    },
+    {
+      "path": "prg/engines/bra_traversal/README_bra_traversal_v0.1.1.txt",
+      "sha256": "9a372f5b82a1143f5e640f5233bd4f46c9340357b9f2d50a100cec4fa7586e77",
+      "size_bytes": 196
+    },
+    {
+      "path": "prg/engines/cpog_construction/README_cpog_construction_v0.1.1.txt",
+      "sha256": "8d49d6e803d68aa7c76f797f12c0523a674632ad9fb1a2e591ca6ed7e0b7b84d",
+      "size_bytes": 200
+    },
+    {
+      "path": "prg/engines/prime_boundary/README_prime_boundary_v0.1.1.txt",
+      "sha256": "080fc902f944fbda631b9eed9621b0ef6dda2d2546071f2da58c442201722d24",
+      "size_bytes": 197
+    },
+    {
+      "path": "prg/engines/prime_decode/README_prime_decode_v0.1.1.txt",
+      "sha256": "3926d4b94da8ab84c5fd83fa93f8da9635c6020884f32e16a7b8ea5eb4c0e4ea",
+      "size_bytes": 195
+    },
+    {
+      "path": "prg/engines/staircase/README_staircase_v0.1.1.txt",
+      "sha256": "51d8b9d716433a12c4da1981999e1ca38a4e97982f5e549ddf301522891300bd",
+      "size_bytes": 192
+    },
+    {
+      "path": "prg/governance/__pycache__/math_gov_protected_action_validator_v0.1.0.cpython-313.pyc",
+      "sha256": "4bd7cd26ef50e55a92f305b02654563582731ad74b847be6cbb13928ab9e929b",
+      "size_bytes": 10859
+    },
+    {
+      "path": "prg/governance/ai_batch_governance_validator_v0.1.0.py",
+      "sha256": "28f8945b026a303c55fd4b1ae745772a7e8e7b4ea7fa1fb234ca096660dac9d2",
+      "size_bytes": 7775
+    },
+    {
+      "path": "prg/governance/math_gov_protected_action_validator_v0.1.0.py",
+      "sha256": "3f2c9176462355706eb97aa42fca635a50ef57a9a6bd54f8604b5b7c1bee22e8",
+      "size_bytes": 9539
+    },
+    {
+      "path": "prg/gui/supermath_gui_stub_v0.1.0.py",
+      "sha256": "1ccff898780f4b37b7022308c05e01fd5fee60a35a4231f09446250385aca185",
+      "size_bytes": 825
+    },
+    {
+      "path": "prg/hooks/supermath_ai_hook_contract_v0.1.0.py",
+      "sha256": "c10c641f7e48e923345ae6daac1fa0554813f550290df5d836b6a4bcb9a13863",
+      "size_bytes": 1069
+    },
+    {
+      "path": "prg/language/mathlang_qualifier_v0.1.0.py",
+      "sha256": "54fde4a0e51f8ea1ed6f9aca84021731ecf7bba602d43060ee8bdeefe21da811",
+      "size_bytes": 874
+    },
+    {
+      "path": "prg/reporting/README_reporting_v0.1.1.txt",
+      "sha256": "5ea66d23e0601cfbfe2b826a23a4cf06e0fdee09d393fa63a1ca43fa12759cbc",
+      "size_bytes": 192
+    },
+    {
+      "path": "prg/root/prime_boundary_core_v0.1.0.py",
+      "sha256": "e69bce2c320f34cd1beb8e57c08a4ff8b5147e8c283f8bef7d6bc9eab19a5757",
+      "size_bytes": 1306
+    },
+    {
+      "path": "prg/supermath_runtime_stub_v0.1.0.py",
+      "sha256": "cbe3d653dc523ce8513e355b91d33cae681aa3784c7f9d93123bb965b4c5a4eb",
+      "size_bytes": 1010
+    },
+    {
+      "path": "prg/validation/README_validation_v0.1.1.txt",
+      "sha256": "ca10fd4eb84c90df459da359f23a5fd70e6032d33d63c3d151fcbc4a5c74a4fa",
+      "size_bytes": 193
+    },
+    {
+      "path": "reports/CTI_INSPECTION_STUB_v0.1.0.txt",
+      "sha256": "f378fd1c6da1ed67937e70ad34b94be0d8d385d2a4acd33ac6b671e172033ba9",
+      "size_bytes": 319
+    },
+    {
+      "path": "reports/ci/SUPERMATH_CI_REPORT_v0.1.0.json",
+      "sha256": "20332d85b679826e1c3fee8d54b56e8d03f251840d4bdc4abaa83f32ed1b950a",
+      "size_bytes": 5576
+    },
+    {
+      "path": "reports/ci/SUPERMATH_CI_REPORT_v0.1.9.json",
+      "sha256": "517ab99133791b44574e360ceea401fe44d6c0ea8cf5d3c2a94992424176ce8c",
+      "size_bytes": 5576
+    },
+    {
+      "path": "reports/ci/SUPERMATH_CI_REPORT_v0.2.0.json",
+      "sha256": "10b498ea05f693d11dbd686de314e968fb5bc98e15465ca9ce1c6f045bd84b03",
+      "size_bytes": 7981
+    },
+    {
+      "path": "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+      "sha256": "dd636b1c754f5ea34bb958c6c840fe88332dc3d4b90cefd5e4d546fda4c355ab",
+      "size_bytes": 91895
+    },
+    {
+      "path": "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.txt",
+      "sha256": "dd98d69e51bf082242f9840efcc3043689f203a699f8f7d1b8da30b5f49b5427",
+      "size_bytes": 57515
+    },
+    {
+      "path": "reports/governance/AI_BATCH_GOVERNANCE_VALIDATOR_SELF_TEST_v0.1.0.json",
+      "sha256": "9687c45c938b7a2d383f39d430e8474199c4121c45bf3fd4bb48eae75c598b52",
+      "size_bytes": 496
+    },
+    {
+      "path": "reports/governance/MATH_GOV_BEHAVIOR_VECTOR_REPORT_v0.1.0.json",
+      "sha256": "60efb144bc3616b2d883147c26f8f5f4086c5a873e7b4253dfe1b708d2000340",
+      "size_bytes": 3900
+    },
+    {
+      "path": "reports/ops/AI_HOOK_REPORT_v0.1.0.json",
+      "sha256": "3fedb65d43dae1d0e05885bf50f1b0cea0d461aa0d1fe0625e6ca3a441736878",
+      "size_bytes": 392
+    },
+    {
+      "path": "reports/ops/BATCH_DRY_RUN_REPORT_v0.1.0.json",
+      "sha256": "0d01d54903189a3a98a527d37705f1f0312d0c25e9b8966e0e97fd984e571cc5",
+      "size_bytes": 337
+    },
+    {
+      "path": "reports/ops/CLI_VALIDATE_REPORT_v0.1.0.json",
+      "sha256": "d814399c2ceca8b59e5aed6f71ec5ae79dd07123c0116eb2db4e186b67877726",
+      "size_bytes": 515
+    },
+    {
+      "path": "schemas/PrimeBoundaryRecord.schema.json",
+      "sha256": "45fe89dfd918d2027b0024fe2bf6ab5b2febeeb246ee26768a83737612eee87f",
+      "size_bytes": 3003
+    },
+    {
+      "path": "schemas/StaircaseProfileRecord.schema.json",
+      "sha256": "cc757b121ebe1e8378e1c93e1e6cefa8c63bef3f7fdce6e07177a5be8406fa11",
+      "size_bytes": 444
+    },
+    {
+      "path": "schemas/batch/BatchJobGovernance.schema.json",
+      "sha256": "5f6fd6632115b74e258284e14911aaad6cbd659ae2fe9a4b335bed1caeab2aaf",
+      "size_bytes": 1416
+    },
+    {
+      "path": "schemas/continuity/SemanticContinuityTrace.schema.json",
+      "sha256": "a906334bf9aa848ef64bdbed835fbe9152d744e55fc71891f11617a8ca9c4754",
+      "size_bytes": 986
+    },
+    {
+      "path": "schemas/cti/CTIIssueSolutionRecord.schema.json",
+      "sha256": "aa4388d9a8e29d286711900df3afb21ac669c8548553d9aca770fe331e0e2929",
+      "size_bytes": 783
+    },
+    {
+      "path": "schemas/governance/ProtectedMathematicalAction.schema.json",
+      "sha256": "8e16e46f4c56bfa80fe0783a15c7adc99824f580556bff6d08e13a2db3fdee43",
+      "size_bytes": 3789
+    },
+    {
+      "path": "schemas/hooks/AIHookRequest.schema.json",
+      "sha256": "9e149b9b3d50021f6a180af49004d36d328c9a9e04eca96d7a0337fe5f02f9b2",
+      "size_bytes": 1155
+    },
+    {
+      "path": "schemas/interfaces/SupermathBatchJob.schema.json",
+      "sha256": "33a96d61f7d0d93e432774b4969169d2329c566e8aa0941f7c20e0bb59e6070b",
+      "size_bytes": 518
+    },
+    {
+      "path": "schemas/interfaces/SupermathOperationalSurface.schema.json",
+      "sha256": "3cff6db2c334bd605f3d0e044303c51fcd859aa862489a6e0b611ed7db39add2",
+      "size_bytes": 599
+    },
+    {
+      "path": "schemas/language/MathSemanticEnvelope.schema.json",
+      "sha256": "9abab97dd28b236addc118d61f7a763148d60cb803acc680df5a90ba38d69e2c",
+      "size_bytes": 1049
+    },
+    {
+      "path": "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+      "sha256": "0aa1ec3100c1ef26ee88991cb9239245e268e1c1e30efc843b890abf7651242b",
+      "size_bytes": 1157
+    },
+    {
+      "path": "sources/REFERENCE_INVENTORY_v0.1.0.txt",
+      "sha256": "64a2e570162a2621bbe328d7cbe5dae7c75e29395ba5f0ddcb3f5bef08fcc0fe",
+      "size_bytes": 312
+    },
+    {
+      "path": "sources/reference_copies/STD-BOUNDARY-001_v0.1.2.txt",
+      "sha256": "cf51a21a3e00916ccab857344eea0e3730ba3a80a119cb1f8073dddbd848a073",
+      "size_bytes": 11947
+    },
+    {
+      "path": "sources/reference_copies/STD-BRA-001_v2.9.0_updated.txt",
+      "sha256": "5a2e0c61410228cd510afed593b4a63c2eb5eaa1afe06d32c0b55840e270d255",
+      "size_bytes": 10376
+    },
+    {
+      "path": "sources/reference_copies/STD-CPOG-001_v0.1.8.txt",
+      "sha256": "daa2f7497fa4525fbde0972f2659543cb858cdb1790e955ea60328d466abc9cd",
+      "size_bytes": 49322
+    },
+    {
+      "path": "sources/reference_copies/STD-CTI-002_v0.1.6.txt",
+      "sha256": "6005aa91c23e8f3eeaa3da5be01532442fe1e96b0c30d9205850b0ccc467f229",
+      "size_bytes": 45939
+    },
+    {
+      "path": "sources/reference_copies/STD-DECODE-001_v0.9.0.txt",
+      "sha256": "e8926e0ab9fe28483feeb48cdcef084a4c1de5d04ab4544248d1f622259a1b24",
+      "size_bytes": 23446
+    },
+    {
+      "path": "sources/reference_copies/STD-GOV-002_v0.2.0.txt",
+      "sha256": "4476dfae35d290aa7c8c5291e0ea2a616547986c31cc1dfb24dcacd5801588a8",
+      "size_bytes": 26541
+    },
+    {
+      "path": "sources/reference_copies/STD-PRIME-DECODE-ENGINE-001_v0.1.0.txt",
+      "sha256": "56f5c1bd31eca652e62529991c002b73c86eaa02286850f1312f7d86084776c4",
+      "size_bytes": 14121
+    },
+    {
+      "path": "sources/reference_copies/STD-SPSA-001_SIGNAL_PROCESSING_AND_SENSITIVITY_ANALYSIS_FOUNDATION_v0.3.0.txt",
+      "sha256": "f29210d6d1c74ac5cfc8074685a8cad72c54fc295aa22c670d3ba52917cacd5f",
+      "size_bytes": 27352
+    },
+    {
+      "path": "sources/reference_copies/STD-STSF-004_v7.8.17_reconstructed.txt",
+      "sha256": "bdfd7f1e8fe87950cf2f84d8cd260bf8e747982ab5ae401a8ecf00f260471c4f",
+      "size_bytes": 95148
+    },
+    {
+      "path": "sources/reference_copies/stsf_prime_decode_engine_v0.1.0.py",
+      "sha256": "477b970f049d7e5773455b83aeb4c762c5be093e3ea0578369ae079cfc71f8b3",
+      "size_bytes": 13721
+    },
+    {
+      "path": "sources/reference_copies/validator_runtime_binding_v0.1.0.py",
+      "sha256": "aa13fe87979b18f653075ec5092a1d6609267e87fbc3c7d65153def1c3ce534d",
+      "size_bytes": 1919
+    },
+    {
+      "path": "spec/STD-SUPERMATH-001_v0.1.6.txt",
+      "sha256": "c81206a8e6201e9ed55253292b62f48faf8b32f48b65b254a757ce97ab6233bf",
+      "size_bytes": 8296
+    },
+    {
+      "path": "spec/STD-SUPERMATH-001_v0.2.0.txt",
+      "sha256": "d66fc9e2bfb0223bda5648eb694ad1ab80682f813ccffe7086a8e233850ec8bc",
+      "size_bytes": 2338
+    },
+    {
+      "path": "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+      "sha256": "ce1678e6c408e7a7975cc6ed0f210a463d415c237d24acad2a8c5c870e176f75",
+      "size_bytes": 3623
+    },
+    {
+      "path": "spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.0.txt",
+      "sha256": "6237c3966fc22c9744ca1ff9848e512b2d983a0051fa2087fc101c423657b4ff",
+      "size_bytes": 2479
+    },
+    {
+      "path": "spec/governance/STD-MATH-GOV-001_v0.1.0_stub.txt",
+      "sha256": "68204e7a5d5f8e277106c6828137171523f88e091115c1c18d9b81a5329c5681",
+      "size_bytes": 20892
+    },
+    {
+      "path": "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+      "sha256": "6f34db19eb9613d7e0305f0ab65b1301b5e400c9b93acf109bb448639a0030ce",
+      "size_bytes": 3416
+    },
+    {
+      "path": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+      "sha256": "ad27e999bf5cab127947c89ef56e602027b77201b7dbe0d2d7e27ae8ed759e85",
+      "size_bytes": 6982
+    },
+    {
+      "path": "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0_stub.txt",
+      "sha256": "bdf22fe41c12f0349576b90206d3d7522dcb7ca4af9c7a1f70fce91dd8b864b6",
+      "size_bytes": 761
+    },
+    {
+      "path": "validation/VALIDATION_PLAN_v0.1.0.txt",
+      "sha256": "cfa76911f58eb9b8984a7e7cc28cbdcca932804dd7ad935943e6dc2b7f5b2a98",
+      "size_bytes": 454
+    },
+    {
+      "path": "validation/ci/CI_VALIDATION_PROFILE_v0.1.0.txt",
+      "sha256": "c9ad1d300ca4d1b17d77918d9770e871b915a8b9c8deaa64b6744e71a6ccd941",
+      "size_bytes": 793
+    },
+    {
+      "path": "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt",
+      "sha256": "6deaf27984a0b0c118997e611262f18e2debdf4e67d7bb748565eb3cf81c737d",
+      "size_bytes": 742
+    },
+    {
+      "path": "validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt",
+      "sha256": "6ec347a10ef59a5e88b3fa0368d5cefd500913cf61d9912d92fd6d6b4280f77e",
+      "size_bytes": 2038
+    },
+    {
+      "path": "validation/ops/OPERATIONAL_SURFACE_VALIDATION_v0.1.0.txt",
+      "sha256": "cfa2da2be848192fceeae2b7174216d01b41e8ab4d4f67217dd1eea826f12759",
+      "size_bytes": 619
+    }
+  ]
+}

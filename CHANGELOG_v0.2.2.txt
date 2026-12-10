@@ -1,0 +1,7 @@
+# CHANGELOG_v0.2.2
+
+- Archived obsolete stub files out of active spec paths.
+- Promoted STD-MATH-GOV-001 from stub-named path to active standard path because the file already contains a 15-section draft.
+- Preserved stub-named originals under archive/stubs for traceability.
+- Added STUB_RETIREMENT_REPORT_v0.2.2.txt.
+- Regenerated manifest and artifact index excluding transient bytecode/cache files.

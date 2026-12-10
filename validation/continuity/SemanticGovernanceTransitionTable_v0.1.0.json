@@ -1,0 +1,167 @@
+{
+  "table_id": "SEMANTIC-GOVERNANCE-TRANSITION-TABLE-001",
+  "standard_id": "STD-MATH-SEMANTIC-CONTINUITY-001",
+  "standard_version": "0.1.0",
+  "table_version": "0.1.0",
+  "status": "DRAFT_MACHINE_READABLE",
+  "purpose": "Define allowed, mandatory, prohibited, and terminal transitions for the semantic-governance state machine.",
+  "closure_rule": "No semantic lineage may be forcibly collapsed into coherence when interpretation-independent continuity is unresolved.",
+  "states": [
+    {
+      "state_id": "SEMANTIC_STATE_ANCHORED",
+      "state_class": "stable_initial",
+      "meaning": "Interpretation-independent anchors are established and continuity is intact.",
+      "promotion_allowed": true,
+      "semantic_collapse_allowed": false
+    },
+    {
+      "state_id": "SEMANTIC_STATE_ANCHOR_STRESSED",
+      "state_class": "escalation_warning",
+      "meaning": "Invariant anchors still exist, but continuity pressure is accumulating.",
+      "promotion_allowed": false,
+      "semantic_collapse_allowed": false
+    },
+    {
+      "state_id": "SEMANTIC_STATE_INVARIANT_ANCHOR_FRACTURE",
+      "state_class": "fracture_detected",
+      "meaning": "Interpretation-independent continuity can no longer be preserved across active transformations.",
+      "promotion_allowed": false,
+      "semantic_collapse_allowed": false
+    },
+    {
+      "state_id": "SEMANTIC_STATE_RECURSIVE_TRACE_RECONSTRUCTION",
+      "state_class": "reconstruction_active",
+      "meaning": "Recursive trace reconstruction is active using invariant-reference anchors and survivability traces.",
+      "promotion_allowed": false,
+      "semantic_collapse_allowed": false
+    },
+    {
+      "state_id": "SEMANTIC_STATE_REANCHORED",
+      "state_class": "recovered_monitored",
+      "meaning": "Interpretation-independent anchors reconverged; fracture memory is retained and recursive divergence sensitivity is elevated.",
+      "promotion_allowed": true,
+      "semantic_collapse_allowed": false
+    },
+    {
+      "state_id": "SEMANTIC_STATE_HIGHER_ORDER_RECOUPLING_ESCALATION",
+      "state_class": "recursive_anomaly_escalation",
+      "meaning": "Hidden higher-order dependency recoupling is detected between previously fractured or supposedly independent descendant lineages.",
+      "promotion_allowed": false,
+      "semantic_collapse_allowed": false
+    },
+    {
+      "state_id": "SEMANTIC_STATE_IRREVERSIBLE_LINEAGE_FRACTURE",
+      "state_class": "terminal_unresolved",
+      "meaning": "Reconstruction paths failed to reconverge; every unresolved descendant lineage is preserved without forced semantic collapse.",
+      "promotion_allowed": false,
+      "semantic_collapse_allowed": false,
+      "terminal": true
+    }
+  ],
+  "transitions": [
+    {
+      "transition_id": "SGT-001",
+      "from_state": "SEMANTIC_STATE_ANCHORED",
+      "to_state": "SEMANTIC_STATE_ANCHOR_STRESSED",
+      "transition_type": "allowed_escalation",
+      "trigger": "Anchor continuity pressure accumulates while anchors remain survivable.",
+      "required_evidence": ["recursive_reinterpretation_pressure_signal", "anchor_survivability_observed"],
+      "governance_effect": "Suspend silent equivalence promotion until stress clears or escalates."
+    },
+    {
+      "transition_id": "SGT-002",
+      "from_state": "SEMANTIC_STATE_ANCHOR_STRESSED",
+      "to_state": "SEMANTIC_STATE_INVARIANT_ANCHOR_FRACTURE",
+      "transition_type": "mandatory_escalation",
+      "trigger": "Interpretation-independent continuity can no longer be preserved across active transformations.",
+      "required_evidence": ["continuity_verification_failed", "mutable_context_dependency_detected"],
+      "governance_effect": "Fork descendant semantic lineage and prohibit semantic collapse."
+    },
+    {
+      "transition_id": "SGT-003",
+      "from_state": "SEMANTIC_STATE_INVARIANT_ANCHOR_FRACTURE",
+      "to_state": "SEMANTIC_STATE_RECURSIVE_TRACE_RECONSTRUCTION",
+      "transition_type": "mandatory_recovery_attempt",
+      "trigger": "Invariant-anchor fracture detected.",
+      "required_evidence": ["fracture_event_record", "invariant_reference_anchor_refs"],
+      "governance_effect": "Activate recursive trace reconstruction using invariant-reference anchors."
+    },
+    {
+      "transition_id": "SGT-004",
+      "from_state": "SEMANTIC_STATE_RECURSIVE_TRACE_RECONSTRUCTION",
+      "to_state": "SEMANTIC_STATE_REANCHORED",
+      "transition_type": "allowed_recovery",
+      "trigger": "Interpretation-independent invariant anchors reconverge across lineage reconstruction paths without forced semantic collapse.",
+      "required_evidence": ["anchor_reconvergence_record", "fracture_ancestry_preserved", "no_forced_collapse_attestation"],
+      "governance_effect": "Restore anchored operation with retained fracture memory and elevated recursive divergence sensitivity."
+    },
+    {
+      "transition_id": "SGT-005",
+      "from_state": "SEMANTIC_STATE_RECURSIVE_TRACE_RECONSTRUCTION",
+      "to_state": "SEMANTIC_STATE_IRREVERSIBLE_LINEAGE_FRACTURE",
+      "transition_type": "terminal_escalation",
+      "trigger": "Reconstruction paths never reconverge or survivability traces remain incompatible.",
+      "required_evidence": ["reconstruction_nonconvergence_record", "conflicting_descendant_branch_refs"],
+      "governance_effect": "Declare irreversible semantic lineage fracture and preserve all branches as unresolved descendants."
+    },
+    {
+      "transition_id": "SGT-006",
+      "from_state": "SEMANTIC_STATE_REANCHORED",
+      "to_state": "SEMANTIC_STATE_HIGHER_ORDER_RECOUPLING_ESCALATION",
+      "transition_type": "mandatory_anomaly_escalation",
+      "trigger": "Hidden higher-order dependency recoupling is detected between previously fractured descendant lineages.",
+      "required_evidence": ["recoupling_anomaly_record", "affected_descendant_lineage_refs"],
+      "governance_effect": "Reopen fracture analysis across all affected descendant lineages; semantic collapse remains prohibited."
+    },
+    {
+      "transition_id": "SGT-007",
+      "from_state": "SEMANTIC_STATE_HIGHER_ORDER_RECOUPLING_ESCALATION",
+      "to_state": "SEMANTIC_STATE_REANCHORED",
+      "transition_type": "allowed_resolution",
+      "trigger": "Descendant lineages regain stable interpretation-independent separation without hidden dependency recurrence.",
+      "required_evidence": ["stable_separation_record", "no_hidden_dependency_recurrence_record"],
+      "governance_effect": "Return to reanchored operation with fracture memory retained."
+    },
+    {
+      "transition_id": "SGT-008",
+      "from_state": "SEMANTIC_STATE_HIGHER_ORDER_RECOUPLING_ESCALATION",
+      "to_state": "SEMANTIC_STATE_IRREVERSIBLE_LINEAGE_FRACTURE",
+      "transition_type": "terminal_escalation",
+      "trigger": "Affected descendant lineages cannot regain stable interpretation-independent separation.",
+      "required_evidence": ["persistent_recoupling_record", "unresolved_descendant_lineage_refs"],
+      "governance_effect": "Preserve unresolved descendants without semantic collapse."
+    }
+  ],
+  "prohibited_transitions": [
+    {
+      "prohibited_id": "SGP-001",
+      "from_state": "SEMANTIC_STATE_INVARIANT_ANCHOR_FRACTURE",
+      "to_state": "SEMANTIC_STATE_ANCHORED",
+      "reason": "Fracture cannot return directly to anchored state without recursive trace reconstruction."
+    },
+    {
+      "prohibited_id": "SGP-002",
+      "from_state": "SEMANTIC_STATE_RECURSIVE_TRACE_RECONSTRUCTION",
+      "to_state": "SEMANTIC_STATE_ANCHORED",
+      "reason": "Successful recovery must enter reanchored state with retained fracture memory."
+    },
+    {
+      "prohibited_id": "SGP-003",
+      "from_state": "SEMANTIC_STATE_IRREVERSIBLE_LINEAGE_FRACTURE",
+      "to_state": "SEMANTIC_STATE_ANCHORED",
+      "reason": "Terminal unresolved fracture cannot be silently collapsed into coherence."
+    },
+    {
+      "prohibited_id": "SGP-004",
+      "from_state": "ANY_UNRESOLVED_OR_FRACTURED_STATE",
+      "to_state": "SEMANTIC_COLLAPSE_SINGLE_IDENTITY",
+      "reason": "Forced semantic convergence of unresolved descendant lineages is prohibited."
+    }
+  ],
+  "validation_rules": [
+    "Every transition SHALL include from_state, to_state, trigger, required_evidence, and governance_effect.",
+    "No transition SHALL permit semantic collapse while interpretation-independent continuity is unresolved.",
+    "Terminal fracture states SHALL preserve every unresolved descendant lineage without forced semantic collapse.",
+    "Reanchored state SHALL retain fracture ancestry and elevated recursive divergence sensitivity."
+  ]
+}

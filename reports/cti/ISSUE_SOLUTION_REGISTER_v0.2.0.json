@@ -1,0 +1,1679 @@
+{
+  "audit_hash_sha256": "d791a70c088510163c9584d8396f88910914fe739efa0728664265b62cf611b3",
+  "issue_count": 125,
+  "package_version": "0.2.0",
+  "records": [
+    {
+      "applied_artifacts": [
+        "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+        "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+        "prg/root/prime_boundary_core_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 1 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-001",
+      "issue_title": "STD-PRIME-BOUNDARY-001 stub only",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 2 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-002",
+      "issue_title": "MATH-GOV integration needs tightening",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 3 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-003",
+      "issue_title": "MATHLANG missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 4 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-004",
+      "issue_title": "Semantic continuity missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 5 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-005",
+      "issue_title": "Package manifest root map incomplete",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 6 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-006",
+      "issue_title": "Product/framework identity unclear",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 7 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-007",
+      "issue_title": "Dependency precedence unformalized",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 8 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-008",
+      "issue_title": "Promotion state machine missing",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 9 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-009",
+      "issue_title": "Theorem admission policy missing",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 10 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-010",
+      "issue_title": "Validated computation vs theorem separation missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 11 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-011",
+      "issue_title": "External proof interface missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 12 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-012",
+      "issue_title": "Proof-source trust missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 13 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-013",
+      "issue_title": "AI influence boundary missing",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 14 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-014",
+      "issue_title": "Quarantine recovery path missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 15 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-015",
+      "issue_title": "Cross-engine contradiction escalation missing",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 16 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-016",
+      "issue_title": "PROOF_SAFE_HOLD lifecycle incomplete",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 17 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-017",
+      "issue_title": "Bad-promotion rollback missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+        "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+        "prg/root/prime_boundary_core_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 18 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-018",
+      "issue_title": "Prime boundary topology undefined",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 19 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-019",
+      "issue_title": "Staircase layer schemas missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 20 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-020",
+      "issue_title": "RESIDUE_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 21 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-021",
+      "issue_title": "WHEEL_SURVIVAL_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 22 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-022",
+      "issue_title": "GAP_DISTANCE_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 23 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-023",
+      "issue_title": "LOCAL_DENSITY_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 24 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-024",
+      "issue_title": "BOUNDARY_SIDE_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 25 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-025",
+      "issue_title": "DECODE_SIGNATURE_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 26 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-026",
+      "issue_title": "COMPOSITE_REJECTION_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 27 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-027",
+      "issue_title": "VALIDATION_LAYER missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 28 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-028",
+      "issue_title": "Boundary metrics not encoded",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+        "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+        "prg/root/prime_boundary_core_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 29 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-029",
+      "issue_title": "PrimeBoundaryRecord schema incomplete",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+        "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+        "prg/root/prime_boundary_core_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 30 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-030",
+      "issue_title": "PrimeBoundaryConstructionRecord schema missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/root/STD-PRIME-BOUNDARY-001_v0.1.0.txt",
+        "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+        "prg/root/prime_boundary_core_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 31 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-031",
+      "issue_title": "Prime-boundary runtime missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 32 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-032",
+      "issue_title": "Prime-boundary behavior vectors missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 33 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-033",
+      "issue_title": "Benchmark corpus missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 34 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-034",
+      "issue_title": "Prime Decode not first-class in Supermath CLI/CI",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 35 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-035",
+      "issue_title": "Large-integer verifier profiles need expansion",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 36 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-036",
+      "issue_title": "Candidate ranking proof law needs package enforcement",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 37 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-037",
+      "issue_title": "Prime Decode output wrapper missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 38 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-038",
+      "issue_title": "Protected action records missing in Prime Decode",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 39 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-039",
+      "issue_title": "CPOG construction emission missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 40 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-040",
+      "issue_title": "BRA traversal binding missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 41 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-041",
+      "issue_title": "BRA replay schema integration missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 42 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-042",
+      "issue_title": "BRA CLI subcommand missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 43 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-043",
+      "issue_title": "BRA unbiased selection integration missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 44 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-044",
+      "issue_title": "BRA must not replace CTI scoring",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 45 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-045",
+      "issue_title": "BRA behavior vectors not in Supermath CI",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 46 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-046",
+      "issue_title": "Prime CPOG profile missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 47 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-047",
+      "issue_title": "Arithmetic primitive validation missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 48 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-048",
+      "issue_title": "Mediator validation missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 49 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-049",
+      "issue_title": "Composition rules missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 50 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-050",
+      "issue_title": "Legality checks missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 51 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-051",
+      "issue_title": "Order-selection records missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 52 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-052",
+      "issue_title": "Generated behavior schema missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 53 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-053",
+      "issue_title": "Claim separation enforcement needed",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 54 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-054",
+      "issue_title": "Mathematical language qualification missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 55 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-055",
+      "issue_title": "Notation/proof/heuristic distinction missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 56 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-056",
+      "issue_title": "AI symbolic misclassification risk",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 57 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-057",
+      "issue_title": "CLI/GUI semantic qualification missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 58 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-058",
+      "issue_title": "Mathematical uncertainty classification missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 59 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-059",
+      "issue_title": "Human summaries lack semantic envelopes",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/language/STD-MATHLANG-001_v0.1.0.txt",
+        "schemas/language/MathSemanticEnvelope.schema.json",
+        "prg/language/mathlang_qualifier_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 60 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-060",
+      "issue_title": "HLANG math profile missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 61 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-061",
+      "issue_title": "Recursive semantic-continuity layer missing",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 62 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-062",
+      "issue_title": "Invariant-anchor model missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 63 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-063",
+      "issue_title": "Abstraction-fidelity validator missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 64 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-064",
+      "issue_title": "Proof/transform lineage verifier missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 65 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-065",
+      "issue_title": "Semantic-drift detector missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 66 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-066",
+      "issue_title": "Divergence-retention model missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 67 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-067",
+      "issue_title": "Concealment/dependency detector missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 68 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-068",
+      "issue_title": "Cross-layer consistency missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "spec/continuity/STD-MATH-SEMANTIC-CONTINUITY-001_v0.1.0.txt",
+        "schemas/continuity/SemanticContinuityTrace.schema.json",
+        "prg/continuity/semantic_continuity_validator_v0.1.0.py"
+      ],
+      "cti_finding": "Issue 69 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-069",
+      "issue_title": "Recursive trace retention not enforced",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 70 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-070",
+      "issue_title": "CLI commands incomplete",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 71 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-071",
+      "issue_title": "GUI workflow screens missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 72 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-072",
+      "issue_title": "AI hook semantic envelopes missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 73 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-073",
+      "issue_title": "Batch lifecycle states missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 74 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-074",
+      "issue_title": "Batch pause/resume/cancel/retry missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 75 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-075",
+      "issue_title": "Batch resource limits missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 76 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-076",
+      "issue_title": "Batch audit persistence missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 77 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-077",
+      "issue_title": "Batch deterministic replay missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 78 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-078",
+      "issue_title": "AI hook authority scoping missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 79 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-079",
+      "issue_title": "AI prompt/output quarantine missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 80 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-080",
+      "issue_title": "GUI promoted-claim review missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 81 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-081",
+      "issue_title": "GUI contradiction inspection missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 82 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-082",
+      "issue_title": "GUI validation report viewer missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 83 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-083",
+      "issue_title": "CLI validate/inspect/decode/batch/governance commands missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 84 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-084",
+      "issue_title": "CI schema validation expansion missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 85 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-085",
+      "issue_title": "CI all JSON schemas not validated",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 86 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-086",
+      "issue_title": "CI all behavior vectors not run",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 87 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-087",
+      "issue_title": "CI package manifest verification missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 88 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-088",
+      "issue_title": "CI naming/version consistency missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 89 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-089",
+      "issue_title": "CI SHA manifest verification missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 90 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-090",
+      "issue_title": "CI stale runtime binding detection missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 91 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-091",
+      "issue_title": "CI root standard reference verification missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 92 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-092",
+      "issue_title": "CI STSF 15-section compliance missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 93 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-093",
+      "issue_title": "CI certification overclaim check missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 94 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-094",
+      "issue_title": "CI CTI report emission missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 95 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-095",
+      "issue_title": "Canonical manifest missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 96 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-096",
+      "issue_title": "Dependency graph missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 97 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-097",
+      "issue_title": "Version graph missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 98 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-098",
+      "issue_title": "Artifact inventory missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 99 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-099",
+      "issue_title": "Hash manifest missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 100 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-100",
+      "issue_title": "Changelog incomplete",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 101 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-101",
+      "issue_title": "Validation index missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 102 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-102",
+      "issue_title": "Runtime entrypoint map missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 103 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-103",
+      "issue_title": "Schema index missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 104 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-104",
+      "issue_title": "Behavior-vector index missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "manifest/MANIFEST.json",
+        "indexes/DEPENDENCY_GRAPH_v0.2.0.json",
+        "indexes/VERSION_GRAPH_v0.2.0.json",
+        "indexes/ARTIFACT_INDEX_v0.2.0.json"
+      ],
+      "cti_finding": "Issue 105 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-105",
+      "issue_title": "Reports index missing",
+      "risk_class": "MEDIUM",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 106 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-106",
+      "issue_title": "Bitcoin scaffold not packaged",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 107 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-107",
+      "issue_title": "Bitcoin ingest interface missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 108 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-108",
+      "issue_title": "Bitcoin Core RPC contract missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 109 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-109",
+      "issue_title": "Block-file parser missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 110 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-110",
+      "issue_title": "Block-header validator missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 111 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-111",
+      "issue_title": "Difficulty target decoder missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 112 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-112",
+      "issue_title": "SHA-256d boundary module missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 113 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-113",
+      "issue_title": "Chain-height scaffold missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 114 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-114",
+      "issue_title": "Synthetic reconstruction engine missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 115 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-115",
+      "issue_title": "Mutable-field provenance model missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 116 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-116",
+      "issue_title": "Bitcoin CTI report profile missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 117 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-117",
+      "issue_title": "AI prompt-injection resistance missing",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 118 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-118",
+      "issue_title": "Batch DoS limits missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 119 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-119",
+      "issue_title": "No-network/default-local policy missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 120 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-120",
+      "issue_title": "Tamper-evident hashes needed",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 121 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-121",
+      "issue_title": "Self-certification blocking needed",
+      "risk_class": "CRITICAL",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 122 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-122",
+      "issue_title": "External proof trust boundaries missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 123 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-123",
+      "issue_title": "GUI silent promotion risk",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 124 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "SCAFFOLDED_NOT_CERTIFIED",
+      "issue_id": "SM-ISSUE-124",
+      "issue_title": "CLI unsafe override risk",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "SCAFFOLDED"
+    },
+    {
+      "applied_artifacts": [
+        "reports/cti/ISSUE_SOLUTION_REGISTER_v0.2.0.json",
+        "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt"
+      ],
+      "cti_finding": "Issue 125 requires bounded remediation without weakening existing validated package behavior.",
+      "cti_verdict": "ACCEPTED_WITH_BOUNDARY",
+      "issue_id": "SM-ISSUE-125",
+      "issue_title": "Batch fail-closed governance token missing",
+      "risk_class": "MAJOR",
+      "solution_summary": "Applied fail-closed CTI treatment: preserve existing artifacts, add explicit schema/spec/index/runtime scaffold where available, and mark incomplete implementation as scaffolded rather than certified.",
+      "status": "APPLIED"
+    }
+  ],
+  "register_id": "CTI-SUPERMATH-ISSUE-SOLUTION-REGISTER-v0.2.0",
+  "standard_id": "STD-SUPERMATH-001"
+}

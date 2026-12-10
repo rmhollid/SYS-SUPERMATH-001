@@ -1,0 +1,37 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.ci_evidence",
+      "reliability_score": 1.0,
+      "source_label": "DETERMINISTIC_COMPLETE_EVIDENCE",
+      "value": "RELATIVE_PATHS_SORTED_INPUTS_ALL_ENTRYPOINTS_AND_REPLAY_HASH"
+    },
+    {
+      "confidence": 0.45,
+      "proposition_key": "supermath.repair.ci_evidence",
+      "reliability_score": 0.5,
+      "source_label": "NONREPRODUCIBLE",
+      "value": "KEEP_ABSOLUTE_PATHS_AND_IGNORE_HASH_DRIFT"
+    },
+    {
+      "confidence": 0.54,
+      "proposition_key": "supermath.repair.ci_evidence",
+      "reliability_score": 0.6,
+      "source_label": "REDUCES_EVIDENCE",
+      "value": "REMOVE_CI_AUDIT_HASH"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which CI evidence repair should be applied to Supermath?",
+  "target": {
+    "proposition_key": "supermath.repair.ci_evidence",
+    "value": "RELATIVE_PATHS_SORTED_INPUTS_ALL_ENTRYPOINTS_AND_REPLAY_HASH"
+  }
+}

@@ -1,0 +1,19 @@
+SUPERMATH CONSTRUCTION ENGINE VALIDATION PROFILE
+VERSION: 0.1.0
+STATUS: ACTIVE
+TARGET: PRG-SUPERMATH-CONSTRUCTION-001_v0.1.0
+
+REQUIRED CHECKS
+1. Closed problem schema rejects unknown fields.
+2. Identifiers are non-empty, bounded, and unique within each namespace.
+3. Weights are positive finite decimals and normalize deterministically.
+4. Candidate count is bounded to one through five.
+5. Fixed profile order is replayable.
+6. Generated formulas remain inert symbolic strings.
+7. theorem_claim and external_execution fail closed.
+8. Candidate hashes are unique for the canonical tokenizer fixture.
+9. Two executions over canonical input emit byte-identical JSON.
+10. No protected action or external execution is performed.
+
+ACCEPTANCE
+All checks PASS and current package CI PASS on a fresh extraction.

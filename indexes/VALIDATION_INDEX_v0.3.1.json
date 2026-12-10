@@ -1,0 +1,20 @@
+{
+  "package_id": "STD-SUPERMATH-001",
+  "package_version": "0.3.1",
+  "validation_artifact_count": 13,
+  "validation_artifacts": [
+    "validation/VALIDATION_PLAN_v0.1.0.txt",
+    "validation/ci/CI_VALIDATION_PROFILE_v0.1.0.txt",
+    "validation/construction/SUPERMATH_CONSTRUCTION_ENGINE_VALIDATION_PROFILE_v0.1.0.txt",
+    "validation/continuity/INVARIANT_ANCHOR_RECORD_VALIDATION_NOTES_v0.1.0.txt",
+    "validation/continuity/SemanticGovernanceTransitionTable_v0.1.0.json",
+    "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.0.txt",
+    "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.2.7.txt",
+    "validation/cti/CTI_APPLIED_SOLUTION_PLAN_v0.3.0.txt",
+    "validation/cti/CTI_STATUS_LANGUAGE_REPAIR_v0.2.1.txt",
+    "validation/cti/MATH_SEMANTIC_CONTINUITY_DECISION_LOG_v0.1.0.json",
+    "validation/governance/MATH_GOV_PROTECTED_ACTION_RULES_v0.1.0.txt",
+    "validation/ops/OPERATIONAL_SURFACE_VALIDATION_v0.1.0.txt",
+    "validation/primitives/GENERATOR_FLOW_PRIMITIVE_VALIDATION_PROFILE_v0.1.0.txt"
+  ]
+}

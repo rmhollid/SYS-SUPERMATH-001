@@ -1,0 +1,19 @@
+# STD-SUPERMATH-001 v0.1.7 Change Log
+
+Added AI/batch governance hardening after user request for CLI, GUI, AI hooks, and batch jobs.
+
+Added files:
+- spec/governance/AI_BATCH_GOVERNANCE_PROFILE_v0.1.0.txt
+- schemas/hooks/AIHookRequest.schema.json
+- schemas/batch/BatchJobGovernance.schema.json
+- prg/governance/ai_batch_governance_validator_v0.1.0.py
+- reports/governance/AI_BATCH_GOVERNANCE_VALIDATOR_SELF_TEST_v0.1.0.json
+
+Validation:
+- ai_batch_governance_validator self-test PASS 4/4.
+
+Governance effect:
+- AI hooks cannot self-certify mathematical truth.
+- Proof-impacting AI actions require verifier evidence.
+- Batch jobs require authority scope, task envelope, replay reference, limits, audit, and validation.
+- Artifact-writing batch jobs require explicit write authorization.

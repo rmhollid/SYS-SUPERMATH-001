@@ -1,0 +1,37 @@
+{
+  "domain": "supermath_repair",
+  "facts": [
+    {
+      "confidence": 1.0,
+      "proposition_key": "supermath.repair.ci_status",
+      "reliability_score": 1.0,
+      "source_label": "CLOSES_STDIN_BOUNDS_SUBPROCESSES_TESTS_REAL_REQUEST",
+      "value": "CLOSED_STDIN_TIMEOUTS_AND_VALID_HOOK_FIXTURE"
+    },
+    {
+      "confidence": 0.68,
+      "proposition_key": "supermath.repair.ci_status",
+      "reliability_score": 0.75,
+      "source_label": "MASKS_BLOCKING_INPUT",
+      "value": "INCREASE_GLOBAL_TIMEOUT_ONLY"
+    },
+    {
+      "confidence": 0.45,
+      "proposition_key": "supermath.repair.ci_status",
+      "reliability_score": 0.55,
+      "source_label": "REDUCES_COVERAGE",
+      "value": "REMOVE_AI_HOOK_FROM_CI"
+    }
+  ],
+  "intake_profile": {
+    "allows_confidence_override": true,
+    "allows_record_status_override": false,
+    "allows_reliability_override": true,
+    "payload_scope_marker_grammar": "CTI_SCOPE_MARKER_V1"
+  },
+  "question": "Which repair should make Supermath CI and package status bounded and deterministic?",
+  "target": {
+    "proposition_key": "supermath.repair.ci_status",
+    "value": "CLOSED_STDIN_TIMEOUTS_AND_VALID_HOOK_FIXTURE"
+  }
+}

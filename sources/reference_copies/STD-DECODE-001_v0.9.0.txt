@@ -1,0 +1,594 @@
+# 1. DOCUMENT_METADATA
+
+STANDARD_ID: "STD-DECODE-001"
+TITLE: "Decoding and Pattern Recognition Standard"
+VERSION: "0.9.0"
+STATUS: "DRAFT_REVIEW"
+CREATED_UTC: "2026-05-10T04:34:00+00:00"
+UPDATED_UTC: "2026-05-10T22:16:38.874125+00:00"
+SUPERSEDES: "STD-DECODE-001_v0.8.0"
+SEMANTIC_ALIGNMENT_TARGET: "STD-STSF-004_v7.8.17"
+DOCUMENT_TYPE: "STSF_STANDARD"
+DESCRIPTION: "Defines user-system-agnostic rules for decoding inputs into interpretable units, recognizing patterns, preserving evidence, and validating results without depending on a specific platform, model, domain, or implementation."
+
+# 2. PURPOSE_SCOPE
+
+STD-DECODE-001 defines a bounded, user-system-agnostic standard for decoding inputs into interpretable units and recognizing patterns from evidence.
+
+The standard applies to:
+- user-facing interpretation
+- system-level processing
+- mixed human-system workflows
+- non-AI decoding processes
+- deterministic, statistical, symbolic, model-assisted, manual, and hybrid recognition processes
+
+The standard covers:
+- input preservation and reference
+- decoding into interpretable units
+- pattern recognition from raw input, decoded units, metadata, behavior, sequence, signal, or context
+- human-readable summaries
+- machine-readable payloads
+- evidence references
+- confidence representation
+- uncertainty preservation
+- ambiguity preservation
+- validation status and validation methods
+- correction and dispute paths
+- minimal interoperable record structure
+
+USER_SYSTEM_AGNOSTIC_PRINCIPLE:
+This standard MUST apply equally to user-facing interpretation, system-level processing, and mixed human-system workflows. It MUST NOT require a specific model type, software platform, interface, runtime, domain, or implementation language.
+
+HUMAN_MACHINE_READABILITY_REQUIREMENT:
+All normative records, examples, schemas, and validation outputs defined by this standard MUST remain both human-readable and machine-readable where practical. Human-readable text MUST preserve intent, rationale, and operational meaning. Machine-readable structures MUST preserve field names, types, validation expectations, and deterministic parsing behavior.
+
+SCOPE_BOUNDARY:
+This standard defines what a conforming decoding and pattern-recognition process MUST preserve, expose, and validate. It does not require a particular algorithm, user interface, model architecture, runtime, storage system, deployment method, or governance program.
+
+NON_SCOPE:
+This standard does not define full governance programs, deployment monitoring systems, autonomous-agent policy, queue orchestration, plugin lifecycle, hardware acceleration, operator certification, disaster recovery, or enterprise release packaging. Those concerns MAY be referenced but MUST NOT be made required for conformance to STD-DECODE-001.
+
+EXTERNAL_POLICY_NOTE:
+Authorization, governance, legal controls, and access policy MAY be defined by external standards or implementations and are outside the normative scope of STD-DECODE-001.
+
+# 3. NORMATIVE_LANGUAGE
+
+The words MUST, MUST NOT, SHOULD, SHOULD NOT, MAY, REQUIRED, OPTIONAL, and RECOMMENDED are normative when written in uppercase.
+
+A conforming implementation MUST satisfy all MUST requirements for its declared profile.
+A conforming implementation MUST NOT claim unsupported decoding domains.
+A conforming implementation MUST preserve enough evidence to reproduce, review, or audit each accepted interpretation.
+
+# 4. DEFINITIONS
+
+DECODE:
+The act of transforming an input into interpretable units through human, machine, or hybrid processes while preserving sufficient evidence to support interpretation and validation.
+
+PATTERN:
+A repeatable, detectable, or meaningfully related structure within input, decoded units, metadata, behavior, sequence, signal, or context that can be described, tested, compared, or validated.
+
+RECOGNITION:
+The act of identifying, matching, classifying, correlating, or distinguishing a pattern through human judgment, deterministic rules, statistical methods, learned models, or hybrid processes.
+
+INPUT:
+Raw material submitted for decoding or recognition.
+
+DECODED_UNIT:
+An interpretable unit produced from an input through a declared decode method.
+
+SEGMENT:
+A bounded portion of input used as an evidence unit.
+
+FEATURE:
+A measurable or identifiable property extracted from an input, segment, decoded unit, metadata object, signal, sequence, or context.
+
+CANDIDATE:
+A possible interpretation of one or more features or decoded units.
+
+EVIDENCE_REFERENCE:
+A human-readable and, where practical, machine-readable reference showing where a result came from or how it may be checked.
+
+CONFIDENCE:
+A declared representation of support for a decoded unit, pattern, candidate, or recognition result.
+
+UNCERTAINTY:
+Known limits of interpretation, evidence quality, validation coverage, confidence representation, or pattern stability.
+
+AMBIGUITY:
+A condition where multiple interpretations remain plausible after decoding or recognition.
+
+CORRECTION:
+A later marking or replacement of a decoded unit, recognized pattern, or validation result when better evidence or interpretation is available.
+
+UNKNOWN:
+A reserved value used only when the applicable type, method, status, or classification cannot be determined from available evidence at the time of record creation. Use of `unknown` MUST include a human-readable explanation in `uncertainty_notes` or an equivalent field. `unknown` MUST NOT be used to avoid classification, bypass validation, or hide missing implementation support.
+
+# 5. CONFORMANCE_PROFILES
+
+CONFORMANCE_PROFILES:
+- USER_PROFILE: for human-facing use where a person needs readable decoded units, pattern explanations, evidence, confidence, and correction paths.
+- SYSTEM_PROFILE: for machine-facing use where software needs structured records, schemas, deterministic validation, confidence fields, and reproducible outputs.
+- HYBRID_PROFILE: for workflows where human judgment and system processing jointly produce or validate decoded results.
+- AGNOSTIC_PROFILE: for portable use where the standard is applied without assuming a particular user interface, model, runtime, platform, domain, or implementation language.
+
+A conforming implementation MUST declare at least one profile.
+A conforming implementation MAY declare more than one profile.
+
+# 6. AGNOSTIC_IMPLEMENTATION_RULES
+
+AGNOSTIC_IMPLEMENTATION_RULE:
+A conforming implementation MAY use manual review, deterministic parsing, statistical analysis, symbolic rules, learned models, external tools, or hybrid methods. Conformance is based on preserved records, evidence, validation behavior, and interpretability, not on the internal method used.
+
+METHOD_DECLARATION_REQUIREMENT:
+Each decode_method and recognition_method MUST include enough information for a human reviewer or conforming system to understand whether the method was manual, deterministic, statistical, model-assisted, external-tool-assisted, or hybrid.
+
+METHOD_TYPE_VALUES:
+- manual
+- deterministic
+- statistical
+- model_assisted
+- external_tool_assisted
+- hybrid
+- unknown
+
+SCHEMA_ROLE:
+Schemas in this standard define minimum interoperable record structure. They do not require a specific implementation language, storage backend, user interface, database, runtime, model, or toolchain.
+
+FORMAT_AGNOSTIC_RULE:
+This standard does not require a single serialization format. JSON, YAML, XML, line records, tables, plain text, or other structured formats MAY be used when they preserve required fields, human readability where applicable, deterministic parsing, and validation behavior.
+
+CANONICAL_EXAMPLE_FORMAT:
+Examples in this standard SHOULD use plain text plus JSON because plain text supports human review and JSON supports deterministic machine validation. Other conforming implementations MAY use equivalent formats under FORMAT_AGNOSTIC_RULE.
+
+# 7. DECODE_RECORD_REQUIREMENTS
+
+DECODE_RECORD_REQUIRED_FIELDS:
+- record_id
+- input_reference
+- decode_method
+- decoded_units
+- evidence_references
+- confidence
+- uncertainty_notes
+- validation_status
+- human_readable_summary
+- machine_readable_payload
+
+HUMAN_READABILITY_MINIMUM:
+A human-readable summary MUST describe the decoded result or recognized pattern in plain language sufficient for a reviewer to understand the interpretation, evidence basis, confidence representation, and validation state without requiring access to implementation internals.
+
+MACHINE_READABILITY_MINIMUM:
+A machine-readable payload MUST use deterministic field names, explicit value types, stable identifiers, and parseable structure sufficient for validation, comparison, exchange, or downstream processing by a conforming system.
+
+CONFIDENCE_REQUIREMENT:
+Confidence MAY be represented numerically, categorically, descriptively, probabilistically, or comparatively, but the representation method MUST be explicitly declared and interpretable by both humans and systems where practical.
+
+UNCERTAINTY_SEMANTICS:
+Uncertainty represents known limits of interpretation, evidence quality, validation coverage, confidence representation, or pattern stability. Uncertainty MUST be preservable in both human-readable and machine-readable forms where practical.
+
+# 8. PATTERN_RECORD_REQUIREMENTS
+
+PATTERN_RECORD_REQUIRED_FIELDS:
+- pattern_id
+- pattern_type
+- source_decode_records
+- evidence_references
+- recognition_method
+- confidence
+- validation_status
+- human_readable_summary
+- machine_readable_payload
+
+PATTERN_TYPE_VALUES:
+- structural
+- temporal
+- spatial
+- semantic
+- statistical
+- behavioral
+- relational
+- anomaly
+- composite
+- unknown
+
+PATTERN_TYPE_EXTENSION_RULE:
+Implementations MAY define additional pattern_type values, but any extension value MUST include a human-readable definition and a machine-readable identifier.
+
+# 9. EVIDENCE_REQUIREMENTS
+
+EVIDENCE_REQUIREMENT:
+Every decoded unit or recognized pattern that is used for validation, decision support, automation, or human interpretation MUST include evidence references sufficient to explain where the result came from and how it may be checked.
+
+EVIDENCE_REFERENCE_FIELDS:
+- evidence_id
+- evidence_type
+- source_reference
+- location_reference
+- excerpt_or_summary
+- confidence_support
+- human_readable_note
+- machine_readable_locator
+
+EVIDENCE_TYPE_VALUES:
+- raw_input
+- decoded_unit
+- metadata
+- user_annotation
+- system_observation
+- external_reference
+- derived_feature
+- validation_result
+- unknown
+
+Evidence references SHOULD be stable within the scope of the record.
+Evidence references MAY point to inline excerpts, offsets, identifiers, digests, object paths, table cells, timestamps, frame numbers, coordinates, annotations, or external references.
+
+# 10. VALIDATION_REQUIREMENTS
+
+VALIDATION_STATUS_VALUES:
+- unvalidated
+- validated
+- partially_validated
+- disputed
+- rejected
+- superseded
+
+MINIMAL_VALIDATION_RULE:
+A conforming decode or pattern-recognition result MUST be considered unvalidated until it has at least one declared validation method, one validation status, and one evidence reference or explicit evidence limitation.
+
+VALIDATION_METHOD_VALUES:
+- human_review
+- deterministic_check
+- schema_validation
+- cross_reference
+- statistical_test
+- model_evaluation
+- consensus_review
+- external_reference
+- unknown
+
+CORRECTION_PATH_REQUIREMENT:
+A conforming process MUST provide a way for a user, system, or reviewer to mark decoded units or recognized patterns as corrected, disputed, superseded, or invalid when better evidence or interpretation is available.
+
+# 11. LIFECYCLE_REQUIREMENTS
+
+DECODE_LIFECYCLE_STATES:
+- received
+- prepared
+- decoded
+- reviewed
+- validated
+- disputed
+- corrected
+- superseded
+
+LIFECYCLE_SEMANTICS:
+Lifecycle states describe interpretation and validation progression only. They do not require a particular workflow engine, queue system, orchestration framework, user interface, or automation pipeline.
+
+A conforming record MAY include lifecycle_state.
+If lifecycle_state is included, it SHOULD use one of the DECODE_LIFECYCLE_STATES values.
+
+# 12. AMBIGUITY_REQUIREMENTS
+
+AMBIGUITY_REQUIREMENT:
+If multiple interpretations remain plausible after decoding or recognition, the result MUST preserve ambiguity explicitly through uncertainty notes, alternative interpretations, confidence representation, or equivalent structures rather than silently collapsing to a single unsupported interpretation.
+
+ALTERNATIVE_INTERPRETATIONS_FIELD:
+Where ambiguity exists, a decode record or pattern record SHOULD include `alternative_interpretations` containing human-readable alternatives and, where practical, machine-readable identifiers or payloads.
+
+# 13. EXAMPLE_STRUCTURE_REQUIREMENTS
+
+EXAMPLE_STRUCTURE_REQUIREMENT:
+Every normative example SHOULD include:
+- a human-readable explanation,
+- a machine-readable representation where practical,
+- expected interpretation behavior,
+- expected validation behavior.
+
+Normative examples SHOULD avoid implementation-specific libraries unless the example is explicitly marked non-normative.
+
+# 14. MINIMAL_RECORD_EXAMPLES
+
+## 14.1 DECODE_RECORD_EXAMPLE
+
+Human-readable explanation:
+The input text contains one error code. The decoded unit identifies the code and preserves a source reference for review.
+
+Machine-readable representation:
+
+```json
+{
+  "record_id": "decode-001",
+  "input_reference": "input-001",
+  "decode_method": {
+    "method_type": "deterministic",
+    "name": "literal_token_extraction",
+    "description": "Manual or deterministic extraction of a visible token from text."
+  },
+  "decoded_units": [
+    {
+      "unit_id": "unit-001",
+      "unit_type": "symbolic_token",
+      "value": "ERR42"
+    }
+  ],
+  "evidence_references": ["evidence-001"],
+  "confidence": {
+    "representation": "categorical",
+    "value": "high",
+    "basis": "direct visible token match"
+  },
+  "uncertainty_notes": "No ambiguity detected in the visible token.",
+  "validation_status": "validated",
+  "human_readable_summary": "The text contains the visible token ERR42.",
+  "machine_readable_payload": {
+    "tokens": ["ERR42"],
+    "token_count": 1
+  }
+}
+```
+
+Expected interpretation behavior:
+The token `ERR42` is decoded as a symbolic token, not as a causal explanation.
+
+Expected validation behavior:
+A conforming system can validate that required fields exist and that evidence reference `evidence-001` is present.
+
+## 14.2 PATTERN_RECORD_EXAMPLE
+
+Human-readable explanation:
+Two decoded records contain the same error token. The pattern is an exact recurrence.
+
+Machine-readable representation:
+
+```json
+{
+  "pattern_id": "pattern-001",
+  "pattern_type": "structural",
+  "source_decode_records": ["decode-001", "decode-002"],
+  "evidence_references": ["evidence-001", "evidence-002"],
+  "recognition_method": {
+    "method_type": "deterministic",
+    "name": "exact_value_recurrence",
+    "description": "Compares decoded token values for exact recurrence."
+  },
+  "confidence": {
+    "representation": "numeric",
+    "value": 1.0,
+    "basis": "exact repeated token value"
+  },
+  "validation_status": "validated",
+  "human_readable_summary": "The token ERR42 appears in two decoded records.",
+  "machine_readable_payload": {
+    "repeated_value": "ERR42",
+    "occurrences": 2
+  }
+}
+```
+
+Expected interpretation behavior:
+The pattern identifies recurrence only. It does not infer root cause.
+
+Expected validation behavior:
+A conforming validator can check that both source decode records are referenced and that the pattern type is declared.
+
+## 14.3 EVIDENCE_REFERENCE_EXAMPLE
+
+```json
+{
+  "evidence_id": "evidence-001",
+  "evidence_type": "raw_input",
+  "source_reference": "input-001",
+  "location_reference": "chars:12-17",
+  "excerpt_or_summary": "ERR42",
+  "confidence_support": "direct visible token",
+  "human_readable_note": "The error token appears directly in the input text.",
+  "machine_readable_locator": {
+    "unit": "character",
+    "start": 12,
+    "end": 17
+  }
+}
+```
+
+# 15. MINIMAL_JSON_SCHEMAS
+
+The following schemas are minimum interoperable structures. Implementations MAY extend them when required fields are preserved.
+
+## 15.1 DECODE_RECORD_SCHEMA
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/decode-record.schema.json",
+  "type": "object",
+  "required": [
+    "record_id",
+    "input_reference",
+    "decode_method",
+    "decoded_units",
+    "evidence_references",
+    "confidence",
+    "uncertainty_notes",
+    "validation_status",
+    "human_readable_summary",
+    "machine_readable_payload"
+  ],
+  "properties": {
+    "record_id": {"type": "string"},
+    "input_reference": {"type": "string"},
+    "decode_method": {"type": "object"},
+    "decoded_units": {"type": "array"},
+    "evidence_references": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"type": ["object", "string", "number"]},
+    "uncertainty_notes": {"type": "string"},
+    "validation_status": {
+      "type": "string",
+      "enum": ["unvalidated", "validated", "partially_validated", "disputed", "rejected", "superseded"]
+    },
+    "human_readable_summary": {"type": "string"},
+    "machine_readable_payload": {"type": "object"},
+    "alternative_interpretations": {"type": "array"},
+    "lifecycle_state": {"type": "string"}
+  }
+}
+```
+
+## 15.2 PATTERN_RECORD_SCHEMA
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/pattern-record.schema.json",
+  "type": "object",
+  "required": [
+    "pattern_id",
+    "pattern_type",
+    "source_decode_records",
+    "evidence_references",
+    "recognition_method",
+    "confidence",
+    "validation_status",
+    "human_readable_summary",
+    "machine_readable_payload"
+  ],
+  "properties": {
+    "pattern_id": {"type": "string"},
+    "pattern_type": {
+      "type": "string",
+      "enum": ["structural", "temporal", "spatial", "semantic", "statistical", "behavioral", "relational", "anomaly", "composite", "unknown"]
+    },
+    "source_decode_records": {"type": "array", "items": {"type": "string"}},
+    "evidence_references": {"type": "array", "items": {"type": "string"}},
+    "recognition_method": {"type": "object"},
+    "confidence": {"type": ["object", "string", "number"]},
+    "validation_status": {
+      "type": "string",
+      "enum": ["unvalidated", "validated", "partially_validated", "disputed", "rejected", "superseded"]
+    },
+    "human_readable_summary": {"type": "string"},
+    "machine_readable_payload": {"type": "object"},
+    "alternative_interpretations": {"type": "array"},
+    "lifecycle_state": {"type": "string"}
+  }
+}
+```
+
+## 15.3 EVIDENCE_REFERENCE_SCHEMA
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/evidence-reference.schema.json",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "evidence_type",
+    "source_reference",
+    "location_reference",
+    "excerpt_or_summary",
+    "confidence_support",
+    "human_readable_note",
+    "machine_readable_locator"
+  ],
+  "properties": {
+    "evidence_id": {"type": "string"},
+    "evidence_type": {
+      "type": "string",
+      "enum": ["raw_input", "decoded_unit", "metadata", "user_annotation", "system_observation", "external_reference", "derived_feature", "validation_result", "unknown"]
+    },
+    "source_reference": {"type": "string"},
+    "location_reference": {"type": "string"},
+    "excerpt_or_summary": {"type": "string"},
+    "confidence_support": {"type": "string"},
+    "human_readable_note": {"type": "string"},
+    "machine_readable_locator": {"type": "object"}
+  }
+}
+```
+
+# 16. MINIMAL_REFERENCE_EXAMPLE
+
+The following non-exclusive Python example demonstrates deterministic symbolic decoding while preserving human-readable and machine-readable output.
+
+```python
+import re
+
+def decode_error_tokens(text: str) -> dict:
+    matches = list(re.finditer(r"ERR\d+", text))
+    evidence = []
+    units = []
+    for i, match in enumerate(matches, start=1):
+        evidence_id = f"evidence-{i:03d}"
+        unit_id = f"unit-{i:03d}"
+        evidence.append({
+            "evidence_id": evidence_id,
+            "evidence_type": "raw_input",
+            "source_reference": "input-001",
+            "location_reference": f"chars:{match.start()}-{match.end()}",
+            "excerpt_or_summary": match.group(0),
+            "confidence_support": "direct regex token match",
+            "human_readable_note": "Visible error token in input text.",
+            "machine_readable_locator": {"unit": "character", "start": match.start(), "end": match.end()}
+        })
+        units.append({"unit_id": unit_id, "unit_type": "symbolic_token", "value": match.group(0)})
+    return {
+        "record_id": "decode-001",
+        "input_reference": "input-001",
+        "decode_method": {"method_type": "deterministic", "name": "regex_ERR_token"},
+        "decoded_units": units,
+        "evidence_references": [item["evidence_id"] for item in evidence],
+        "confidence": {"representation": "categorical", "value": "high" if units else "none"},
+        "uncertainty_notes": "No token found." if not units else "Direct token extraction only; no root cause inferred.",
+        "validation_status": "validated" if units else "unvalidated",
+        "human_readable_summary": f"Found {len(units)} error token(s).",
+        "machine_readable_payload": {"token_count": len(units), "evidence": evidence}
+    }
+
+sample = "System raised ERR42 and then ERR42 again."
+result = decode_error_tokens(sample)
+assert result["machine_readable_payload"]["token_count"] == 2
+assert result["validation_status"] == "validated"
+```
+
+# 17. CONFORMANCE_CHECKLIST
+
+A conforming implementation MUST:
+- declare at least one conformance profile
+- preserve required decode record fields
+- preserve required pattern record fields when pattern records are produced
+- preserve required evidence reference fields when evidence references are produced
+- declare method type for decode and recognition methods
+- declare confidence representation
+- preserve uncertainty notes or equivalent uncertainty structure
+- preserve ambiguity when multiple interpretations remain plausible
+- include human-readable summaries
+- include machine-readable payloads where practical
+- use accepted validation status values or document a conforming extension
+- provide a correction or dispute path
+- avoid making governance, deployment, orchestration, authorization, or runtime architecture requirements part of STD-DECODE-001 conformance
+
+# 18. CHANGELOG
+
+v0.9.0:
+- changed STATUS to DRAFT_REVIEW
+- renamed ALIGNMENT_TARGET to SEMANTIC_ALIGNMENT_TARGET
+- added user-system-agnostic principle
+- added human-machine readability requirement
+- replaced decode, pattern, and recognition definitions
+- removed authorization policy from normative scope
+- added external policy note
+- added USER_PROFILE, SYSTEM_PROFILE, HYBRID_PROFILE, and AGNOSTIC_PROFILE
+- added required decode and pattern record fields
+- added confidence, evidence, validation, correction, lifecycle, ambiguity, and uncertainty requirements
+- added narrowed UNKNOWN definition
+- added method type, evidence type, pattern type, and validation method value sets
+- added format-agnostic rule and canonical example format
+- added minimal schemas and examples preserving both human-readable and machine-readable content
+
+v0.8.0:
+- reduced scope from expanded platform-oriented draft back to decoding and pattern recognition
+- removed broad governance, runtime, deployment, and platform architecture sections
+
+v0.7.0 and earlier:
+- expanded draft through prior review cycles before scope reduction

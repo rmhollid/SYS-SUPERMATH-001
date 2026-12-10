@@ -1,0 +1,53 @@
+{
+  "authority_note": "CTI scoring selected proposals only. It did not authorize execution or mutation.",
+  "package_version": "0.3.5",
+  "selection_count": 5,
+  "selections": [
+    {
+      "block": "ai_governance",
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "VERSIONED_STRICT_HOOK_PLUS_CLOSED_GOVERNANCE_VALIDATOR"
+    },
+    {
+      "block": "batch",
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "OPERATION_SPECIFIC_TASK_CONTRACTS_UNIQUE_IDS_AND_PARTIAL_AUDIT"
+    },
+    {
+      "block": "ci_status",
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "CLOSED_STDIN_TIMEOUTS_AND_VALID_HOOK_FIXTURE"
+    },
+    {
+      "block": "construction",
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "UNIT_INTERVAL_CONTRACT_AND_BOUNDED_DECIMAL_ADMISSION"
+    },
+    {
+      "block": "evaluator",
+      "execution_authorized": false,
+      "mutation_authorized": false,
+      "run_status": "VALIDATED",
+      "score": 1.0,
+      "validation_status": true,
+      "winner": "NONEMPTY_EVIDENCE_GATE_OPERATION_BUDGET_AND_BACKPOINTER_SEGMENTATION"
+    }
+  ],
+  "threshold": 0.95
+}

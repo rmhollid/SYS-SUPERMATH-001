@@ -1,0 +1,16 @@
+CHANGELOG v0.2.7 - STD-SUPERMATH-001
+
+Status: BOUNDED_REPAIR_RELEASE
+Date: 2026-05-23
+
+Changes:
+- Added current main standard spec/STD-SUPERMATH-001_v0.2.7.txt to align package and standard version metadata.
+- Repaired manifest checksum semantics by making manifest/MANIFEST.sha256 the hash of MANIFEST.json and adding manifest/MANIFEST_FILE_HASHES_v0.2.7.sha256 as the per-file checksum list.
+- Added prg/ci/supermath_ci_runner_v0.2.7.py with fail-closed checks for active zero-section standards and active stub-named paths.
+- Retired active stub-named runtime/report artifacts into archive/stubs/retired_v0.2.7.
+- Added bounded non-stub runtime, batch, GUI, and CTI inspection artifacts.
+- Added CTI scoring records and issue solution register for the five reviewed defects.
+
+Certification boundary:
+- CI PASS means package structure, selected schemas, active standard section markers, active stub-path absence, behavior vectors, and bounded runtime self-tests passed.
+- CI PASS does not certify theorem validity, proof completion, primality claims, cryptographic capability, or external scientific claims.

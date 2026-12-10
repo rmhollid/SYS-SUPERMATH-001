@@ -1,0 +1,53 @@
+# 1. DOCUMENT_METADATA
+NAME: "SUPERMATH_ADAPTIVE_SEARCH_SPL"
+CATEGORY: "STSF_LANGUAGE_BINDING_STANDARD"
+IDENTIFIER: "SPL-SUPERMATH-ADAPTIVE-001"
+VERSION: "0.1.0"
+STATUS: "REVIEW"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-12-08"
+COMPATIBILITY: "STSF==7.8.23"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE"]
+
+# 2. PURPOSE_SCOPE
+Python 3.10+ binding of PRG-SUPERMATH-ADAPTIVE-001 v0.1.0. Bounded native numerical proposal search. Admit user-supplied scalar measurements; select one unobserved coordinate. No external experiment execution, training, model mutation, or global-optimality claim.
+
+# 3. DEFINITIONS
+Axis: strictly increasing finite numeric values; coordinate: tuple of zero-based axis indices; observation: coordinate and scalar score; objective direction: minimize or maximize. Prediction: heuristic inverse-distance estimate, not probability or evidence.
+
+# 4. SYSTEM_OVERVIEW
+Receive closed request; validate finite grid and history; select candidate or return completion; emit canonical evidence digest. Each call is independent and deterministic. The caller retains trial history and executes any experiment separately.
+
+# 5. ARCHITECTURE
+The subordinate Python engine prg/engines/supermath_adaptive_search_v0.1.0.py implements read_request, validate, propose, self_test and main. Active Supermath runtime and CLI route adaptive-search. No imports from external programs.
+
+# 6. INTERFACE_DEFINITIONS
+propose(request) returns a closed result with request_sha256, grid_points, observed_count, remaining_budget, best_observed, status, selection, candidate and audit_sha256. CLI: --request PATH or --self-test. Supermath CLI: adaptive-search --request PATH. Candidate contains indices, values, predicted_score and distance2; null if complete. Failure returns nonzero status and structured error.
+
+# 7. DATA_MODELS
+Request format supermath-adaptive-search-request/v1; exact fields format, axes, direction, budget, observations. Axes are name and values records; 1..8 uniquely named ASCII identifiers of length 1..64; strictly increasing finite numbers in [-1e12,1e12]; Cartesian size <=4096. Budget integer 1..min(grid size,128). Observations list length <=budget; records contain indices (in-range integer vector) and finite score. Duplicate coordinates, bool numeric fields, undeclared keys and duplicate JSON keys rejected. Request file <=262144 bytes.
+
+# 8. ALGORITHMIC_FORMALISM
+Normalize coordinate differences by max(1, axis length minus one); squared distance is the mean of squared normalized differences. Start at lower central index. Sort observed points by distance, coordinates and score; predict using inverse squared-distance weights with denominator floor 1e-12 on up to four nearest observations. Explore by maximizing nearest squared distance for observation count <2, count divisible by 4, or constant scores. Otherwise maximize normalized signed predicted score plus 0.15 times square root of nearest squared distance. Tie-break by larger nearest distance then lexicographically smaller indices. Exclude observed coordinates. Stop at budget or exhausted grid. Best observed is selected by directed score and lexicographic tie break. Report candidate prediction as heuristic only.
+
+# 9. DEPENDENCIES
+STD-SUPERMATH-001 v0.4.0, STD-STSF-004 v7.8.23, Python 3.10+ standard library. No Optuna, PyTorch, NumPy, network service or external optimizer.
+
+# 10. CONSTRAINTS
+Read-only proposal engine; bounded grid and observation budget. Scalar objective only; existing Supermath objective construction may supply scalar scores but no integration or multi-objective adaptive search is claimed. No arbitrary objective code, global-optimality guarantee or convergence certificate.
+
+# 11. FAILURE_MODES
+Reject invalid format, closed-field mismatch, invalid numeric value, duplicate key or coordinate, unsupported direction, grid or observation overflow. Structured failure and nonzero exit. No silent coercion.
+
+# 12. SECURITY_CONSIDERATIONS
+No eval, subprocess, network, dynamic caller code, mutable model access or mutation authority. Input JSON bounded, duplicate keys rejected, output canonical digest. Numeric arithmetic finite within specified bounds.
+
+# 13. VALIDATION_CRITERIA
+Native deterministic replay; one- and two-dimensional synthetic improvement; minimization and maximization; no repeat candidates; bounded completion; invalid input rejection; full inherited CI and independent STSF validation; fresh DVA audit and verify.
+
+# 14. IMPLEMENTATION_GUIDELINES
+Keep the mathematical search independent of objective execution. Preserve prior package artifacts. No dependency installation.
+
+# 15. VERSIONING_POLICY
+Initial subordinate review version 0.1.0 under Supermath v0.4.0. Changes to search semantics require explicit version increment and validation.

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "supermath-serial-request/v1"
+    },
+    "operation": {
+      "enum": [
+        "construct",
+        "validate_problem",
+        "compile_tokenizer",
+        "validate_tokenizer",
+        "evaluate_tokenizer",
+        "validate_evaluation",
+        "adaptive_search",
+        "scaled_search"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    },
+    "request_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}(?![\\s\\S])",
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "request_id",
+    "operation",
+    "payload"
+  ],
+  "title": "SupermathSerialRequest",
+  "type": "object"
+}

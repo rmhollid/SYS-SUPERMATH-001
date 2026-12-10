@@ -1,0 +1,6 @@
+SM-030-001 SCORE=0.997 STATUS=APPLIED REPAIR=Enumerate all active spec txt docs and require 15 sections or explicit classification; convert AI batch profile to 15-section document.
+SM-030-002 SCORE=0.982 STATUS=APPLIED REPAIR=Add DISPLAY detection and governed JSON GUI_UNAVAILABLE fallback without traceback.
+SM-030-003 SCORE=0.975 STATUS=APPLIED REPAIR=Require operator_bound_estimate, close additionalProperties, and use controlled exactness/certification fields.
+SM-030-004 SCORE=0.941 STATUS=APPLIED REPAIR=Replace zero placeholder with deterministic hash over example record minus audit field.
+SM-030-005 SCORE=0.989 STATUS=APPLIED REPAIR=Add primitive validator and negative behavior vectors for overstep, missing replay, missing approximation order, exactness overclaim, and placeholder hash.
+SM-030-006 SCORE=0.842 STATUS=APPLIED REPAIR=Declare current authoritative artifacts in MANIFEST.json and add CI authority pointer check.

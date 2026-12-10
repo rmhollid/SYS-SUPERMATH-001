@@ -1,0 +1,29 @@
+{
+  "operational_validator": "prg/validation/supermath_schema_validator_v0.1.2.py",
+  "package_version": "0.5.7",
+  "schema_count": 22,
+  "schemas": [
+    "schemas/PrimeBoundaryRecord.schema.json",
+    "schemas/StaircaseProfileRecord.schema.json",
+    "schemas/batch/BatchJobGovernance.schema.json",
+    "schemas/construction/MathematicalCandidateSet.schema.json",
+    "schemas/construction/MathematicalProblemRecord.schema.json",
+    "schemas/continuity/InvariantAnchorRecord.schema.json",
+    "schemas/continuity/SemanticContinuityTrace.schema.json",
+    "schemas/continuity/SemanticGovernanceTransitionTable.schema.json",
+    "schemas/cti/CTIIssueSolutionRecord.schema.json",
+    "schemas/governance/ProtectedMathematicalAction.schema.json",
+    "schemas/hooks/AIHookRequest_v0.1.1.schema.json",
+    "schemas/interfaces/SupermathBatchJob_v0.1.1.schema.json",
+    "schemas/interfaces/SupermathOperationalSurface.schema.json",
+    "schemas/interfaces/SupermathSerialRequest_v0.1.0.schema.json",
+    "schemas/interfaces/SupermathSerialResponse_v0.1.0.schema.json",
+    "schemas/language/MathSemanticEnvelope.schema.json",
+    "schemas/primitives/GeneratorFlowPrimitiveRecord.schema.json",
+    "schemas/root/PrimeBoundaryConstructionRecord.schema.json",
+    "schemas/tokenizer/TokenizerMathBlueprintSet.schema.json",
+    "schemas/tokenizer/TokenizerMathRequest.schema.json",
+    "schemas/tokenizer_eval/TokenizerCorpusEvaluationReport.schema.json",
+    "schemas/tokenizer_eval/TokenizerCorpusEvaluationRequest.schema.json"
+  ]
+}

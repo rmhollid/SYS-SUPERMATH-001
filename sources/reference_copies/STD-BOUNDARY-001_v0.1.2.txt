@@ -1,0 +1,534 @@
+# 1. DOCUMENT_METADATA
+
+NAME: "BOUNDARY_STATE_AND_LIMIT_CLOSURE_STANDARD"
+IDENTIFIER: "STD-BOUNDARY-001"
+VERSION: "0.1.2"
+STATUS: "DRAFT"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-08"
+COMPATIBILITY: "STSF==7.8.17"
+REVISION_TYPE: "TIGHTENING_REVISION"
+REVISION_SUMMARY: "Tightens promotion gating, binary-validator compatibility, and validated-domain no-silent-expansion controls."
+
+---
+
+# 2. PURPOSE
+
+This standard defines the canonical STSF boundary-state model.
+
+The purpose of the model is to:
+
+- preserve unresolved information,
+- prevent false certainty,
+- reduce semantic drift,
+- support controlled expansion,
+- improve recursive stability,
+- and separate validated structure from unresolved exterior state.
+
+This standard establishes deterministic handling rules for:
+
+- unknown states,
+- unresolved states,
+- unsupported conditions,
+- speculative material,
+- recursive limits,
+- semantic drift,
+- and out-of-domain behavior.
+
+---
+
+# 3. CORE_MODEL
+
+Canonical symbolic form:
+
+```text
+S = X ∪ {∞}
+```
+
+Definitions:
+
+```text
+S = full system space
+X = validated domain
+∞ = symbolic boundary-state container
+```
+
+The symbol `∞` is a symbolic closure marker for unresolved exterior state.
+
+The symbol `∞` MUST NOT be interpreted as:
+
+- numeric infinity,
+- unbounded capability,
+- unbounded recursion,
+- unrestricted expansion,
+- unrestricted execution,
+- infinite authority,
+- score magnitude,
+- or implicit validation.
+
+The boundary-state container exists to preserve unresolved exterior state without collapsing it into validated structure.
+
+---
+
+# 4. CANONICAL_TERMINOLOGY
+
+```text
+Validated Domain:
+The deterministic operational region accepted by the relevant governing validation authority.
+
+Boundary-State:
+Structured unresolved exterior information preserved without false validation.
+
+Promotion:
+A governed transition from boundary-state into validated domain X.
+
+Demotion:
+A governed transition from validated domain X into boundary-state.
+
+Containment:
+Localization of boundary-state scope to the smallest practical deterministic unit.
+
+Boundary Collapse:
+Incorrect treatment of unresolved, unsupported, speculative, or untested material as validated structure.
+
+Boundary Propagation:
+The explicit transfer of boundary-state impact across dependent structures.
+```
+
+---
+
+# 5. AUTHORITY_LIMITATION
+
+STD-BOUNDARY-001 defines boundary-state mechanics only.
+
+This standard MUST NOT be interpreted as granting:
+
+- execution authority,
+- safety approval,
+- certification authority,
+- governance authority,
+- validation authority,
+- deployment approval,
+- or operational permission.
+
+This standard is additive and non-destructive.
+
+It augments existing standards but does not replace governance, safety, validation, certification, repo, execution, or domain-specific authority systems.
+
+Preserving boundary-state material does not imply permission to execute, deploy, certify, rely on, or operationalize that material.
+
+---
+
+# 6. VALIDATED_DOMAIN
+
+The validated domain `X` defines:
+
+- supported behavior,
+- validated structure,
+- approved semantics,
+- accepted execution states,
+- verified evidence,
+- and deterministic operational scope.
+
+A compliant STSF object MUST explicitly define:
+
+```text
+1. What belongs to X.
+2. What does not belong to X.
+3. What occurs at the boundary of X.
+```
+
+Domain-specific standards MAY define additional validation requirements.
+
+Validated domain `X` MUST be explicitly declared, traceable, and authority-bound for the relevant evaluation scope.
+
+Validated domain `X` MUST NOT expand implicitly through repetition, runtime exposure, recursive exposure, unresolved-state accumulation, or repeated reference.
+
+STD-BOUNDARY-001 does not decide what enters `X`; it defines how unresolved exterior state is handled until the relevant authority decides.
+
+---
+
+# 7. BOUNDARY_STATE
+
+Boundary-state material represents information or behavior that has not safely entered validated domain `X`.
+
+Canonical boundary-state categories:
+
+```text
+UNKNOWN
+UNRESOLVED
+UNTESTED
+UNSUPPORTED
+OUT_OF_SCOPE
+AMBIGUOUS
+SPECULATIVE
+CONFLICTING_EVIDENCE
+OVERFLOW
+UNDERFLOW
+SEMANTIC_DRIFT
+VERSION_DRIFT
+REPO_DRIFT
+RECURSIVE_LIMIT
+SAFETY_LIMIT
+DEFERRED
+```
+
+Canonical boundary-state categories are stable shared categories.
+
+Dependent standards MAY define local categories, but local categories MUST NOT redefine or contradict canonical categories.
+
+Additional canonical categories may be added only through governed extension.
+
+---
+
+# 8. BOUNDARY_RULES
+
+## 8.1 Preservation Rule
+
+Boundary-state material MUST NOT be silently erased.
+
+Boundary-state records SHOULD preserve sufficient context to support later review, demotion, promotion, invalidation, or retention.
+
+## 8.2 False-Certainty Rule
+
+Boundary-state material MUST NOT be treated as validated structure without evidence.
+
+## 8.3 Explicit Routing Rule
+
+Boundary-state material MUST be handled through at least one explicit route:
+
+- classified,
+- preserved,
+- routed,
+- deferred,
+- promoted,
+- invalidated,
+- retained,
+- or escalated.
+
+Implicit collapse into validated structure is non-compliant.
+
+## 8.4 Traceability Rule
+
+Boundary-state transitions MUST remain traceable.
+
+## 8.5 Numeric Safety Rule
+
+This standard does not authorize:
+
+- NaN propagation,
+- infinite numeric scoring,
+- unbounded evaluation ranges,
+- or undefined arithmetic behavior.
+
+Numeric systems using this standard MUST remain bounded according to their governing numeric standard.
+
+## 8.6 Local Containment Rule
+
+Boundary-state classification SHOULD be applied at the smallest practical deterministic unit.
+
+Boundary-state material MUST NOT contaminate larger systems unless dependency propagation, safety requirements, governance rules, or validation results require broader classification.
+
+## 8.7 Dependency Propagation Rule
+
+Boundary-state dependencies MUST be explicit when unresolved material affects dependent structures.
+
+Recommended dependency propagation labels:
+
+```text
+LOCAL_BOUNDARY
+INHERITED_BOUNDARY
+TRANSITIVE_BOUNDARY
+```
+
+Definitions:
+
+```text
+LOCAL_BOUNDARY:
+Boundary-state is contained within the directly evaluated object.
+
+INHERITED_BOUNDARY:
+Boundary-state is inherited from an immediate dependency.
+
+TRANSITIVE_BOUNDARY:
+Boundary-state propagates through one or more dependency layers.
+```
+
+## 8.8 Proportionality Rule
+
+Boundary-state classification MUST be proportional, actionable, and operationally useful.
+
+A system SHOULD NOT create boundary-state records that increase operational entropy without improving traceability, safety, validation, or semantic stability.
+
+---
+
+# 9. BOUNDARY_LIFECYCLE
+
+Canonical lifecycle:
+
+```text
+DISCOVERED
+→ CLASSIFIED
+→ PRESERVED
+→ REVIEWED
+→ TESTED
+→ PROMOTED / INVALIDATED / RETAINED
+```
+
+Definitions:
+
+```text
+DISCOVERED:
+Material outside validated domain X was encountered.
+
+CLASSIFIED:
+Boundary-state category assigned.
+
+PRESERVED:
+Boundary-state retained without collapse.
+
+REVIEWED:
+Evidence, risk, and dependency evaluation performed.
+
+TESTED:
+Validation attempt performed.
+
+PROMOTED:
+Boundary-state entered validated domain X.
+
+INVALIDATED:
+Boundary-state disproven or rejected.
+
+RETAINED:
+Boundary-state preserved pending future review.
+```
+
+---
+
+# 10. PROMOTION_AND_DEMOTION_RULES
+
+## 10.1 Promotion Rule
+
+Boundary-state material MUST NOT enter validated domain `X` except through:
+
+- traceable evidence,
+- reproducible validation,
+- deterministic execution,
+- proof,
+- approved construction,
+- governed review,
+- or domain-specific validation authority.
+
+Promotion MUST preserve:
+
+- original boundary history,
+- evidence lineage,
+- promotion rationale,
+- and approving authority when applicable.
+
+## 10.2 Demotion Rule
+
+Validated material MAY be reclassified into boundary-state if later evidence invalidates or weakens:
+
+- compatibility,
+- safety,
+- reproducibility,
+- semantic stability,
+- governance authorization,
+- dependency validity,
+- certification status,
+- or execution reliability.
+
+Demotion MUST preserve the prior validation record and the reason for reclassification.
+
+---
+
+# 11. REQUIRED_OUTPUT_STATES
+
+Compliant validators SHOULD support structured output states.
+
+Canonical states:
+
+```text
+VALIDATED
+INVALIDATED
+BOUNDARY
+UNRESOLVED
+DEFERRED
+PROMOTION_CANDIDATE
+```
+
+Binary-only validation systems MAY remain compatible only when they provide an explicit external route for boundary-state material. Recursive, semantic, runtime, memory, and conformance systems SHOULD support structured boundary output states directly.
+
+---
+
+# 12. SEMANTIC_STABILITY
+
+Stable systems preserve explicit boundaries.
+
+Unstable systems erase or collapse boundaries.
+
+Canonical failure pattern:
+
+```text
+unknown
+→ assumption
+→ repetition
+→ implicit truth
+→ semantic corruption
+```
+
+Canonical stable pattern:
+
+```text
+unknown
+→ boundary-state classification
+→ preservation
+→ evidence routing
+→ controlled promotion
+```
+
+This section is interpretive and does not define a standalone cognition framework.
+
+---
+
+# 13. RECURSIVE_STABILITY
+
+Recursive systems SHOULD preserve unresolved boundary-state information across:
+
+- compression,
+- inference,
+- transformation,
+- replay,
+- synchronization,
+- and expansion cycles.
+
+Failure to preserve boundary-state information may cause:
+
+- recursive drift,
+- hallucination,
+- semantic collapse,
+- repo entropy,
+- unsupported propagation,
+- or unstable convergence.
+
+This section is interpretive and does not override CTI, BRA, ECPS, validator, governance, or domain-specific standards.
+
+---
+
+# 14. REFERENCE_USAGE
+
+Dependent standards SHOULD reference this standard instead of duplicating the entire boundary framework.
+
+Dependent standards SHOULD define only:
+
+- local validated domain X,
+- local boundary-state categories,
+- local propagation behavior,
+- and local promotion requirements.
+
+---
+
+# 15. EXAMPLE_REFERENCE_BLOCK
+
+Example:
+
+```text
+BOUNDARY_MODEL
+
+Reference:
+- STD-BOUNDARY-001
+
+Validated Domain X:
+- supported deterministic audio transforms
+
+Boundary-State Categories:
+- UNSUPPORTED
+- UNTESTED
+- OUT_OF_SCOPE
+
+Promotion Rule:
+- unsupported transforms require validation corpus evidence before promotion.
+```
+
+---
+
+# 16. NON_COMPLIANT_PATTERNS
+
+The following are non-compliant:
+
+```text
+- unknown treated as validated
+- speculative claims presented as proven
+- unsupported execution treated as certified
+- erased unresolved history
+- hidden repo drift
+- implicit semantic reinterpretation
+- recursive unresolved amplification
+- undefined boundary behavior
+- preservation treated as execution approval
+- local boundary categories redefining canonical categories
+```
+
+---
+
+# 17. DESIGN_CONSTRAINTS
+
+This standard MUST remain:
+
+- deterministic,
+- operational,
+- bounded,
+- traceable,
+- implementation-neutral,
+- and non-mystical.
+
+This standard exists to improve:
+
+- semantic stability,
+- controlled expansion,
+- recursive integrity,
+- and long-term structural coherence.
+
+Dependent systems implement policy.
+
+STD-BOUNDARY-001 implements boundary-state mechanics.
+
+---
+
+# 18. FOUNDATIONAL_PRINCIPLE
+
+```text
+Stable systems preserve their boundaries.
+Unstable systems erase them.
+```
+
+---
+
+# 19. CHANGELOG
+
+```text
+v0.1.0:
+- Initial draft.
+- Added core S = X ∪ {∞} model.
+- Added boundary-state categories.
+- Added lifecycle, promotion, semantic stability, and recursive stability sections.
+
+v0.1.1:
+- Added authority limitation.
+- Clarified symbolic infinity usage.
+- Added canonical terminology.
+- Added preservation-versus-permission separation.
+- Added local containment rule.
+- Added dependency propagation rule.
+- Added demotion rule.
+- Added proportionality rule.
+- Added canonical/local category split.
+- Tightened conformance language using MUST, SHOULD, and MAY.
+- Clarified that semantic and recursive stability sections are interpretive.
+
+v0.1.2:
+- Strengthened promotion gating language.
+- Added no-silent-expansion rule for validated domain X.
+- Tightened binary-validator compatibility language.
+```

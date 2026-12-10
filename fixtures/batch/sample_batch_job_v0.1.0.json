@@ -1,0 +1,8 @@
+{
+  "job_id": "SUPERmath-BATCH-SAMPLE-001",
+  "job_version": "0.1.0",
+  "tasks": [
+    {"task_id": "TASK-STATUS-001", "operation": "status", "protected_action": false, "math_gov_token_ref": null},
+    {"task_id": "TASK-DRY-RUN-001", "operation": "validate_surface", "protected_action": false, "math_gov_token_ref": null}
+  ]
+}

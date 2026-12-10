@@ -1,0 +1,969 @@
+# 1. DOCUMENT_METADATA
+NAME: "COMPOSITE_PRIMITIVE_ORDER_GENERATION_STANDARD"
+CATEGORY: "TECHNICAL_SEMANTIC_STANDARD"
+IDENTIFIER: "STD-CPOG-001"
+VERSION: "0.1.8"
+STATUS: "DRAFT"
+AUTHOR: "Robert Michael Holliday"
+AUTHORITATIVE_BODY: "STSF_GOVERNANCE_AUTHORITY"
+LAST_UPDATED: "2026-05-10"
+COMPATIBILITY: "STSF==7.8.17"
+PROFILE_CLAIMS: ["STSF_BASE_PROFILE","STSF_CODEBASE_PROFILE"]
+CANONICAL_REPOSITORY_LAYOUT: ["/standards","/docs","/certification","/validation"]
+CANONICAL_CURRENT_STATE_ARTIFACTS: ["artifacts/composite_primitive_order_generation.ast.json"]
+LINEAGE_NOTE: "STD-CPOG-001 inherits semantic content from historical draft STD-COMPOSITE-ORDER-GENERATION-001_v0.1.2. Version 0.1.0 began the canonical STD-CPOG-001 lineage; later patch versions preserve that lineage while repairing validator-facing structure."
+
+# 2. PURPOSE_SCOPE
+This standard defines a deterministic method for Composite Primitive Order Generation: generating higher-order behavior from verified lower-order primitives through declared composition.
+
+The central rule is that a generated higher-order behavior SHALL be accepted only when the primitive set is declared, the mediator is declared, the composition rule is deterministic, legality checks pass before construction, the order-selection rule is explicit, and validation evidence confirms that the generated behavior matches the declared rule.
+
+This standard exists to prevent vague claims of emergence, composition, intelligence, simulation, or higher-order function. A generated higher-order behavior is valid only when the path from primitive inputs to generated output is recorded and reproducible.
+
+This standard governs:
+- primitive declaration
+- verified primitive status
+- mediator declaration
+- deterministic composition-rule declaration
+- legality checking before generated-behavior acceptance
+- order-selection rule declaration
+- generated-behavior record construction
+- validation evidence requirements
+- profile-specific extensions for mathematical, computational, physical, semantic, and procedural systems
+
+This standard applies to:
+- deterministic math engines
+- symbolic computation systems
+- simulation systems
+- control systems
+- signal processing systems
+- compiler transformations
+- robotics planning systems
+- chemistry and materials modeling systems
+- layered semantic engines
+- AI tool orchestration systems
+- STSF program certification systems
+
+This standard does not require the generated behavior to be physical. It may be mathematical, computational, symbolic, procedural, mechanical, semantic, experimental, or simulation-bound.
+
+This standard does not certify the external truth of a physical claim by itself. It certifies whether the construction record follows deterministic higher-order generation rules.
+
+The seed reference is the hybrid oscillator-spin construction in which two linear spin-dependent forces are composed through a non-commuting spin relationship to generate squeezing, trisqueezing, and quadsqueezing. The seed reference is used as an example of the general pattern, not as a limitation on the scope of this standard.
+
+# 3. DEFINITIONS
+Primitive
+A lower-order operation, object, function, operator, process, signal, transformation, or behavior with declared semantics.
+
+Verified Primitive
+A primitive that has passed its required semantic, structural, and behavioral checks.
+
+Primitive Set
+The complete declared group of primitives participating in one generated-behavior construction.
+
+Mediator
+A declared structure, state space, channel, relation, degree of freedom, intermediate representation, carrier, loop, graph, memory surface, or binding layer through which primitives interact.
+
+Composition Rule
+A deterministic method by which primitives are combined through a mediator to produce a generated behavior.
+
+Legality Check
+A pre-construction test that determines whether a declared composition is allowed.
+
+Order
+The declared degree, level, rank, sequence depth, derivative level, interaction order, semantic layer, control tier, transformation tier, or generated-behavior class selected by a deterministic mapping.
+
+Order-Selection Rule
+A deterministic mapping from declared parameters to generated behavior order.
+
+Generated Behavior
+The higher-order effect, function, state, transformation, signal, rule, operator, semantic operation, program behavior, or procedural behavior produced by valid composition.
+
+Construction Record
+The complete trace of how a generated behavior was produced, including primitive records, mediator records, parameter values, legality checks, order-selection calculations, validation outputs, and failure records.
+
+Validation Record
+Evidence that a construction record was checked against this standard and, where applicable, against a domain profile.
+
+Domain Profile
+A bounded profile that maps the abstract rules of this standard to a specific technical domain.
+
+Domain Profile Record
+A machine-operable record that identifies a domain profile, its allowed primitive types, mediator types, legality predicates, order ranges, validation vectors, and external-claim rules.
+
+Parameter Record
+A machine-operable record that declares one construction parameter, including identifier, name, value, type, unit when applicable, source, and validation status.
+
+Order-Selection Rule Record
+A machine-operable record that declares the deterministic mapping used to select generated-behavior order from parameter records.
+
+Schema Record
+A machine-operable record that declares the required and optional fields for an interface input, output, or failure object.
+
+Normalization Rule Record
+A machine-operable record that declares deterministic canonicalization behavior for identifiers, type labels, parameter labels, units, profile aliases, order labels, Unicode handling, case handling, alias precedence, collision handling, and normalization failure output.
+
+Claim Separation
+The rule that a mathematical or computational construction record SHALL be separated from any external claim that the construction is physically realizable, experimentally demonstrated, safe to deploy, or correct outside its declared profile.
+
+# 4. SYSTEM_OVERVIEW
+This standard describes a construction system with seven deterministic layers.
+
+Layer 1 is the declaration layer. It records the primitive set, mediator, parameters, intended generated behavior, and intended order.
+
+Layer 2 is the normalization layer. It normalizes identifiers, type labels, parameter labels, units when present, profile names, and order values.
+
+Layer 3 is the legality layer. It applies required legality checks before any generated behavior may be accepted.
+
+Layer 4 is the order-selection layer. It maps declared control parameters to a selected order using a deterministic rule.
+
+Layer 5 is the composition layer. It creates the generated-behavior record from primitive, mediator, legality, and order-selection records.
+
+Layer 6 is the validation layer. It checks the generated-behavior record against the declared composition rule and emits a validation record.
+
+Layer 7 is the profile layer. It binds the abstract construction to a specific application domain without weakening the general legality and validation requirements.
+
+The standard pattern is:
+
+primitive set
++ mediator
++ deterministic composition rule
++ legality check
++ order-selection rule
++ validation record
+= generated higher-order behavior
+
+A generated behavior SHALL NOT be accepted merely because it appears after composition. It SHALL be accepted only when the construction record provides deterministic evidence that the declared rule was followed.
+
+# 5. ARCHITECTURE
+The architecture contains the following components.
+
+DECLARATION_COMPONENT
+Declares primitive records, mediator records, parameter records, and intended generated-behavior records.
+
+NORMALIZATION_COMPONENT
+Converts equivalent labels, parameter forms, ordering forms, and profile aliases into canonical record values.
+
+LEGALITY_COMPONENT
+Executes deterministic pre-construction predicates. Failure of a critical legality predicate SHALL stop the construction.
+
+ORDER_SELECTION_COMPONENT
+Computes selected order from declared parameters using the declared order-selection rule.
+
+COMPOSITION_COMPONENT
+Constructs the generated-behavior record from the normalized input records and approved legality results.
+
+VALIDATION_COMPONENT
+Evaluates whether the generated-behavior record satisfies the composition rule, order-selection rule, and profile requirements.
+
+FAILURE_COMPONENT
+Emits deterministic failure records when required declarations are missing, legality checks fail, order selection fails, validation fails, or claim separation is violated.
+
+PROFILE_COMPONENT
+Provides domain-specific primitive types, mediator types, legality predicates, generated-behavior templates, and validation vectors.
+
+The architecture SHALL preserve separation between construction, validation, and external claims. A generated-behavior record may be internally valid while an external physical, safety, performance, or deployment claim remains unverified.
+
+# 6. INTERFACE_DEFINITIONS
+A compliant implementation SHALL provide, directly or through record exchange, the following interfaces.
+
+PRIMITIVE_DECLARATION_INTERFACE
+Input: one primitive record.
+Output: normalized primitive record or failure record.
+Required failure codes: ERR_CPOG_PRIMITIVE_MISSING, ERR_CPOG_PRIMITIVE_INVALID, ERR_CPOG_PRIMITIVE_UNVERIFIED.
+
+MEDIATOR_DECLARATION_INTERFACE
+Input: one mediator record.
+Output: normalized mediator record or failure record.
+Required failure codes: ERR_CPOG_MEDIATOR_MISSING, ERR_CPOG_MEDIATOR_INVALID.
+
+NORMALIZATION_INTERFACE
+Input: construction input records and normalization_rule_record.
+Output: normalized construction input records and normalization audit entries, or failure record.
+Required failure codes: ERR_CPOG_NORMALIZATION_RULE_MISSING, ERR_CPOG_NORMALIZATION_COLLISION, ERR_CPOG_NORMALIZATION_ALIAS_AMBIGUOUS, ERR_CPOG_NORMALIZATION_FAILED.
+
+COMPOSITION_RULE_INTERFACE
+Input: composition rule record, primitive references, mediator reference, parameter records.
+Output: normalized composition rule record or failure record.
+Required failure codes: ERR_CPOG_RULE_MISSING, ERR_CPOG_RULE_NONDETERMINISTIC, ERR_CPOG_RULE_PARAMETER_MISMATCH.
+
+LEGALITY_CHECK_INTERFACE
+Input: primitive records, mediator record, composition rule record, profile constraints.
+Output: legality record.
+Required failure codes: ERR_CPOG_LEGALITY_NOT_CHECKED, ERR_CPOG_LEGALITY_FAILED.
+
+ORDER_SELECTION_INTERFACE
+Input: order-selection rule record and parameter records.
+Output: order-selection record.
+Required failure codes: ERR_CPOG_ORDER_RULE_MISSING, ERR_CPOG_ORDER_RULE_NONDETERMINISTIC, ERR_CPOG_ORDER_OUT_OF_RANGE.
+
+GENERATED_BEHAVIOR_INTERFACE
+Input: primitive records, mediator record, composition rule record, legality record, order-selection record.
+Output: generated-behavior record or failure record.
+Required failure codes: ERR_CPOG_GENERATION_BLOCKED, ERR_CPOG_GENERATED_BEHAVIOR_INVALID.
+
+VALIDATION_INTERFACE
+Input: construction record and profile validation vectors when present.
+Output: validation record.
+Required failure codes: ERR_CPOG_VALIDATION_MISSING, ERR_STSF_CPOG_VALIDATION_FAILED.
+
+CLAIM_SEPARATION_INTERFACE
+Input: construction record and external claims.
+Output: claim-separation record.
+Required failure codes: ERR_CPOG_CLAIM_MIXED_WITH_CONSTRUCTION, ERR_CPOG_UNVERIFIED_EXTERNAL_CLAIM.
+
+local_interface_record:
+  local_interface_id: "IFACE-CPOG-001"
+  purpose: "Expose deterministic composite-order generation records for validation."
+  input_schema_ref: "SCHEMA_CPOG_CONSTRUCTION_INPUT"
+  output_schema_ref: "SCHEMA_CPOG_CONSTRUCTION_RECORD"
+  error_schema_ref: "SCHEMA_CPOG_FAILURE_RECORD"
+  determinism_class: "deterministic"
+  idempotency: "idempotent"
+  side_effect_class: "none"
+
+# 7. DATA_MODELS
+The following machine-operable record forms define the minimum compliant data models.
+
+requirement_record:
+  requirement_id: "REQ-CPOG-001-DETERMINISTIC-GENERATION"
+  statement: "Composite-order generation shall accept generated higher-order behavior only when primitives, mediator, deterministic composition rule, legality checks, order-selection rule, and validation record are present."
+  priority: "CRITICAL"
+  rationale: "The standard exists to prevent untraceable claims of higher-order behavior."
+  testability: "DETERMINISTIC"
+  implementation_class: "record_validation"
+  failure_code: "ERR_STSF_CPOG_VALIDATION_FAILED"
+
+artifact_record:
+  artifact_id: "ART-CPOG-AST"
+  artifact_type: "canonical_ast"
+  required: true
+  path_pattern: "artifacts/composite_primitive_order_generation.ast.json"
+  generation_source: "canonical_ast_json"
+  validation_rule_ids: ["VAL-CPOG-001"]
+
+validation_rule_record:
+  rule_id: "VAL-CPOG-001"
+  severity: "CRITICAL"
+  assertion: "A compliant construction record shall include verified primitive records, a mediator record, normalization_rule_record, normalization_audit_records, deterministic composition rule record, legality records, order-selection record, generated-behavior record, validation record, and claim-separation handling."
+  failure_condition: "Any required record family is absent or a blocking failure record exists."
+  error_code: "ERR_STSF_CPOG_VALIDATION_FAILED"
+
+traceability_record:
+  traceability_id: "TRACE-CPOG-001"
+  source_requirement_id: "REQ-CPOG-001-DETERMINISTIC-GENERATION"
+  target_surface: "construction_record"
+  validation_rule_id: "VAL-CPOG-001"
+  artifact_id: "ART-CPOG-AST"
+
+
+stsf_interface_record:
+  stsf_record_id: "STSF-IFACE-STD-CPOG-001-001"
+  local_record_id: "IFACE-CPOG-001"
+  standard_id: "STD-CPOG-001"
+  standard_version: "0.1.8"
+  record_class: "interface"
+  compliance_profile: "STSF_CODEBASE_PROFILE"
+  alias_policy: "CPOG-local IDs are semantic aliases; STSF wrapper IDs are authoritative for codebase-profile validation."
+
+stsf_validation_rule_record:
+  stsf_record_id: "STSF-VAL-STD-CPOG-001-001"
+  local_record_id: "VAL-CPOG-001"
+  standard_id: "STD-CPOG-001"
+  standard_version: "0.1.8"
+  record_class: "validation_rule"
+  compliance_profile: "STSF_CODEBASE_PROFILE"
+  alias_policy: "CPOG-local validation IDs are semantic aliases; STSF wrapper IDs are authoritative for codebase-profile validation."
+
+stsf_traceability_record:
+  stsf_record_id: "STSF-TRACE-STD-CPOG-001-001"
+  local_record_id: "TRACE-CPOG-001"
+  source_requirement_id: "REQ-CPOG-001-DETERMINISTIC-GENERATION"
+  target_surface: "construction_record"
+  validation_rule_id: "STSF-VAL-STD-CPOG-001-001"
+  local_validation_rule_alias: "VAL-CPOG-001"
+  artifact_id: "ART-CPOG-AST"
+  compliance_profile: "STSF_CODEBASE_PROFILE"
+
+primitive_record:
+  primitive_id: string
+  primitive_type: string
+  primitive_order: integer_or_string
+  semantic_reference: string
+  behavior_reference: string
+  validation_status: enum[VERIFIED, UNVERIFIED, REJECTED]
+  allowed_inputs: list
+  expected_outputs: list
+  failure_conditions: list
+
+mediator_record:
+  mediator_id: string
+  mediator_type: string
+  mediator_semantics: string
+  connection_model: string
+  allowed_interactions: list
+  disallowed_interactions: list
+  validation_status: enum[VERIFIED, UNVERIFIED, REJECTED]
+
+composition_rule_record:
+  rule_id: string
+  rule_name: string
+  input_primitives: list
+  mediator_id: string
+  operation_sequence: list
+  parameter_schema: map
+  legality_checks: list
+  generated_behavior_template: string
+  determinism_status: enum[DETERMINISTIC, NONDETERMINISTIC, UNCHECKED]
+
+parameter_record:
+  parameter_id: string
+  parameter_name: string
+  parameter_type: enum[INTEGER, DECIMAL, STRING, BOOLEAN, ENUM, EXPRESSION, COMPLEX, VECTOR, MATRIX, RECORD]
+  parameter_value: string_or_number_or_map_or_list
+  unit: string_or_null
+  allowed_range: string_or_null
+  source: string
+  required_by_rule_ids: list
+  validation_status: enum[VALID, INVALID, UNCHECKED]
+
+order_selection_rule_record:
+  order_rule_id: string
+  rule_name: string
+  input_parameter_ids: list
+  deterministic_mapping_expression: string
+  mapping_language: enum[PLAIN_TEXT_RULE, ARITHMETIC_EXPRESSION, SYMBOLIC_EXPRESSION, TABLE_LOOKUP, PROFILE_DEFINED]
+  selected_order_output_field: string
+  allowed_order_range: string
+  determinism_status: enum[DETERMINISTIC, NONDETERMINISTIC, UNCHECKED]
+  failure_codes: list
+
+domain_profile_record:
+  profile_id: string
+  profile_name: string
+  profile_version: string
+  domain_class: string
+  allowed_primitive_types: list
+  allowed_mediator_types: list
+  required_legality_predicates: list
+  allowed_order_range: string
+  validation_vector_refs: list
+  external_claim_policy: enum[CONSTRUCTION_ONLY, PROFILE_VALIDATED_CLAIMS_ALLOWED, EXTERNAL_VALIDATION_REQUIRED]
+  weakening_general_requirements_allowed: false
+
+normalization_rule_record:
+  normalization_rule_id: string
+  rule_name: string
+  normalization_scope: list
+  unicode_form: enum[NFC, NFKC]
+  case_rule: enum[CASE_PRESERVE, CASE_FOLD_ASCII, CASE_FOLD_UNICODE]
+  whitespace_rule: enum[TRIM_EDGES, COLLAPSE_INTERNAL_ASCII_SPACE, PRESERVE]
+  identifier_character_policy: string
+  alias_resolution_order: list
+  precedence_order: list
+  collision_policy: enum[FAIL_CLOSED, PROFILE_DECLARED_TIEBREAK, EXPLICIT_ALIAS_REQUIRED]
+  unknown_alias_policy: enum[FAIL_CLOSED, PRESERVE_WITH_WARNING]
+  emitted_audit_fields: list
+  failure_codes: list
+
+normalization_rule_record_canonical:
+  normalization_rule_id: "NORM-CPOG-CANONICAL-001"
+  rule_name: "canonical_cpog_normalization"
+  normalization_scope: ["record_ids", "primitive_references", "mediator_references", "type_labels", "parameter_labels", "unit_labels", "profile_names", "order_labels"]
+  unicode_form: NFC
+  case_rule: CASE_PRESERVE
+  whitespace_rule: TRIM_EDGES
+  identifier_character_policy: "Identifiers SHALL use declared ASCII identifier text after Unicode NFC normalization; non-ASCII semantic labels MAY be preserved only in descriptive fields and SHALL NOT be used as canonical record identifiers unless the active domain profile explicitly allows them."
+  alias_resolution_order: ["standard_declared_alias", "domain_profile_declared_alias", "construction_record_declared_alias"]
+  precedence_order: ["exact_identifier_match", "standard_alias_match", "profile_alias_match", "construction_alias_match", "failure"]
+  collision_policy: FAIL_CLOSED
+  unknown_alias_policy: FAIL_CLOSED
+  emitted_audit_fields: ["source_value", "normalized_value", "rule_id", "alias_source", "collision_status"]
+  failure_codes: ["ERR_CPOG_NORMALIZATION_RULE_MISSING", "ERR_CPOG_NORMALIZATION_COLLISION", "ERR_CPOG_NORMALIZATION_ALIAS_AMBIGUOUS", "ERR_CPOG_NORMALIZATION_FAILED"]
+
+schema_record_type:
+  schema_id: string
+  schema_name: string
+  schema_purpose: string
+  required_fields: list
+  optional_fields: list
+  field_constraints: map
+  emitted_failure_codes: list
+
+schema_record_input:
+  schema_id: "SCHEMA_CPOG_CONSTRUCTION_INPUT"
+  schema_name: "CPOG construction input schema"
+  schema_purpose: "Defines the minimum input object required to attempt composite-order generation."
+  required_fields: ["primitive_records", "mediator_record", "normalization_rule_record", "composition_rule_record", "order_selection_rule_record", "parameter_records"]
+  optional_fields: ["domain_profile_record", "external_claims", "requested_generated_behavior"]
+  field_constraints:
+    primitive_records: "non_empty_list_of_primitive_record"
+    mediator_record: "one_mediator_record"
+    normalization_rule_record: "one_deterministic_normalization_rule_record"
+    composition_rule_record: "one_deterministic_composition_rule_record"
+    order_selection_rule_record: "one_deterministic_order_selection_rule_record"
+    parameter_records: "list_of_parameter_record"
+    domain_profile_record: "absent_or_one_domain_profile_record"
+  emitted_failure_codes: ["ERR_CPOG_PRIMITIVE_MISSING", "ERR_CPOG_MEDIATOR_MISSING", "ERR_CPOG_NORMALIZATION_RULE_MISSING", "ERR_CPOG_RULE_MISSING", "ERR_CPOG_ORDER_RULE_MISSING"]
+
+schema_record_output:
+  schema_id: "SCHEMA_CPOG_CONSTRUCTION_RECORD"
+  schema_name: "CPOG construction output schema"
+  schema_purpose: "Defines the accepted output object for valid or attempted composite-order generation."
+  required_fields: ["record_id", "standard_id", "standard_version", "primitive_records", "mediator_record", "normalization_rule_record", "normalization_audit_records", "composition_rule_record", "parameter_records", "order_selection_rule_record", "legality_records", "order_selection_record", "generated_behavior_record", "validation_record", "claim_separation_record", "failure_records"]
+  optional_fields: ["domain_profile_record", "profile_validation_outputs", "external_claims"]
+  field_constraints:
+    failure_records: "empty_when_accepted_or_contains_blocking_failure_when_rejected"
+    validation_record: "PASS_required_for_accepted_generated_behavior"
+    claim_separation_record: "required_for_every_construction_record; use external_claim_validation_status NOT_CLAIMED when no external claims are present"
+  emitted_failure_codes: ["ERR_CPOG_GENERATED_BEHAVIOR_INVALID", "ERR_CPOG_VALIDATION_MISSING", "ERR_STSF_CPOG_VALIDATION_FAILED"]
+
+schema_record_failure:
+  schema_id: "SCHEMA_CPOG_FAILURE_RECORD"
+  schema_name: "CPOG failure schema"
+  schema_purpose: "Defines deterministic failure output when construction cannot be accepted."
+  required_fields: ["failure_id", "failure_code", "failure_severity", "failure_location", "failure_reason", "blocking_status"]
+  optional_fields: ["source_record_id", "remediation_hint"]
+  field_constraints:
+    failure_code: "one_of_declared_CPOG_failure_modes"
+    failure_severity: "CRITICAL_or_MAJOR_when_blocking_status_is_BLOCKING"
+    blocking_status: "BLOCKING_or_NON_BLOCKING"
+  emitted_failure_codes: ["ERR_STSF_CPOG_VALIDATION_FAILED"]
+
+normalization_audit_record:
+  audit_id: string
+  source_field: string
+  source_value: string
+  normalized_value: string
+  normalization_rule_id: string
+  alias_source: enum[NONE, STANDARD, DOMAIN_PROFILE, CONSTRUCTION_RECORD]
+  collision_status: enum[NO_COLLISION, COLLISION_DETECTED]
+  pass_or_fail: enum[PASS, FAIL]
+
+legality_record:
+  legality_check_id: string
+  checked_condition: string
+  expected_result: string
+  actual_result: string
+  pass_or_fail: enum[PASS, FAIL]
+  failure_reason_when_applicable: string
+
+order_selection_record:
+  order_rule_id: string
+  input_parameters: map
+  deterministic_mapping: string
+  selected_order: integer_or_string
+  allowed_order_range: string
+  pass_or_fail: enum[PASS, FAIL]
+
+behavior_record:
+  behavior_id: string
+  behavior_type: string
+  source_primitive_ids: list
+  mediator_id: string
+  composition_rule_id: string
+  selected_order: integer_or_string
+  expected_behavior: string
+  validation_reference: string
+  claim_scope: enum[CONSTRUCTION_ONLY, PROFILE_VALIDATED, EXTERNAL_CLAIM_ATTACHED]
+
+construction_record:
+  record_id: string
+  standard_id: string
+  standard_version: string
+  system_id: string
+  construction_name: string
+  construction_version: string
+  creation_time: string
+  author_or_generator: string
+  primitive_records: list
+  mediator_record: map
+  normalization_rule_record: map
+  normalization_audit_records: list
+  composition_rule_record: map
+  parameter_records: list
+  order_selection_rule_record: map
+  legality_records: list
+  order_selection_record: map
+  generated_behavior_record: map
+  validation_record: map
+  claim_separation_record: map
+  domain_profile_record: map_or_null
+  failure_records: list
+
+validation_record:
+  validation_id: string
+  construction_record_id: string
+  profile_id: string
+  checks_executed: list
+  checks_passed: list
+  checks_failed: list
+  validation_status: enum[PASS, FAIL]
+  validation_evidence: list
+
+failure_record:
+  failure_id: string
+  failure_code: string
+  failure_severity: enum[CRITICAL, MAJOR, MINOR, INFORMATIONAL]
+  failure_location: string
+  failure_reason: string
+  blocking_status: enum[BLOCKING, NON_BLOCKING]
+
+claim_separation_record:
+  claim_record_id: string
+  construction_record_id: string
+  construction_claim: string
+  external_claims: list
+  external_claim_validation_status: enum[NOT_CLAIMED, UNVERIFIED, VERIFIED_BY_PROFILE]
+  pass_or_fail: enum[PASS, FAIL]
+
+Claim separation is mandatory for every construction record. When external_claims is empty or absent, the claim_separation_record SHALL declare external_claim_validation_status: NOT_CLAIMED and pass_or_fail: PASS. When external_claims is present, the claim_separation_record SHALL distinguish construction evidence from external validation evidence.
+
+# 8. ALGORITHMIC_FORMALISM
+A compliant construction engine SHALL execute the following algorithm.
+
+Algorithm CPOG-001: Deterministic Higher-Order Behavior Generation
+
+Input:
+- primitive_records
+- mediator_record
+- normalization_rule_record
+- composition_rule_record
+- order_selection_rule_record
+- parameter_records
+- optional domain_profile
+
+Output:
+- construction_record with generated_behavior_record when valid
+- failure_record when invalid
+
+Steps:
+1. Verify that every primitive record is present.
+2. Verify that every primitive required for certified construction has validation_status equal to VERIFIED.
+3. Verify that the mediator record is present and has validation_status equal to VERIFIED when the profile requires mediator verification.
+4. Verify that the composition rule record is present.
+5. Verify that the composition rule has determinism_status equal to DETERMINISTIC.
+6. Verify that a normalization_rule_record is present. If absent, emit a blocking failure record and stop.
+7. Normalize identifiers, primitive references, mediator references, type labels, parameter labels, units, profile names, and order labels using the declared normalization_rule_record.
+8. Resolve aliases in this precedence order: exact identifier match, standard-declared alias, domain-profile-declared alias, construction-record-declared alias, failure.
+9. Apply Unicode, case, whitespace, and identifier character rules exactly as declared by the normalization_rule_record.
+10. If normalization creates a collision, ambiguous alias, unknown alias, or unrepresentable canonical value, emit a blocking failure record and stop.
+11. Emit normalization_audit_records for every normalized field.
+12. Execute all required legality checks before generated-behavior acceptance.
+13. If any critical legality check fails, emit a blocking failure record and stop.
+14. Execute the order-selection rule.
+15. If selected order is outside the allowed range, emit a blocking failure record and stop.
+16. Construct the generated-behavior record from source primitive records, mediator record, composition rule record, legality records, and order-selection record.
+17. Validate the generated-behavior record against the declared generated_behavior_template.
+18. Execute profile-specific validation vectors when a profile is declared.
+19. Emit validation record.
+20. Apply claim-separation check for every construction record. If no external claims are present, emit a claim_separation_record with external_claim_validation_status equal to NOT_CLAIMED and pass_or_fail equal to PASS.
+21. Accept generated behavior only when the validation record passes and no blocking failure record exists.
+
+Seed Example Formalism:
+Under the hybrid oscillator-spin reference profile, two lower-order linear spin-dependent force primitives are composed through a spin mediator. The legality condition requires the spin components to be non-commuting. The order-selection rule maps m and n through m = 1 - n. The generated behavior is an nth-order generalized squeezing interaction. This seed demonstrates that a deterministic composition rule can select second-, third-, and fourth-order generated behavior from lower-order primitives.
+
+Compact Seed Example Construction Record:
+construction_record:
+  record_id: "CPOG-SEED-HYBRID-OSCILLATOR-SPIN-001"
+  standard_id: "STD-CPOG-001"
+  standard_version: "0.1.8"
+  system_id: "hybrid_oscillator_spin_reference_profile"
+  construction_name: "linear_spin_dependent_forces_to_nth_order_generalized_squeezing"
+  construction_version: "seed_example_001"
+  primitive_records:
+    - primitive_id: "SDF-PRIMITIVE-ALPHA"
+      primitive_type: "linear_spin_dependent_force"
+      primitive_order: 1
+      semantic_reference: "spin_dependent_linear_bosonic_interaction"
+      behavior_reference: "conditional_oscillator_displacement"
+      validation_status: VERIFIED
+      allowed_inputs: ["oscillator_creation_operator", "oscillator_annihilation_operator", "spin_operator_sigma_alpha", "detuning_delta", "phase_phi_alpha"]
+      expected_outputs: ["spin_conditioned_linear_displacement"]
+      failure_conditions: ["missing_operator", "invalid_detuning", "unverified_spin_basis"]
+    - primitive_id: "SDF-PRIMITIVE-ALPHA-PRIME"
+      primitive_type: "linear_spin_dependent_force"
+      primitive_order: 1
+      semantic_reference: "spin_dependent_linear_bosonic_interaction"
+      behavior_reference: "conditional_oscillator_displacement"
+      validation_status: VERIFIED
+      allowed_inputs: ["oscillator_creation_operator", "oscillator_annihilation_operator", "spin_operator_sigma_alpha_prime", "detuning_m_delta", "phase_phi_alpha_prime"]
+      expected_outputs: ["spin_conditioned_linear_displacement"]
+      failure_conditions: ["missing_operator", "invalid_detuning", "unverified_spin_basis"]
+  mediator_record:
+    mediator_id: "SPIN-MEDIATOR-001"
+    mediator_type: "non_commuting_spin_degree_of_freedom"
+    mediator_semantics: "spin operators mediate effective bosonic interaction through non-commuting composition"
+    connection_model: "two linear SDF primitives share oscillator mode and act through declared spin operators"
+    allowed_interactions: ["non_commuting_spin_operator_pair"]
+    disallowed_interactions: ["commuting_spin_operator_pair_for_generated_squeezing"]
+    validation_status: VERIFIED
+  normalization_rule_record:
+    normalization_rule_id: "NORM-CPOG-CANONICAL-001"
+    rule_name: "canonical_cpog_normalization"
+    normalization_scope: ["record_ids", "primitive_references", "mediator_references", "type_labels", "parameter_labels", "unit_labels", "profile_names", "order_labels"]
+    unicode_form: NFC
+    case_rule: CASE_PRESERVE
+    whitespace_rule: TRIM_EDGES
+    identifier_character_policy: "Identifiers SHALL use declared ASCII identifier text after Unicode NFC normalization; non-ASCII semantic labels MAY be preserved only in descriptive fields and SHALL NOT be used as canonical record identifiers unless the active domain profile explicitly allows them."
+    alias_resolution_order: ["standard_declared_alias", "domain_profile_declared_alias", "construction_record_declared_alias"]
+    precedence_order: ["exact_identifier_match", "standard_alias_match", "profile_alias_match", "construction_alias_match", "failure"]
+    collision_policy: FAIL_CLOSED
+    unknown_alias_policy: FAIL_CLOSED
+    emitted_audit_fields: ["source_value", "normalized_value", "rule_id", "alias_source", "collision_status"]
+    failure_codes: ["ERR_CPOG_NORMALIZATION_RULE_MISSING", "ERR_CPOG_NORMALIZATION_COLLISION", "ERR_CPOG_NORMALIZATION_ALIAS_AMBIGUOUS", "ERR_CPOG_NORMALIZATION_FAILED"]
+  normalization_audit_records:
+    - audit_id: "NORM-AUDIT-SEED-001"
+      source_field: "primitive_records.primitive_id"
+      source_value: "SDF-PRIMITIVE-ALPHA"
+      normalized_value: "SDF-PRIMITIVE-ALPHA"
+      normalization_rule_id: "NORM-CPOG-CANONICAL-001"
+      alias_source: NONE
+      collision_status: NO_COLLISION
+      pass_or_fail: PASS
+    - audit_id: "NORM-AUDIT-SEED-002"
+      source_field: "mediator_record.mediator_id"
+      source_value: "SPIN-MEDIATOR-001"
+      normalized_value: "SPIN-MEDIATOR-001"
+      normalization_rule_id: "NORM-CPOG-CANONICAL-001"
+      alias_source: NONE
+      collision_status: NO_COLLISION
+      pass_or_fail: PASS
+    - audit_id: "NORM-AUDIT-SEED-003"
+      source_field: "order_selection_rule_record.order_rule_id"
+      source_value: "ORDER-RULE-M-EQUALS-ONE-MINUS-N"
+      normalized_value: "ORDER-RULE-M-EQUALS-ONE-MINUS-N"
+      normalization_rule_id: "NORM-CPOG-CANONICAL-001"
+      alias_source: NONE
+      collision_status: NO_COLLISION
+      pass_or_fail: PASS
+  parameter_records:
+    - parameter_id: "PARAM-N"
+      parameter_name: "generated_order_n"
+      parameter_type: INTEGER
+      parameter_value: 4
+      unit: null
+      allowed_range: "n >= 2"
+      source: "declared_target_order"
+      required_by_rule_ids: ["ORDER-RULE-M-EQUALS-ONE-MINUS-N"]
+      validation_status: VALID
+    - parameter_id: "PARAM-M"
+      parameter_name: "relative_detuning_multiplier_m"
+      parameter_type: INTEGER
+      parameter_value: -3
+      unit: null
+      allowed_range: "integer"
+      source: "computed_from_m_equals_1_minus_n"
+      required_by_rule_ids: ["ORDER-RULE-M-EQUALS-ONE-MINUS-N"]
+      validation_status: VALID
+  composition_rule_record:
+    rule_id: "COMPOSE-SDF-NONCOMMUTING-001"
+    rule_name: "compose_two_linear_sdf_primitives_through_non_commuting_spin_mediator"
+    input_primitives: ["SDF-PRIMITIVE-ALPHA", "SDF-PRIMITIVE-ALPHA-PRIME"]
+    mediator_id: "SPIN-MEDIATOR-001"
+    operation_sequence: ["declare_primitives", "verify_non_commutation", "apply_relative_detuning_rule", "construct_effective_nth_order_behavior"]
+    parameter_schema: {"n": "integer >= 2", "m": "integer", "delta": "nonzero detuning"}
+    legality_checks: ["LEGALITY-NONCOMMUTING-SPIN-001"]
+    generated_behavior_template: "nth_order_generalized_squeezing_interaction"
+    determinism_status: DETERMINISTIC
+  order_selection_rule_record:
+    order_rule_id: "ORDER-RULE-M-EQUALS-ONE-MINUS-N"
+    rule_name: "hybrid_oscillator_spin_relative_detuning_order_selection"
+    input_parameter_ids: ["PARAM-N", "PARAM-M"]
+    deterministic_mapping_expression: "m = 1 - n"
+    mapping_language: ARITHMETIC_EXPRESSION
+    selected_order_output_field: "selected_order"
+    allowed_order_range: "n >= 2 for generalized construction profile"
+    determinism_status: DETERMINISTIC
+    failure_codes: ["ERR_CPOG_ORDER_RULE_MISSING", "ERR_CPOG_ORDER_RULE_NONDETERMINISTIC", "ERR_CPOG_ORDER_OUT_OF_RANGE"]
+  legality_records:
+    - legality_check_id: "LEGALITY-NONCOMMUTING-SPIN-001"
+      checked_condition: "commutator(sigma_alpha, sigma_alpha_prime) != 0"
+      expected_result: "nonzero_commutator"
+      actual_result: "nonzero_commutator"
+      pass_or_fail: PASS
+      failure_reason_when_applicable: "none"
+  order_selection_record:
+    order_rule_id: "ORDER-RULE-M-EQUALS-ONE-MINUS-N"
+    input_parameters: {"n": 4, "m": -3}
+    deterministic_mapping: "m = 1 - n"
+    selected_order: 4
+    allowed_order_range: "n >= 2"
+    pass_or_fail: PASS
+  generated_behavior_record:
+    behavior_id: "GENERATED-QUADSQUEEZING-REFERENCE-001"
+    behavior_type: "fourth_order_generalized_squeezing"
+    source_primitive_ids: ["SDF-PRIMITIVE-ALPHA", "SDF-PRIMITIVE-ALPHA-PRIME"]
+    mediator_id: "SPIN-MEDIATOR-001"
+    composition_rule_id: "COMPOSE-SDF-NONCOMMUTING-001"
+    selected_order: 4
+    expected_behavior: "quadsqueezing_reference_behavior"
+    validation_reference: "seed_reference_profile_validation"
+    claim_scope: CONSTRUCTION_ONLY
+  validation_record:
+    validation_id: "VALIDATION-SEED-001"
+    construction_record_id: "CPOG-SEED-HYBRID-OSCILLATOR-SPIN-001"
+    profile_id: "HYBRID_OSCILLATOR_SPIN_REFERENCE_PROFILE"
+    checks_executed: ["primitive_presence", "primitive_verified", "mediator_presence", "non_commutation", "order_rule", "generated_behavior_template"]
+    checks_passed: ["primitive_presence", "primitive_verified", "mediator_presence", "non_commutation", "order_rule", "generated_behavior_template"]
+    checks_failed: []
+    validation_status: PASS
+    validation_evidence: ["seed_reference_demonstrates_n_2_n_3_n_4_order_selection_pattern"]
+  claim_separation_record:
+    claim_record_id: "CLAIM-SEPARATION-SEED-001"
+    construction_record_id: "CPOG-SEED-HYBRID-OSCILLATOR-SPIN-001"
+    construction_claim: "record demonstrates CPOG construction pattern only"
+    external_claims: []
+    external_claim_validation_status: NOT_CLAIMED
+    pass_or_fail: PASS
+  failure_records: []
+
+Generalization Rule:
+A domain profile MAY replace the seed primitive, mediator, and order-selection rule, but it SHALL NOT remove the requirements for primitive declaration, mediator declaration, deterministic rule declaration, legality-before-generation, validation record emission, and claim separation.
+
+# 9. DEPENDENCIES
+This standard depends on:
+- STSF v7.8.17 section structure and metadata rules
+- deterministic record extraction
+- deterministic validation of required fields
+- domain-profile definitions when profile-specific behavior is claimed
+
+This standard may reference:
+- PRG program bindings for executable implementations
+- STSF semantic documents for primitive semantics
+- behavior-vector validation records
+- external scientific or technical sources used as seed examples
+
+This standard does not depend on:
+- a specific programming language
+- a specific laboratory platform
+- a specific quantum system
+- a specific simulation engine
+- a specific AI model
+- a specific compiler architecture
+
+Profile dependencies SHALL be declared by the profile that uses this standard.
+
+# 10. CONSTRAINTS
+The following constraints are mandatory.
+
+CPOG-CONSTRAINT-001
+A generated behavior SHALL NOT be accepted when any required primitive is undeclared.
+
+CPOG-CONSTRAINT-002
+A generated behavior SHALL NOT be certified when any required primitive is unverified, unless the resulting record is explicitly marked as exploratory and non-certified.
+
+CPOG-CONSTRAINT-003
+A generated behavior SHALL NOT be accepted when the mediator is undeclared.
+
+CPOG-CONSTRAINT-004
+A generated behavior SHALL NOT be accepted when the composition rule is missing or nondeterministic.
+
+CPOG-CONSTRAINT-005
+Legality checks SHALL be executed before generated-behavior acceptance.
+
+CPOG-CONSTRAINT-006
+The order-selection rule SHALL be deterministic and reproducible from the construction record.
+
+CPOG-CONSTRAINT-007
+A generated behavior SHALL include a generated-behavior record.
+
+CPOG-CONSTRAINT-008
+A compliant construction SHALL include a validation record.
+
+CPOG-CONSTRAINT-009
+A construction record SHALL separate internal construction validity from external physical, safety, performance, or deployment claims.
+
+CPOG-CONSTRAINT-010
+A domain profile SHALL NOT weaken the general requirements of this standard.
+
+CPOG-CONSTRAINT-011
+A compliant construction SHALL declare and apply a normalization_rule_record before legality checks, order selection, generated-behavior construction, or validation.
+
+CPOG-CONSTRAINT-012
+Normalization SHALL fail closed when canonicalization creates a collision, ambiguous alias, unknown alias, or unrepresentable canonical value, unless a domain profile explicitly declares a deterministic tie-break rule that does not weaken this standard.
+
+# 11. FAILURE_MODES
+The following failure modes are normative.
+
+ERR_CPOG_PRIMITIVE_MISSING
+A required primitive record is absent.
+
+ERR_CPOG_PRIMITIVE_INVALID
+A primitive record is malformed or lacks required fields.
+
+ERR_CPOG_PRIMITIVE_UNVERIFIED
+A primitive required for certified construction is not verified.
+
+ERR_CPOG_MEDIATOR_MISSING
+A mediator record is absent.
+
+ERR_CPOG_MEDIATOR_INVALID
+A mediator record is malformed or lacks required fields.
+
+ERR_CPOG_RULE_MISSING
+A composition rule record is absent.
+
+ERR_CPOG_RULE_NONDETERMINISTIC
+The composition rule cannot produce reproducible output from the same inputs.
+
+ERR_CPOG_RULE_PARAMETER_MISMATCH
+Declared parameters do not match the composition rule parameter schema.
+
+ERR_CPOG_NORMALIZATION_RULE_MISSING
+A required normalization_rule_record is absent.
+
+ERR_CPOG_NORMALIZATION_COLLISION
+Two or more source values normalize to the same canonical value without a deterministic permitted resolution.
+
+ERR_CPOG_NORMALIZATION_ALIAS_AMBIGUOUS
+An alias can resolve to more than one canonical value.
+
+ERR_CPOG_NORMALIZATION_FAILED
+A required field cannot be normalized under the declared normalization rule.
+
+ERR_CPOG_LEGALITY_NOT_CHECKED
+Generated behavior was attempted before required legality checks were executed.
+
+ERR_CPOG_LEGALITY_FAILED
+A required legality check failed.
+
+ERR_CPOG_ORDER_RULE_MISSING
+The order-selection rule is absent.
+
+ERR_CPOG_ORDER_RULE_NONDETERMINISTIC
+The order-selection rule cannot be reproduced from construction-record inputs.
+
+ERR_CPOG_ORDER_OUT_OF_RANGE
+The selected order is outside the allowed range.
+
+ERR_CPOG_GENERATION_BLOCKED
+Generated behavior construction was blocked by a prior failure.
+
+ERR_CPOG_GENERATED_BEHAVIOR_INVALID
+The generated-behavior record does not match the declared template.
+
+ERR_CPOG_VALIDATION_MISSING
+No validation record was emitted.
+
+ERR_STSF_CPOG_VALIDATION_FAILED
+Validation did not pass.
+
+ERR_CPOG_CLAIM_MIXED_WITH_CONSTRUCTION
+A construction record improperly treats an unverified external claim as if it were construction evidence.
+
+ERR_CPOG_UNVERIFIED_EXTERNAL_CLAIM
+An external claim is attached without profile validation or supporting evidence.
+
+# 12. SECURITY_CONSIDERATIONS
+This standard treats uncontrolled composition as a reliability and safety risk.
+
+A compliant implementation SHALL reject generated behavior when legality checks are skipped, when nondeterministic rules are used, or when unverified primitives are presented as certified primitives.
+
+A compliant implementation SHALL preserve claim separation. A valid construction record SHALL NOT be used as proof that a generated behavior is safe, physically realizable, experimentally demonstrated, production-ready, or suitable for deployment unless the relevant external claim is separately validated.
+
+A compliant implementation SHOULD protect construction records against tampering because altered primitive records, mediator records, legality records, or order-selection records can create false certification evidence.
+
+A compliant implementation SHOULD log failure records for rejected compositions so that invalid constructions can be audited.
+
+A compliant implementation SHOULD avoid executing generated behavior in an operational environment until the generated behavior has passed the required profile-specific validation.
+
+# 13. VALIDATION_CRITERIA
+A document claiming compliance with this standard SHALL satisfy the following criteria.
+
+VC-CPOG-001
+The document contains the required STSF metadata fields.
+
+VC-CPOG-002
+The document follows the fifteen-section STSF structure required by STSF v7.8.17.
+
+VC-CPOG-003
+The document defines primitive, mediator, composition rule, legality check, order-selection rule, generated behavior, construction record, validation record, and claim separation terms.
+
+VC-CPOG-004
+The document defines machine-operable record structures for primitive records, mediator records, composition rule records, parameter records, order-selection rule records, legality records, order-selection records, generated behavior records, domain profile records, schema records, construction records, validation records, failure records, and claim-separation records.
+
+VC-CPOG-004A
+The document defines normalization_rule_record and normalization_audit_record structures with deterministic precedence, alias resolution, Unicode handling, case handling, collision handling, and failure behavior.
+
+VC-CPOG-005
+The document defines a deterministic construction algorithm.
+
+VC-CPOG-006
+The document defines failure modes for missing primitives, missing mediator, missing rule, failed legality checks, failed order selection, failed validation, and claim separation violation.
+
+VC-CPOG-007
+A construction implementation claiming compliance SHALL reject a generated behavior when required legality checks fail.
+
+VC-CPOG-008
+A construction implementation claiming compliance SHALL reject certified generated behavior when required primitives are unverified.
+
+VC-CPOG-009
+A construction implementation claiming compliance SHALL emit a validation record for accepted generated behavior.
+
+VC-CPOG-010
+A construction implementation claiming compliance SHALL preserve separation between construction validity and external claims.
+
+VC-CPOG-011
+The document defines schema records for SCHEMA_CPOG_CONSTRUCTION_INPUT, SCHEMA_CPOG_CONSTRUCTION_RECORD, and SCHEMA_CPOG_FAILURE_RECORD.
+
+VC-CPOG-012
+The document provides at least one compact construction-record example that separates the general standard from a domain-specific seed instantiation.
+
+CPOG compliance levels are construction-record compliance levels for this standard only. They SHALL NOT be treated as STD-TOOL program certification levels, PRG certification levels, or LEVEL_7_FUNCTIONAL program status unless a separate PRG/STSF program-certification record explicitly binds them.
+
+Minimum CPOG construction compliance classification:
+- CPOG_LEVEL_0_UNSTRUCTURED: no construction record present
+- CPOG_LEVEL_1_DECLARED: primitive and mediator records present
+- CPOG_LEVEL_2_RULED: deterministic composition rule present
+- CPOG_LEVEL_3_LEGALITY_CHECKED: legality checks executed before generation
+- CPOG_LEVEL_4_ORDER_SELECTED: deterministic order-selection record present
+- CPOG_LEVEL_5_GENERATED: generated-behavior record present
+- CPOG_LEVEL_6_VALIDATED: validation record passes
+- CPOG_LEVEL_7_PROFILE_BOUND: domain profile validation passes
+- CPOG_LEVEL_8_CLAIM_SEPARATED: external claims are separated or independently validated
+
+# 14. IMPLEMENTATION_GUIDELINES
+This section is non-normative guidance.
+
+A minimal implementation should begin by validating record presence and deterministic ordering before attempting domain-specific simulation.
+
+A deterministic math engine can use this standard to construct and reject operator compositions. It should implement primitive records, commutator or compatibility checks, order-rule validation, generated behavior records, and behavior-vector execution.
+
+A simulation engine can use this standard to ensure that simulated higher-order effects are tied to declared primitive operations and profile-specific validation vectors.
+
+A compiler can use this standard to record transformations where lower-order operations are composed into higher-order optimization behavior. The compiler profile should declare intermediate representation constraints and equivalence checks.
+
+A robotics or control system can use this standard to record how primitive control actions are composed through a mediator such as a control loop, state estimator, or constraint graph.
+
+An AI tool orchestration system can use this standard to record how smaller verified tool actions are composed into higher-order workflows. The orchestration profile should declare tool contracts, legality checks, order-selection rules, and failure handling.
+
+A STSF program-certification system can use this standard to explain the path from packaged program, to semantic binding, to behavior vectors, to functional certification.
+
+For the hybrid oscillator-spin seed example, the construction should be treated as a reference profile. Its useful general lesson is deterministic higher-order behavior from lower-order verified primitives through a declared mediator and legality rule.
+
+# 15. VERSIONING_POLICY
+Version 0.1.8 resolves CTI inspection issues 008 through 014 by aligning normalization record fields, updating the seed example audit records, adding normalization_rule_record to algorithm and input-schema requirements, converting the local interface record into a non-framework-facing local alias record, updating validation assertions, ordering version notes, and clarifying lineage language.
+
+Version 0.1.7 aligns the compact seed example with the current required construction schema by adding normalization_rule_record and normalization_audit_records.
+
+Version 0.1.6 defines deterministic normalization through normalization_rule_record, normalization audit records, normalization failure modes, and pre-legality normalization ordering.
+
+Version 0.1.5 resolves claim-separation schema ambiguity by requiring claim_separation_record on every construction record, including construction-only records with NOT_CLAIMED external-claim status.
+
+Version 0.1.4 corrects STSF_CODEBASE_PROFILE handling by adding STSF-compatible wrapper records for interface, validation-rule, and traceability records while preserving CPOG-local IDs as semantic aliases.
+
+Version 0.1.3 repairs document-wide version consistency after the STSF-priority profile fix.
+
+Version 0.1.2 applies STSF-priority handling for codebase-profile-facing records.
+
+Version 0.1.1 corrects the first seed-example version mismatch found after canonicalization.
+
+Version 0.1.0 is the first canonical release under identifier STD-CPOG-001. It inherits semantic content from historical draft STD-COMPOSITE-ORDER-GENERATION-001_v0.1.2 and begins the canonical STD-CPOG-001 lineage.
+
+The prior draft lineage is preserved as historical development evidence only. Future references to this standard SHALL use STD-CPOG-001 unless explicitly discussing historical draft artifacts.
+
+Patch versions SHALL repair wording, metadata, examples, and validator-facing structure without changing the core compliance model.
+
+Minor versions MAY add new record fields, validation levels, profile examples, or implementation guidance while preserving backward traceability.
+
+Major versions SHALL be used for incompatible changes to the core construction model, required records, compliance levels, or validation semantics.

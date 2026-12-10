@@ -1,0 +1,9 @@
+# CTI Status Language Repair v0.2.1
+
+Repair target: ISSUE_SOLUTION_REGISTER status wording.
+
+Problem corrected: prior package language could imply all 125 issues were fully implemented.
+
+Correction: v0.2.1 distinguishes APPLIED_BOUNDARY_CONTROL from SCAFFOLDED_NOT_CERTIFIED and declares that certification requires separate validation evidence.
+
+Result: issue-register wording is fail-closed and does not overclaim implementation completion.
