@@ -1,4 +1,4 @@
-![Supermath: bounded search and auditable results](.github/branding/supermath.svg)
+![Supermath](.github/branding/supermath.svg)
 
 # Supermath
 

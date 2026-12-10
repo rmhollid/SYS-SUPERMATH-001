@@ -1,13 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 168" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
   <title id="title">Supermath</title>
-  <desc id="desc">Bounded search and auditable results, with a diagram of the center candidate in a grid.</desc>
-  <rect width="800" height="168" rx="8" fill="#111315"/>
-  <rect x="1" y="1" width="798" height="166" rx="7" fill="none" stroke="#35393c"/>
-  <path d="M32 32v104" stroke="#a8c3cc" stroke-width="3"/>
-  <text x="55" y="82" fill="#f3f4f5" font-family="monospace" font-size="52" font-weight="bold">SUPERMATH</text>
-  <text x="58" y="119" fill="#bcc4c9" font-family="monospace" font-size="21">Bounded search · Auditable results</text>
-  <g stroke="#454c51" fill="none">
-    <path d="M636 36h126v96H636zM636 60h126m-126 24h126m-126 24h126M657 36v96m21-96v96m21-96v96m21-96v96m21-96v96"/>
+  <desc id="desc">SYS-SUPERMATH-001. Bounded search and auditable results.</desc>
+  <!-- GitHub identification plate adapted from Aesthetic-001 v2.0.0 visual product fd78c94b8d4bff2d8458b354b495abdc9b429abed915529f7597966c8e4d6fb8. -->
+  <rect width="1200" height="288" fill="#111315"/>
+  <rect x="1" y="1" width="1198" height="286" fill="none" stroke="#2B3035" stroke-width="2"/>
+  <rect x="40" y="36" width="4" height="216" fill="#2B3035"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" fill="#D9DEE2">
+    <rect x="64" y="40" width="8" height="18" fill="#C48A32"/>
+    <text x="88" y="55" font-size="20" letter-spacing="2">SYS-SUPERMATH-001</text>
+    <text x="64" y="151" font-size="88" font-weight="700" letter-spacing="-2">Supermath</text>
+    <text x="64" y="202" font-size="27">Bounded search and auditable results</text>
+    <path d="M64 222H1136" stroke="#2B3035" stroke-width="2"/>
+    <text x="64" y="250" font-size="17" letter-spacing="1">MATHEMATICAL CONSTRUCTION</text>
   </g>
-  <circle cx="699" cy="84" r="6" fill="#a8c3cc"/>
 </svg>
