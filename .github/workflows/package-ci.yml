@@ -16,8 +16,10 @@ jobs:
       - name: Verify package
         shell: bash
         run: |
-          package_dir=$(mktemp -d)
-          trap 'rm -rf "$package_dir"' EXIT
+          staging_dir=$(mktemp -d)
+          trap 'rm -rf "$staging_dir"' EXIT
+          package_dir="$staging_dir/STD-SUPERMATH-001_v0.5.8"
+          mkdir "$package_dir"
           # The release manifest covers the package files. The license and
           # workflow are maintained at the repository level.
           git archive HEAD -- . ':(exclude)LICENSE' ':(exclude).github/workflows/package-ci.yml' | tar -x -C "$package_dir"
