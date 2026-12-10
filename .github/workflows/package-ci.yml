@@ -1,0 +1,26 @@
+name: Package CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  package-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Verify package
+        shell: bash
+        run: |
+          package_dir=$(mktemp -d)
+          trap 'rm -rf "$package_dir"' EXIT
+          # The release manifest covers the package files. The license and
+          # workflow are maintained at the repository level.
+          git archive HEAD -- . ':(exclude)LICENSE' ':(exclude).github/workflows/package-ci.yml' | tar -x -C "$package_dir"
+          cd "$package_dir"
+          sha256sum --quiet -c MANIFEST.sha256
+          PYTHONDONTWRITEBYTECODE=1 python3 prg/cli/supermath_cli_v0.5.8.py ci
