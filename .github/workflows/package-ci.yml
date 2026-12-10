@@ -20,9 +20,8 @@ jobs:
           trap 'rm -rf "$staging_dir"' EXIT
           package_dir="$staging_dir/STD-SUPERMATH-001_v0.5.8"
           mkdir "$package_dir"
-          # The release manifest covers the package files. The license and
-          # workflow are maintained at the repository level.
-          git archive HEAD -- . ':(exclude)LICENSE' ':(exclude).github/workflows/package-ci.yml' | tar -x -C "$package_dir"
+          # Stage only the sealed package. Repository presentation is external.
+          git archive HEAD -- . ':(exclude)LICENSE' ':(exclude)README.md' ':(exclude).github/branding/supermath.svg' ':(exclude).github/workflows/package-ci.yml' | tar -x -C "$package_dir"
           cd "$package_dir"
           sha256sum --quiet -c MANIFEST.sha256
           PYTHONDONTWRITEBYTECODE=1 python3 prg/cli/supermath_cli_v0.5.8.py ci
